@@ -1,0 +1,128 @@
+{
+	"format_version": "1.20.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:plates_with_food_three",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+				"furnicraft:food": ["pizza", "hamburger"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.foods",
+				"bone_visibility": {
+					"plate": true,
+					"food": true
+				}
+			},
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 100.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 1.5, 8 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 1.5, 8 ]
+			}
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:food') == 'pizza' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fpizza",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'hamburger' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fhamburger",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:hamburger_deleted"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			}
+		]
+	}
+}

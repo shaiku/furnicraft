@@ -1,0 +1,37 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§lBy ROBERTGAMER69 §3Twitter:@ROBERTGAMER69 §4Youtube:ROBERTGAMER69",
+        "name": "§l§bFURNICRAFT§r§f §k||§r§f Furniture [B]",
+        "uuid": "59837d85-5f36-4d22-b441-41a19a173c30",
+        "version": [ 26, 4, 1 ],
+        "min_engine_version": [ 1, 21, 0 ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "6a766a12-e931-405d-9db6-d3e4e9c20546",
+            "version": [26, 4, 1]
+        },
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "2fea024a-2fef-476c-aea5-ddbe646f2680",
+            "version": [1, 0, 0],
+			"entry": "scripts/furnimain.js"
+		}
+	],
+    "dependencies": [
+        {
+			"module_name":"@minecraft/server",
+			"version":"1.14.0"
+		},
+        {
+            "uuid": "14f3af74-e405-48db-9469-5f1fcba6ddff",
+            "version": [26, 4, 1]
+        }
+    ],
+    "metadata": {
+      "authors": [ "ROBERTGAMER69" ]
+    }
+}

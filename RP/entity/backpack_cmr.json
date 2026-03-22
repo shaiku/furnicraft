@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:backpack_cmr",
+      "materials": { "default": "televisor" },
+      "textures": {
+        "default": "textures/blocks/toys/cmroll"
+      },
+      "geometry": {
+        "default": "geometry.backpack"
+      },
+      "animations": {
+        "move": "animation.backpack.normal",
+        "walk": "animation.backpack.normal",
+        "riding": "animation.backpack.equiped",
+        "look_at_target": "animation.backpack.normal"
+      },
+      "animation_controllers": [
+        { "walk": "controller.animation.ventilador.move" },
+        { "move": "controller.animation.ventilador.move" },
+        { "riding": "controller.animation.baby.riding" }
+      ],
+      "enable_attachables": true,
+      "render_controllers": [ "controller.render.explosion" ],
+      "spawn_egg": {
+        "texture": "backpack",
+        "texture_index": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:stand_cosplays",
+      "materials": { "default": "televisor" },
+      "textures": {
+        "default": "textures/blocks/nada"
+      },
+      "geometry": {
+        "default": "geometry.stand_cosplays2"
+      },
+      "animations": {
+        "move": "animation.stand_cosplays2.on"
+      },
+      "animation_controllers": [
+        { "move": "controller.animation.ventilador.move" }
+      ],
+      "render_controllers": [ "controller.render.explosion" ],
+      "enable_attachables": true,
+      "spawn_egg": {
+        "texture": "humanos",
+        "texture_index": 0
+      }
+    }
+  }
+}

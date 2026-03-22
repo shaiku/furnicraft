@@ -1,0 +1,493 @@
+{
+	"format_version": "1.20.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:plates_with_food_one",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+				"furnicraft:food": ["chicken", "porkchop", "beef", "mutton", "cod", "salmon", "rabbit", "cooked_chicken", "cooked_porkchop", "cooked_beef", "cooked_mutton", "cooked_cod", "cooked_salmon", "cooked_rabbit", "potato", "baked_potato"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.foods",
+				"bone_visibility": {
+					"plate": true,
+					"food": true
+				}
+			},
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 100.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 1.5, 8 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 1.5, 8 ]
+			}
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:food') == 'chicken' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fchicken",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:chicken_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'porkchop' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fporkchop",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:porkchop_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'beef' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fbeef",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:beef_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'mutton' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fmutton",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:mutton_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cod' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcod",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cod_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'salmon' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fsalmon",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:salmon_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'rabbit' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "frabbit",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:rabbit_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_chicken' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_chicken",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_chicken_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_porkchop' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_porkchop",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_porkchop_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_beef' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_beef",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_beef_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_mutton' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_mutton",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_mutton_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_cod' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_cod",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_cod_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_salmon' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_salmon",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_salmon_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cooked_rabbit' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcooked_rabbit",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cooked_rabbit_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'potato' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fpotato",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:potato_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'baked_potato' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fbaked_potato",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:baked_potato_deleted"
+                    ]
+				}
+            },
+			
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			}
+		]
+	}
+}

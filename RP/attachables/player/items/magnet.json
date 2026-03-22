@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:magnet",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/magnet",
+        "default": "textures/models/armor/magnet"
+      },
+      "geometry": {
+        "armor": "geometry.magnet_prop",
+        "default": "geometry.magnet_prop"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.fox_cosplay.normal",
+        "sneaking": "animation.magnet_accion.off",
+        "gliding": "animation.magnet_accion.off",
+        "sleeping": "animation.magnet_accion.off",
+        "swimming": "animation.magnet_accion.off",
+        "item_1st": "animation.magnet.on",
+        "item_3rd": "animation.magnet.mainhand",
+        "cosplay_1st": "animation.magnet.off",
+        "cosplay_3rd": "animation.magnet.offhand"
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:magnet')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:magnet')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:magnet')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:magnet')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:magnet')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:magnet')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

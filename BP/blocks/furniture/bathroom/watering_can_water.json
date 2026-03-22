@@ -1,0 +1,116 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:watering_can_water",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.bathroom"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.watering_can_water",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "clay_cyan",
+					"render_method": "alpha_test"
+				},
+                "clay": {
+					"texture": "clay_cyan",
+					"render_method": "opaque"
+				},
+                "block": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+                "wool": {
+					"texture": "wool",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:lavavo": {},
+            "minecraft:selection_box": {
+                "origin": [ -3, 4, -3 ],
+                "size": [ 6, 7, 11 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -3, 4, -3 ],
+                "size": [ 6, 7, 11 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [1,1],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+                      "furnicraft:watering_can_water"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

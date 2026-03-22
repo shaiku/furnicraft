@@ -1,0 +1,3 @@
+execute if entity @s[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},m=survival] run summon furnicraft:emotes_entity ~~~
+execute if entity @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},m=survival] run playsound note.bell @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},r=1]
+execute if entity @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},m=survival] run dialogue open @e[type=furnicraft:emotes_entity,r=1] @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},r=1] emotes1_menu

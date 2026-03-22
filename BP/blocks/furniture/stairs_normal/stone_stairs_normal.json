@@ -1,0 +1,586 @@
+{
+	"format_version": "1.21.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:stone_stairs_normal",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:model": ["one", "two", "three", "four"],
+                "furnicraft:materials": ["stone", "cobblestone", "cobblestone_mossy", "granite", "diorite", "andesite", "blackstone", "prismarine", "deepslate", "cobbled_deepslate", "tuff"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.stairs.normal"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.stairs_normal_three",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-2],
+				"size": [16,8,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"tag:stairs": {},
+			"minecraft:custom_components": [
+			  "furnicraft:material_acacia_planks",
+			  "furnicraft:material_birch_planks",
+			  "furnicraft:material_cherry_planks",
+			  "furnicraft:material_dark_oak_planks",
+			  "furnicraft:material_jungle_planks",
+			  "furnicraft:material_mangrove_planks",
+			  "furnicraft:material_oak_planks",
+			  "furnicraft:material_spruce_planks",
+			  "furnicraft:material_crimson_planks",
+			  "furnicraft:material_warped_planks",
+			  "furnicraft:material_bamboo_planks",
+			  "furnicraft:material_bamboo_mosaic_planks"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "stone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "stone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "stone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobblestone",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobblestone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobblestone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "cobblestone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "cobblestone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobblestone_mossy",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobblestone_mossy' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_granite",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'granite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "granite",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "granite",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "granite",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_diorite",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'diorite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "diorite",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "diorite",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "diorite",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_andesite",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'andesite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "andesite",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "andesite",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "andesite",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_blackstone",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'blackstone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "blackstone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "blackstone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "blackstone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_prismarine",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'prismarine' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "prismarine",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "prismarine",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "prismarine",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_deepslate",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'deepslate' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "deepslate",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "deepslate",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "deepslate",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobbled_deepslate",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobbled_deepslate' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_tuff",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'tuff' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "tuff",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "tuff",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "tuff",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stone",
+			          "furnicraft:table",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:model') == 'one' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.stairs_normal_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_two",
+			          "furnicraft:stairs_on_two",
+			          "furnicraft:stairs_normal",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:model') == 'two' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.stairs_normal_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_three",
+			          "furnicraft:stairs_on_two",
+			          "furnicraft:stairs_normal",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:model') == 'three' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.stairs_normal_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_four",
+			          "furnicraft:stairs_on_two",
+			          "furnicraft:stairs_normal",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:model') == 'four' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.stairs_normal_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_one",
+			          "furnicraft:stairs_on_two",
+			          "furnicraft:stairs_normal",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			}
+		]
+	}
+}

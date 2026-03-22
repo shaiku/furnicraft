@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:fairy_wings_item",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/fairy_wings",
+        "default": "textures/items/cosplay/fairy_wings"
+      },
+      "geometry": {
+        "armor": "geometry.fairy_wings",
+        "default": "geometry.items_render"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.fairy_wings.on",
+        "sneaking": "animation.fairy_wings.on",
+        "gliding": "animation.fairy_wings.on",
+        "sleeping": "animation.fairy_wings.sleep",
+        "swimming": "animation.fairy_wings.on",
+        "item_1st": "animation.item_1st",
+        "item_3rd": "animation.item_3rd",
+        "cosplay_1st": "animation.cosplay_1st",
+        "cosplay_3rd": "animation.cosplay_3rd"
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:fairy_wings_item')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:fairy_wings_item')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:fairy_wings_item')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:fairy_wings_item')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:fairy_wings_item')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:fairy_wings_item')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

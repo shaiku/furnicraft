@@ -1,0 +1,196 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:neon_gengar",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.neon"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.neon_gengar",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_morado",
+					"render_method": "blend"
+				},
+				"claypurple": {
+					"texture": "concrete_morado",
+					"render_method": "opaque"
+				},
+				"claywhite": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+				"clayred": {
+					"texture": "concrete_rojo",
+					"render_method": "opaque"
+				},
+                "neon": {
+					"texture": "neon_gengar",
+					"render_method": "blend"
+				},
+                "nada": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -8, 0, 3.5 ],
+                "size": [ 16, 16, 1 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -8, 0, 3.5 ],
+                "size": [ 16, 0, 1 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open"
+                    ],
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.neon_gengar",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"neon": false
+			        	}
+			        },
+			        "minecraft:light_dampening": 0,
+			        "minecraft:light_emission": 0,
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_morado",
+					        "render_method": "blend"
+				        },
+				        "claypurple": {
+					        "texture": "concrete_morado",
+					        "render_method": "opaque"
+				        },
+				        "claywhite": {
+					        "texture": "concrete_blanco",
+					        "render_method": "opaque"
+				        },
+				        "clayred": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+                        "neon": {
+					        "texture": "neon_gengar",
+					        "render_method": "blend"
+				        },
+                        "nada": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        }
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close"
+                    ],
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.neon_gengar",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"neon": true
+			        	}
+			        },
+			        "minecraft:light_dampening": 0,
+			        "minecraft:light_emission": 4,
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_morado",
+					        "render_method": "blend"
+				        },
+				        "claypurple": {
+					        "texture": "concrete_morado",
+					        "render_method": "opaque"
+				        },
+				        "claywhite": {
+					        "texture": "concrete_blanco",
+					        "render_method": "opaque"
+				        },
+				        "clayred": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+                        "neon": {
+					        "texture": "neon_gengar",
+					        "render_method": "blend"
+				        },
+                        "nada": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        }
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		],
+		"events": {
+		}
+	}
+}

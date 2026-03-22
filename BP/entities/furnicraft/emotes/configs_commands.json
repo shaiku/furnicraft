@@ -1,0 +1,113 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:configs_entity",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [ "backpack" ]
+      },
+	  "minecraft:entity_sensor": {},
+	  "minecraft:nameable": {
+	  },
+      "minecraft:health": {
+        "value": 6,
+        "max": 6
+      },
+      "minecraft:npc": {
+        "npc_data": {
+          "portrait_offsets": {
+            "translate": [-7, 50, 0],
+            "scale": [1.75, 1.75, 1.75]
+          }
+        }
+      },
+	  "minecraft:damage_sensor": {
+		"triggers": [
+			{
+				"on_damage": {},
+				"deals_damage": false
+			}
+		 ]
+	  },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": {
+              "filters": {
+                "all_of": [
+                  { "test": "is_family", "subject" : "other", "value" :  "player"},
+                  { "test": "has_equipment", "domain": "hand", "subject": "other", "value": "furnicraft:configs"}
+                ]
+              },
+              "event": "furnicraft:execute"
+            },
+            "use_item": false,
+            "play_sounds": "milks",
+            "interact_text": "action.interact.configs"
+          }
+        ]
+      },
+      "minecraft:environment_sensor": {
+        "triggers": {
+          "filters": {
+            "test": "distance_to_nearest_player",
+            "operator": ">",
+            "value": 1
+          },
+          "event": "furnicraft:despawn"
+        }
+      },
+      "minecraft:timer": {
+        "looping": false,
+        "time": 0.0,
+        "time_down_event": {
+          "event": "furnicraft:execute"
+        }
+      },
+      "minecraft:collision_box": {
+        "width": 0.0,
+        "height": 0.0
+      },
+	  "minecraft:movement": {
+		  "value": 0
+	  },
+	  "minecraft:pushable": {
+		  "is_pushable": false,
+		  "is_pushable_by_piston": false
+	  },
+	  "minecraft:physics": {
+          "has_collision": false,
+          "has_gravity": false
+      }
+    },
+    "events": {
+	  "minecraft:entity_spawned": {
+		   "queue_command": {
+		       "command": [
+		           "tag @s add start"
+		       ]
+		   }
+	  },
+	  "furnicraft:execute": {
+		   "queue_command": {
+		       "command": [
+		           "execute as @a at @s[tag=f_admin,hasitem={location=slot.weapon.mainhand,item=furnicraft:configs}] run dialogue open @e[type=furnicraft:configs_entity,r=1] @a[tag=f_admin,hasitem={location=slot.weapon.mainhand,item=furnicraft:configs},r=1] configs1_menu"
+		       ]
+		    }
+	     }
+      },
+	  "furnicraft:despawn": {
+		   "queue_command": {
+		       "command": [
+				   "kill @e[type=furnicraft:configs_entity,r=1]"
+		       ]
+		    }
+	     }
+      }
+   }
+}

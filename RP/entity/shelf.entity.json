@@ -1,0 +1,69 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "sf_afm:shelf",
+      "geometry": {
+        "default": "geometry.sf_afm.shelf_entity"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "acacia": "textures/sf/afm/blocks/furniture/shelf/acacia_atlas",
+        "bamboo": "textures/sf/afm/blocks/furniture/shelf/bamboo_atlas",
+        "birch": "textures/sf/afm/blocks/furniture/shelf/birch_atlas",
+        "cherry": "textures/sf/afm/blocks/furniture/shelf/cherry_atlas",
+        "crimson": "textures/sf/afm/blocks/furniture/shelf/crimson_atlas",
+        "dark_oak": "textures/sf/afm/blocks/furniture/shelf/dark_oak_atlas",
+        "jungle": "textures/sf/afm/blocks/furniture/shelf/jungle_atlas",
+        "mangrove": "textures/sf/afm/blocks/furniture/shelf/mangrove_atlas",
+        "oak": "textures/sf/afm/blocks/furniture/shelf/oak_atlas",
+        "spruce": "textures/sf/afm/blocks/furniture/shelf/spruce_atlas",
+        "warped": "textures/sf/afm/blocks/furniture/shelf/warped_atlas"
+      },
+      "scripts": {
+        "animate": [
+          "rotation",
+          {
+            "hand_equipped": "query.equipped_item_any_tag('slot.weapon.mainhand', 'minecraft:is_tool') || query.is_item_name_any('slot.weapon.mainhand', 'minecraft:fishing_rod', 'minecraft:carrot_on_a_stick', 'minecraft:warped_fungus_on_a_stick', 'minecraft:blaze_rod', 'minecraft:bone', 'minecraft:bamboo', 'minecraft:stick')"
+          },
+          {
+            "item_block": "query.equipped_item_is_attachable('main_hand') == 0.0 && !query.equipped_item_any_tag('slot.weapon.mainhand', 'minecraft:is_tool') && !query.is_item_name_any('slot.weapon.mainhand', 'minecraft:fishing_rod', 'minecraft:carrot_on_a_stick', 'minecraft:warped_fungus_on_a_stick', 'minecraft:blaze_rod', 'minecraft:bone', 'minecraft:bamboo', 'minecraft:stick')"
+          },
+          {
+            "attachable": "query.equipped_item_is_attachable('main_hand') == 1.0 && !query.is_item_name_any('slot.weapon.mainhand', 'minecraft:bow', 'minecraft:crossbow', 'minecraft:spyglass', 'minecraft:trident')"
+          },
+          {
+            "crossbow": "query.is_item_name_any('slot.weapon.mainhand', 'minecraft:crossbow')"
+          },
+          {
+            "bow": "query.is_item_name_any('slot.weapon.mainhand', 'minecraft:bow')"
+          },
+          {
+            "spyglass": "query.is_item_name_any('slot.weapon.mainhand', 'minecraft:spyglass')"
+          },
+          {
+            "trident": "query.is_item_name_any('slot.weapon.mainhand', 'minecraft:trident')"
+          },
+          "shield"
+        ]
+      },
+      "animations": {
+        "rotation": "animation.sf_afm.furniture.rotation",
+        "item_block": "animation.sf_afm.shelf.item_block",
+        "hand_equipped": "animation.sf_afm.shelf.hand_equipped",
+        "attachable": "animation.sf_afm.shelf.attachable",
+        "crossbow": "animation.sf_afm.shelf.crossbow",
+        "bow": "animation.sf_afm.shelf.bow",
+        "spyglass": "animation.sf_afm.shelf.spyglass",
+        "trident": "animation.sf_afm.shelf.trident",
+        "shield": "animation.sf_afm.shelf.shield"
+      },
+      "render_controllers": [
+        "controller.render.sf_afm.shelf"
+      ],
+      "enable_attachables": true
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:switch",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				},
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"states": {
+                "furnicraft:screens":["one", "two", "three"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.pc"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.switch",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_rojo",
+					"render_method": "alpha_test"
+				},
+				"clayrojo": {
+					"texture": "concrete_rojo",
+					"render_method": "opaque"
+				},
+                "claygris": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+                "switch": {
+					"texture": "switch",
+					"render_method": "alpha_test"
+				},
+                "display": {
+					"texture": "display_switch",
+					"render_method": "opaque"
+				},
+                "nada": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+                "clayblanco": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+                "claynegro": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+                "clayazulclaro": {
+					"texture": "concrete_azulclaro",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -7, 0, -7 ],
+                "size": [ 14, 7, 14 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -7, 0, -7 ],
+                "size": [ 14, 7, 14 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:screens') == 'one' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.switch",
+			        	"bone_visibility": {
+			        		"one": true,
+			        		"two": false,
+			        		"three": false
+			        	}
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -6, 0, -4 ],
+                        "size": [ 12, 5, 8 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -6, 0, -4 ],
+                        "size": [ 12, 5, 8 ]
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:screen_two"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:screens') == 'two' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.switch",
+			        	"bone_visibility": {
+			        		"one": false,
+			        		"two": true,
+			        		"three": false
+			        	}
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -6, 0, -2 ],
+                        "size": [ 12, 5, 4 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -6, 0, -2 ],
+                        "size": [ 12, 5, 4 ]
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:screen_three"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:screens') == 'three' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.switch",
+			        	"bone_visibility": {
+			        		"one": false,
+			        		"two": false,
+			        		"three": true
+			        	}
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -6, 0, -2.5 ],
+                        "size": [ 12, 1.5, 5 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -6, 0, -2.5 ],
+                        "size": [ 12, 1.5, 5 ]
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:screen_one"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,90,0],
+				        "translation": [0.25, 0, 0]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,270,0],
+				        "translation": [-0.25, 0, 0]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,180,0],
+				        "translation": [0, 0, -0.25]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,0,0],
+				        "translation": [0, 0, 0.25]
+			        }
+				}
+			}
+		]
+	}
+}

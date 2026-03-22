@@ -1,0 +1,63 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:scaffold",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+			},
+			"states": {
+                "furnicraft:model": ["one", "two"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.concerts"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.scaffold",
+			    "bone_visibility": {
+			 		"base": true,
+					"upper": false,
+					"stairs": false
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+				"color": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+				"color2": {
+					"texture": "wool_gris",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ]
+		},
+		"permutations": [
+		]
+	}
+}

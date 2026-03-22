@@ -1,0 +1,1194 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:glass_panel_colors_two",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:north": [false,true],
+				"furnicraft:south": [false,true],
+				"furnicraft:west": [false,true],
+				"furnicraft:east": [false,true],
+                "furnicraft:colors":["white", "silver", "gray", "black", "brown", "red", "orange", "yellow", "lime", "green", "cyan", "lightblue", "blue", "purple", "magenta", "pink"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.glass_panel_two",
+				"bone_visibility": {
+					"main": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table2": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table3": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table4": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table5": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table6": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table7": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table8": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table9": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table10": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table11": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table12": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table13": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table14": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table15": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table16": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')"
+				}
+			},
+            "minecraft:loot": "loot_tables/blocks/glass_panel_colors.json",
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.2
+			},
+			"tag:glass_panel": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:glass_panel_new",
+			  "furnicraft:glass",
+			  "furnicraft:color_white",
+			  "furnicraft:color_silver",
+			  "furnicraft:color_gray",
+			  "furnicraft:color_black",
+			  "furnicraft:color_brown",
+			  "furnicraft:color_red",
+			  "furnicraft:color_orange",
+			  "furnicraft:color_yellow",
+			  "furnicraft:color_lime",
+			  "furnicraft:color_green",
+			  "furnicraft:color_cyan",
+			  "furnicraft:color_lightblue",
+			  "furnicraft:color_blue",
+			  "furnicraft:color_purple",
+			  "furnicraft:color_magenta",
+			  "furnicraft:color_pink"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": true,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": true,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": true,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": true,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": true,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": true,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": true,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": true,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": true,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": true,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": true,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": true,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": true,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": true,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel_two",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": true
+			        	}
+			        }
+				}
+            },
+			///
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'white' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_blanco",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_silver",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'silver' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_silver",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_gray",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'gray' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_gris",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_black",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'black' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_negro",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_brown",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'brown' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_cafe",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_red",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'red' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_rojo",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_orange",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'orange' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_naranja",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_yellow",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'yellow' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_amarillo",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_lime",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'lime' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_lima",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_green",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'green' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_verde",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_cyan",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'cyan' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_cyan",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_lightblue",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'lightblue' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_azulclaro",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_blue",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'blue' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_azul",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_purple",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'purple' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_morado",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_magenta",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'magenta' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_magenta",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_pink",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'pink' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "glass_rosa",
+				        	"render_method": "blend"
+				        },
+				        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_white",
+			          "furnicraft:glass",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+			}
+		]
+	}
+}

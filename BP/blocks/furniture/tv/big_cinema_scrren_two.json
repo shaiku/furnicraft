@@ -1,0 +1,647 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:big_cinema_screen_two",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+            },
+			"states": {
+                "furnicraft:channels":["off", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:material_instances": {
+				"*": {
+				    "texture": "wool_blanco",
+				    "render_method": "opaque"
+				},
+                "color": {
+					"texture": "wool_blanco",
+					"render_method": "opaque"
+				},
+                "screen": {
+					"texture": "tv_eleven",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.1
+			},
+			"tag:tv": {},
+			"minecraft:selection_box": {
+				"origin": [-4.45,0,1.45],
+				"size": [9,16,2.5]
+			},
+			"minecraft:collision_box": {
+				"origin": [-4.45,0,1.45],
+				"size": [9,16,2.5]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'off' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 0,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": true,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_one"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'one' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/blocks/big_cinema_screen.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": true,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_two"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'two' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": true,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_three"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'three' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": true,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_four"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'four' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": true,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_five"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'five' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": true,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_six"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'six' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": true,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_seven"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'seven' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": true,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_eight"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'eight' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": true,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_nine"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'nine' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": true,
+			        		"22": false,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_ten"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'ten' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": true,
+			        		"23": false,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_eleven"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'eleven' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": true,
+			        		"24": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_twelve"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'twelve' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_cinema_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false,
+			        		"5": false,
+			        		"6": false,
+			        		"7": false,
+			        		"8": false,
+			        		"9": false,
+			        		"10": false,
+			        		"11": false,
+			        		"12": false,
+			        		"13": false,
+			        		"14": false,
+			        		"15": false,
+			        		"16": false,
+			        		"17": false,
+			        		"18": false,
+			        		"19": false,
+			        		"20": false,
+			        		"21": false,
+			        		"22": false,
+			        		"23": false,
+			        		"24": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_off"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					},
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					},
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					},
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,1055 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:planks_fence",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:north": [false,true],
+				"furnicraft:south": [false,true],
+				"furnicraft:west": [false,true],
+				"furnicraft:east": [false,true],
+                "furnicraft:materials": ["spruce_planks", "crimson_planks", "warped_planks", "bamboo_planks", "bamboo_mosaic_planks", "pale_planks", "acacia_planks", "birch_planks", "cherry_planks", "dark_oak_planks", "jungle_planks", "mangrove_planks", "oak_planks"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.fences"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.furnicraft_fence",
+				"bone_visibility": {
+					"main": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table2": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table3": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table4": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table5": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table6": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table7": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table8": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table9": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table10": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table11": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table12": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table13": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table14": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table15": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table16": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')"
+				}
+			},
+			"minecraft:material_instances": {
+			    "*": {
+			    	"texture": "block",
+			    	"render_method": "opaque"
+			    }
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.2
+			},
+			"tag:furnicraft_fence": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:fence"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-2,0,-2],
+			        	"size": [4,16,4]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-2,0,-2],
+			        	"size": [4,16,4]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": true,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": true,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": true,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": true,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": true,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": true,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": true,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": true,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": true,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": true,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": true,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": true,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": true,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": true,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'acacia_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_acacia",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_acacia",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_acacia",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_birch_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'birch_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_birch",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_birch",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_birch",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cherry_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cherry_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_cherry",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_cherry",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_cherry",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_dark_oak_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'dark_oak_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_dark_oak",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_dark_oak",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_dark_oak",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_jungle_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'jungle_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_jungle",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_jungle",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_jungle",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_mangrove_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'mangrove_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_mangrove",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_mangrove",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_mangrove",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_oak_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'oak_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_oak",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_oak",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_oak",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_spruce_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'spruce_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_spruce",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_spruce",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_spruce",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_crimson_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'crimson_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_crimson",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_crimson",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_crimson",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_warped_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'warped_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_warped",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_warped",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_warped",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_bamboo_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'bamboo_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_bamboo",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_bamboo",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_bamboo",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_bamboo_mosaic_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'bamboo_mosaic_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_bamboo_mosaic",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_bamboo_mosaic",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_bamboo_mosaic",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_pale_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'pale_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_pale",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_pale",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_pale",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_acacia_planks",
+			          "furnicraft:fence",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            }
+		]
+	}
+}

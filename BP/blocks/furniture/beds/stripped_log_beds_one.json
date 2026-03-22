@@ -1,0 +1,1532 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:stripped_log_beds_one",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:north": [false,true],
+				"furnicraft:south": [false,true],
+				"furnicraft:west": [false,true],
+				"furnicraft:east": [false,true],
+				"furnicraft:materials": ["stripped_spruce_log", "stripped_crimson_stem", "stripped_warped_stem", "stripped_bomboo_block", "stripped_pale_log", "stripped_acacia_log", "stripped_birch_log", "stripped_cherry_log", "stripped_dark_oak_log", "stripped_jungle_log", "stripped_mangrove_log", "stripped_oak_log"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.beds"
+			}
+		},
+		"components": {
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:beds": {},
+			"minecraft:collision_box": {
+				"origin": [-5,0,-5],
+				"size": [10,5,2]
+			},
+			"minecraft:selection_box": {
+				"origin": [-5,0,-5],
+				"size": [10,5,2]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:beds",
+			  "furnicraft:color_white",
+			  "furnicraft:color_silver",
+			  "furnicraft:color_gray",
+			  "furnicraft:color_black",
+			  "furnicraft:color_brown",
+			  "furnicraft:color_red",
+			  "furnicraft:color_orange",
+			  "furnicraft:color_yellow",
+			  "furnicraft:color_lime",
+			  "furnicraft:color_green",
+			  "furnicraft:color_cyan",
+			  "furnicraft:color_lightblue",
+			  "furnicraft:color_blue",
+			  "furnicraft:color_purple",
+			  "furnicraft:color_magenta",
+			  "furnicraft:color_pink"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_acacia_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "macacia",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "macacia",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_acacia",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_birch_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_birch_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mbirch",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mbirch",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_birch",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_cherry_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_cherry_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mcherry",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mcherry",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_cherry",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_dark_oak_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_dark_oak_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mdark_oak",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mdark_oak",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_dark_oak",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_jungle_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_jungle_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mjungle",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mjungle",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_jungle",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_mangrove_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_mangrove_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mmangrove",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mmangrove",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_mangrove",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_oak_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_oak_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "moak",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "moak",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_oak",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_spruce_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_spruce_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mspruce",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mspruce",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_spruce",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_crimson_stem",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_crimson_stem' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mcrimson",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mcrimson",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_crimson",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_warped_stem",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_warped_stem' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mwarped",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mwarped",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_warped",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_bomboo_block",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_bomboo_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mbamboo",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mbamboo",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_bamboo",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_pale_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_pale_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mpale",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mpale",
+				        	"render_method": "opaque"
+				        },
+                        "log": {
+				        	"texture": "log_pale",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_acacia_log",
+			          "furnicraft:beds",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+////normal
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+////south
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, -0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+////north
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0.85],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+////east
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [-0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+////west
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.beds_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0.85, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}	
+		]
+	}
+}

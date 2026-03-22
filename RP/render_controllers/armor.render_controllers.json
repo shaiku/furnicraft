@@ -1,0 +1,10 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.cosplays": {
+      "geometry": [ "Geometry.default", "Geometry.item" ],
+      "materials": [ { "*": "variable.is_enchanted ? Material.enchanted : Material.default" } ],
+      "textures": [ "Texture.default", "Texture.enchanted", "Texture.item" ]
+    }
+  }
+}

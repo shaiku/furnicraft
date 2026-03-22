@@ -1,0 +1,1118 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:big_lamps",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true],
+                "furnicraft:colors":["white", "silver", "gray", "black", "brown", "red", "orange", "yellow", "lime", "green", "cyan", "lightblue", "blue", "purple", "magenta", "pink"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.bedrooms"
+			}
+		},
+		"components": {
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:biglamps": {},
+			"minecraft:selection_box": {
+				"origin": [-4,0,-4],
+				"size": [8,16,8]
+			},
+			"minecraft:collision_box": {
+				"origin": [-4,0,-4],
+				"size": [8,16,8]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:color_white",
+			  "furnicraft:color_silver",
+			  "furnicraft:color_gray",
+			  "furnicraft:color_black",
+			  "furnicraft:color_brown",
+			  "furnicraft:color_red",
+			  "furnicraft:color_orange",
+			  "furnicraft:color_yellow",
+			  "furnicraft:color_lime",
+			  "furnicraft:color_green",
+			  "furnicraft:color_cyan",
+			  "furnicraft:color_lightblue",
+			  "furnicraft:color_blue",
+			  "furnicraft:color_purple",
+			  "furnicraft:color_magenta",
+			  "furnicraft:color_pink"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+			        "minecraft:light_emission": 0,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_lamps",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"on": false,
+			        		"off": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ],
+                    "minecraft:tick": {
+                        "interval_range": [101,101],
+                        "looping": false
+                    }
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'white' ",
+				"components": {
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "concrete_blanco",
+			        		"render_method": "blend"
+			        	},
+                        "wool": {
+			        		"texture": "concrete_blanco",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_silver",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'silver' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_silver",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_silver",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_gray",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'gray' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_gris",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_gris",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_black",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'black' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_negro",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_negro",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_brown",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'brown' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_cafe",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_cafe",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_red",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'red' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_rojo",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_orange",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'orange' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_naranja",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_naranja",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_yellow",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'yellow' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_amarillo",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_lime",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'lime' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_lima",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_lima",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_green",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'green' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_verde",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_verde",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_cyan",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'cyan' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_cyan",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_cyan",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_lightblue",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'lightblue' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azulclaro",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_azulclaro",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_blue",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'blue' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_azul",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_purple",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'purple' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_morado",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_morado",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_magenta",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'magenta' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_magenta",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_magenta",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_pink",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:colors') == 'pink' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rosa",
+					        "render_method": "blend"
+				        },
+                        "wool": {
+			        		"texture": "concrete_rosa",
+			        		"render_method": "opaque"
+			        	},
+			        	"light": {
+			        		"texture": "light",
+			        		"render_method": "blend"
+			        	},
+			        	"glass": {
+			        		"texture": "glass",
+			        		"render_method": "blend"
+			        	},
+                        "glowstone": {
+			        		"texture": "glowstone",
+			        		"render_method": "opaque"
+			        	},
+                        "glowstone_off": {
+			        		"texture": "glowstone_gray",
+			        		"render_method": "opaque"
+			        	},
+                        "clay": {
+			        		"texture": "clay_cyan",
+			        		"render_method": "opaque"
+			        	},
+                        "nada": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_color_white",
+                      "furnicraft:close",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+			        "minecraft:light_emission": 11,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_lamps",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"on": true,
+			        		"off": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+			          "furnicraft:color_white",
+			          "furnicraft:color_silver",
+			          "furnicraft:color_gray",
+			          "furnicraft:color_black",
+			          "furnicraft:color_brown",
+			          "furnicraft:color_red",
+			          "furnicraft:color_orange",
+			          "furnicraft:color_yellow",
+			          "furnicraft:color_lime",
+			          "furnicraft:color_green",
+			          "furnicraft:color_cyan",
+			          "furnicraft:color_lightblue",
+			          "furnicraft:color_blue",
+			          "furnicraft:color_purple",
+			          "furnicraft:color_magenta",
+			          "furnicraft:color_pink"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,1 @@
+tellraw @a[tag=f_admin,r=1] {"rawtext":[{"translate":"cfwa_text.name"}]}

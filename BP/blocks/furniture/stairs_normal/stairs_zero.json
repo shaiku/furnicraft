@@ -1,0 +1,118 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:stairs_zero",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:materials": ["on", "off"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.stairs_zero",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:material_instances": {
+			    "*": {
+			    	"texture": "glass",
+			    	"render_method": "blend"
+			    }
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,15,-8],
+				"size": [16,1,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,15,-8],
+				"size": [16,1,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [110,120],
+				"looping": true
+			},
+            "minecraft:loot": "loot_tables/blocks/nada.json",
+			"tag:material_bench": {},
+			"minecraft:custom_components": [
+			  "furnicraft:nada"
+			]
+		},
+		"permutations": [	
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'on' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_zero_on"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'off' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:stairs_zero_off"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,692 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:doorbell",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:interact": [false,true],
+                "furnicraft:materials": ["spruce_log", "crimson_stem", "warped_stem", "bomboo_block", "pale_log", "acacia_log", "birch_log", "cherry_log", "dark_oak_log", "jungle_log", "mangrove_log", "oak_log"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.doorbell"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.furnicraft",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:collision_box": {
+				"origin": [-2,3,6],
+				"size": [4,7,2]
+			},
+			"minecraft:selection_box": {
+				"origin": [-2,3,6],
+				"size": [4,7,2]
+			},
+			"minecraft:tick": {
+				"interval_range": [5,5],
+				"looping": true
+			},
+			"tag:doorbell": {},
+			"minecraft:custom_components": [
+			  "furnicraft:open",
+			  "furnicraft:doorbell",
+			  "furnicraft:material_acacia_log",
+			  "furnicraft:material_birch_log",
+			  "furnicraft:material_cherry_log",
+			  "furnicraft:material_dark_oak_log",
+			  "furnicraft:material_jungle_log",
+			  "furnicraft:material_mangrove_log",
+			  "furnicraft:material_oak_log",
+			  "furnicraft:material_spruce_log",
+			  "furnicraft:material_crimson_stem",
+			  "furnicraft:material_warped_stem",
+			  "furnicraft:material_bomboo_block"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.doorbell",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"open": false,
+			        		"close": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+                      "furnicraft:brocha_birch_log",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ],
+			        "minecraft:tick": {
+				        "interval_range": [10,10],
+				        "looping": true
+			        }
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'acacia_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_acacia",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_acacia",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_acacia",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_birch_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ],
+			        "minecraft:tick": {
+				        "interval_range": [10,10],
+				        "looping": true
+			        }
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'birch_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_birch",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_birch",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_birch",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cherry_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cherry_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_cherry",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_cherry",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_cherry",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_dark_oak_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'dark_oak_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_dark_oak",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_dark_oak",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_dark_oak",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_jungle_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'jungle_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_jungle",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_jungle",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_jungle",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_mangrove_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'mangrove_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_mangrove",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_mangrove",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_mangrove",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_oak_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'oak_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_oak",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_oak",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_oak",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_spruce_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'spruce_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_spruce",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_spruce",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_spruce",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_crimson_stem",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'crimson_stem' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_crimson",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_crimson",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_crimson",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_warped_stem",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'warped_stem' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_warped",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_warped",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_warped",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_bomboo_block",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'bomboo_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_bamboo",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_bamboo",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_bamboo",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_pale_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'pale_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "log_pale",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_pale",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "planks_pale",
+				        	"render_method": "opaque"
+				        },
+                        "decoration": {
+				        	"texture": "decoration",
+				        	"render_method": "alpha_test"
+				        },
+                        "stone": {
+				        	"texture": "cobblestone",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_acacia_log",
+                      "furnicraft:open",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ]
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.doorbell",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"open": true,
+			        		"close": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:doorbell_off",
+			          "furnicraft:doorbell",
+			          "furnicraft:material_acacia_log",
+			          "furnicraft:material_birch_log",
+			          "furnicraft:material_cherry_log",
+			          "furnicraft:material_dark_oak_log",
+			          "furnicraft:material_jungle_log",
+			          "furnicraft:material_mangrove_log",
+			          "furnicraft:material_oak_log",
+			          "furnicraft:material_spruce_log",
+			          "furnicraft:material_crimson_stem",
+			          "furnicraft:material_warped_stem",
+			          "furnicraft:material_bomboo_block",
+			          "furnicraft:material_pale_log"
+                    ],
+			        "minecraft:tick": {
+				        "interval_range": [10,10],
+				        "looping": true
+			        }
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

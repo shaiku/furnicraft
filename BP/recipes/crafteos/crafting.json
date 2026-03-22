@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:crafting_table"
+    },
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "X",
+      "#"
+    ],
+    "key": {
+      "X": {
+        "item": "furnicraft:clay"
+      },
+      "#": {
+        "item": "minecraft:crafting_table"
+      }
+    },
+    "result": {
+      "item": "furnicraft:crafting_table"
+    },
+    "priority": 1,
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      },
+      {
+        "item": "minecraft:crafting_table"
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:market_shelf_pops",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.market"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.market_shelf_pops",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_silver",
+					"render_method": "alpha_test"
+				},
+                "clay": {
+					"texture": "concrete_silver",
+					"render_method": "opaque"
+				},
+                "clay2": {
+					"texture": "concrete_silver",
+					"render_method": "opaque"
+				},
+                "clay3": {
+					"texture": "concrete_amarillo",
+					"render_method": "opaque"
+				},
+                "nada": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+				"name": {
+					"texture": "npatreon",
+					"render_method": "alpha_test"
+				},
+				"claywhite": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+				"top": {
+					"texture": "grass_carried_top",
+					"render_method": "opaque"
+				},
+				"side": {
+					"texture": "grass_carried",
+					"render_method": "opaque"
+				},
+                "stone": {
+					"texture": "stone",
+					"render_method": "opaque"
+				},
+                "logos": {
+					"texture": "furnipop",
+					"render_method": "alpha_test"
+				},
+                "robert": {
+					"texture": "frobert",
+					"render_method": "alpha_test"
+				},
+                "ponteiiro": {
+					"texture": "fponteiro",
+					"render_method": "alpha_test"
+				},
+                "monsterdroiid": {
+					"texture": "fmonsterdroiid",
+					"render_method": "alpha_test"
+				},
+                "loboxy": {
+					"texture": "floboxy",
+					"render_method": "alpha_test"
+				},
+                "lazza": {
+					"texture": "flazza",
+					"render_method": "alpha_test"
+				},
+                "gregory": {
+					"texture": "fgregory",
+					"render_method": "alpha_test"
+				},
+                "bobicraft": {
+					"texture": "fbobicraft",
+					"render_method": "alpha_test"
+				},
+                "ares": {
+					"texture": "fares",
+					"render_method": "alpha_test"
+				},
+                "nrobert": {
+					"texture": "nrobert",
+					"render_method": "alpha_test"
+				},
+                "nponteiiro": {
+					"texture": "nponteiro",
+					"render_method": "alpha_test"
+				},
+                "nmonsterdroiid": {
+					"texture": "nmonsterdroiid",
+					"render_method": "alpha_test"
+				},
+                "nloboxy": {
+					"texture": "nloboxy",
+					"render_method": "alpha_test"
+				},
+                "nlazza": {
+					"texture": "nlazza",
+					"render_method": "alpha_test"
+				},
+                "ngregory": {
+					"texture": "ngregory",
+					"render_method": "alpha_test"
+				},
+                "nbobicraft": {
+					"texture": "nbobicraft",
+					"render_method": "alpha_test"
+				},
+                "nares": {
+					"texture": "nares",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:market": {},
+            "minecraft:selection_box": {
+                "origin": [ -5, 0, -2 ],
+                "size": [ 10, 16, 6 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -5, 0, -2 ],
+                "size": [ 10, 15, 6 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:nada"
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		]
+	}
+}

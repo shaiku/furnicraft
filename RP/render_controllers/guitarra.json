@@ -1,0 +1,10 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+      "controller.render.guitarra_item": {
+        "geometry": "Geometry.default",
+        "materials": [ { "*": "variable.is_enchanted ? Material.enchanted : Material.default","Material.gray","Material.yellow","Material.white","Material.brown","Material.red" } ],
+        "textures": [ "Texture.default", "Texture.enchanted", "Texture.gray", "Texture.yellow", "Texture.white", "Texture.brown", "Texture.red" ]
+      }
+    }
+}

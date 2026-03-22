@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:lights_three",
+      "materials": { "default": "slime_outer" },
+      "textures": {
+        "spawn": "textures/blocks/lights/off",
+        "despawn": "textures/blocks/lights/off",
+        "blue": "textures/blocks/lights/blue",
+        "green": "textures/blocks/lights/green",
+        "red": "textures/blocks/lights/red",
+        "purple": "textures/blocks/lights/purple",
+        "off": "textures/blocks/lights/off"
+      },
+      "geometry": {
+        "default": "geometry.lights_concerts_entity"
+      },
+      "animations": {
+        "move": "animation.lights_concerts_entitty.one"
+      },
+      "animation_controllers": [
+        { "move": "controller.animation.ventilador.move" }
+      ],
+      "render_controllers": [ "controller.render.lights" ],
+      "spawn_egg": {
+        "texture": "humanos",
+		"texture_index": 0
+      }
+    }
+  }
+}

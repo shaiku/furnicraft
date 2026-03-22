@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:cuarzo"
+    },
+    "tags": [ "crafting_table", "furnicraft", "stonecutter" ],
+    "pattern": [
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:quartz_block"
+      }
+    },
+    "result": {
+      "item": "furnicraft:block",
+      "count": 4
+    },
+    "priority": 1,
+    "unlock": [
+      {
+        "item": "minecraft:quartz_block"
+      },
+      {
+        "item": "minecraft:quartz"
+      }
+    ]
+  }
+}

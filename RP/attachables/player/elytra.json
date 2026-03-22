@@ -1,0 +1,48 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "minecraft:elytra",
+      "materials": {
+        "default": "elytra",
+        "enchanted": "elytra_glint"
+      },
+      "textures": {
+        "default": "textures/models/armor/elytra",
+        "enchanted": "textures/misc/enchanted_actor_glint"
+      },
+      "geometry": {
+        "default": "geometry.elytra"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+	    "particle_controller":"controller.animation.elytra.particles",
+        "default": "animation.elytra.default",
+        "gliding": "animation.elytra.gliding",
+        "sneaking": "animation.elytra.sneaking",
+        "sleeping": "animation.elytra.sleeping",
+        "swimming": "animation.elytra.swimming",
+        "cosplay_3rd": "animation.elytra.furnicraft.off"
+      },
+      "scripts": {
+        "parent_setup": "variable.chest_layer_visible = 0.0;",
+        "animate": [
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:dragon_wings_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:raccoon_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:cape_item')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:demon_wings')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:fairy_wings_item')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:dragon_wings_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:demon_wings')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:fairy_wings_item')"},
+	      {"default_controller":"!q.is_name_any('§§')"},
+	      {"particle_controller":"!q.is_name_any('§§')"}
+        ]
+      },
+      "particle_effects":{
+	"trail":"act:elytra_trails"
+      },
+      "render_controllers": [ "controller.render.armor" ]
+    }
+  }
+}

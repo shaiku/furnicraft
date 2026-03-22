@@ -1,0 +1,195 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:jeria_pop",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				},
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.toyspop"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.furnicraft",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "fjeria",
+					"render_method": "alpha_test"
+				},
+				"skin": {
+					"texture": "fjeria",
+					"render_method": "alpha_test"
+				},
+				"name": {
+					"texture": "npatreon",
+					"render_method": "alpha_test"
+				},
+				"claywhite": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+				"top": {
+					"texture": "grass_carried_top",
+					"render_method": "opaque"
+				},
+				"side": {
+					"texture": "grass_carried",
+					"render_method": "opaque"
+				},
+                "stone": {
+					"texture": "stone",
+					"render_method": "opaque"
+				},
+                "logos": {
+					"texture": "furnipop",
+					"render_method": "alpha_test"
+				},
+                "nada": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:pops": {},
+            "minecraft:selection_box": {
+				"origin": [-6,0,-4],
+				"size": [12,14,8]
+			},
+			"minecraft:collision_box": {
+				"origin": [-6,0,-4],
+				"size": [12,14,8]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+					"minecraft:geometry": "geometry.toys_2",
+                    "minecraft:custom_components": [
+                      "furnicraft:open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+					"minecraft:geometry": "geometry.toys_3",
+                    "minecraft:custom_components": [
+                      "furnicraft:close"
+                    ],
+                    "minecraft:tick": {
+                        "interval_range": [101,101],
+                        "looping": false
+				    }
+				}
+            },
+
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, -0.07, 0],
+				        "scale": [0.8, 0.8, 0.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, -0.07, 0],
+				        "scale": [0.8, 0.8, 0.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, -0.07, 0],
+				        "scale": [0.8, 0.8, 0.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, -0.07, 0],
+				        "scale": [0.8, 0.8, 0.8]
+					}
+				}
+			},
+			///
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,90,0],
+				        "translation": [0.28, -0.07, 0],
+				        "scale": [0.8, 0.8, 0.8]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,270,0],
+				        "translation": [-0.28, -0.07, 0],
+				        "scale": [0.8, 0.8, 0.8]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,180,0],
+				        "translation": [0, -0.07, -0.28],
+				        "scale": [0.8, 0.8, 0.8]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,0,0],
+				        "translation": [0, -0.07, 0.28],
+				        "scale": [0.8, 0.8, 0.8]
+			        }
+				}
+			}
+		]
+	}
+}

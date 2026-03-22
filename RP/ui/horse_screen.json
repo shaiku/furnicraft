@@ -1,0 +1,624 @@
+{
+  "namespace": "horse",
+
+  "renderer_bg": {
+    "type": "image",
+    "texture": "textures/ui/hollow_1"
+  },
+  "renderer_bg2": {
+    "type": "image",
+    "texture": "textures/ui/hollow_2"
+  },
+  "renderer_bg3": {
+    "type": "image",
+    "texture": "textures/ui/hollow_3"
+  },
+  "renderer_bg4": {
+    "type": "image",
+    "texture": "textures/ui/hollow_4"
+  },
+  "renderer_bg5": {
+    "type": "image",
+    "texture": "textures/ui/hollow_4"
+  },
+  "overlay_image": {
+    "type": "image",
+    "alpha": 0.0
+  },
+  "saddle_image@horse.overlay_image": {
+    "texture": "textures/ui/empty_horse_slot_saddle"
+  },
+
+  "armor_image@horse.overlay_image": {
+    "texture": "textures/ui/empty_horse_slot_armor"
+  },
+
+  "carpet_image@horse.overlay_image": {
+    "texture": "textures/ui/empty_llama_slot_carpet"
+  },
+  "equip_grid": {
+    "type": "grid",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "offset": [ 6.5, 6.5 ],
+    "collection_name": "horse_equip_items",
+    "grid_item_template": "@common.container_item",
+    "grid_dimension_binding": "#equip_grid_dimensions",
+    "$item_collection_name": "horse_equip_items",
+    "bindings": [
+      {
+        "binding_name": "#equip_grid_dimensions"
+      }
+    ]
+  },
+
+  "inv_grid": {
+    "type": "grid",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "offset": [ 0, 0 ],
+    "layer": 3,
+    "collection_name": "container_items",
+    "grid_item_template": "@common.container_item",
+    "grid_dimension_binding": "#inv_grid_dimensions",
+    "$item_collection_name": "container_items",
+    "bindings": [
+      {
+        "binding_name": "#inv_grid_dimensions"
+      }
+    ]
+  },
+
+  "inv_bg_panel": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 0, 0 ],
+    "size": [ 162, 54 ],
+    "layer": 2,
+    "controls": [
+      { "cell_image@common.cell_image": { } }
+    ]
+  },
+  "inv_bg4_panel": {
+    "type": "panel",
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [ -74, 46 ],
+    "size": [ 316, 70	],
+    "layer": 2,
+    "controls": [
+      {
+        "horses_label@horse.inv_grid": {
+          "layer": 3
+        }
+      },
+      {
+        "horse9_label@horse.inv_bg_panel": {
+          "layer": 3
+        }
+      },
+      {
+        "horse8_label@horse.name_label": {
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "inv_bg3_panel": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [ -37.5, 144 ],
+    "size": [ 32, 50	],
+    "layer": 2,
+    "controls": [
+      {
+        "renderer_bg@horse.renderer_bg4": {
+          "layer": 3
+        }
+      },
+      {
+        "horse7_label@horse.equip_grid": {
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "inv_bg5_panel": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [ -18.5, 2 ],
+    "size": [ 126, 50	],
+    "layer": 2,
+    "controls": [
+      {
+        "renderer_bg@horse.renderer_bg4": {
+          "layer": 3
+        }
+      },
+      {
+        "horses_label@horse.anillo_label": {
+          "layer": 3
+        }
+      },
+      {
+        "horse2_label@horse.vida_label": {
+          "layer": 3
+        }
+      },
+      {
+        "horse3_label@horse.comida_label": {
+          "layer": 3
+        }
+      },
+      {
+        "horse4_label@horse.animo_label": {
+          "layer": 3
+        }
+      },
+      {
+        "horse5_label@horse.perso_label": {
+          "layer": 3
+        }
+      },
+      {
+        "horse6_label@horse.camera_renderer": {
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "inv_bg69_panel": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ -112, 140 ],
+    "size": [ 400, 105	],
+    "layer": 0,
+    "controls": [
+      {
+        "renderer5_bg@horse.renderer_bg5": {
+          "layer": 0
+        }
+      }
+    ]
+  },
+    "inv_panel3": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 37, 18 ],
+    "controls": [
+      {
+        "inv_bg_panel@horse.inv_bg3_panel": {
+          "layer": 3
+        }
+      }
+    ]
+  },
+    "inv_panel4": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 43, 18 ],
+    "controls": [
+      {
+        "inv_bg4_panel@horse.inv_bg4_panel": {
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "horse_label@common.section_heading_label": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [ -0, 7 ],
+    "text": "$container_title",
+    "layer": 2
+  },
+  "anillo_label@common.section_heading_label": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [ -50, 10 ],
+    "text": "fca_text.name",
+    "layer": 2
+  },
+  "vida_label@common.section_heading_label": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 20,6 ],
+    "text": "fca2_text.name",
+    "layer": 2
+  },
+  "comida_label@common.section_heading_label": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 20, 15 ],
+    "text": "fca3_text.name",
+    "layer": 2
+  },
+  "animo_label@common.section_heading_label": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+  "offset": [ 7, 25 ],
+    "text": "fca4_text.name",
+    "layer": 2
+  },
+  "perso_label@common.section_heading_label": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+  "offset": [ 7, 35 ],
+    "text": "fca5_text.name",
+    "layer": 2
+  },
+  "name_label@common.section_heading_label": {
+    "type": "label",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "layer": 5,
+    "offset": [ 40, 40 ],
+    "text":"#playername",
+    "bindings": [
+      {
+        "binding_name": "#playername_visible",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+  "heart_renderer": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "type": "custom",
+    "size": [ 1, 1 ],
+    "offset": [ -50, 20 ],
+    "renderer": "heart_renderer",
+    "layer": 1,
+    "bindings": [
+      {
+        "binding_name": "#show_survival_ui",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+  "equip_panel": {
+    "type": "panel",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "equip_grid@horse.equip_grid": { } },
+      {
+        "saddle@horse.saddle_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [ 16, 16 ],
+          "offset": [ 1, 1 ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_saddle_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "armor_0@horse.armor_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [ 16, 16 ],
+          "offset": [ 1, 1 ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_only_armor_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "carpet_0@horse.carpet_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [ 16, 16 ],
+          "offset": [ 1, 1 ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_only_carpet_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "armor_1@horse.armor_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [ 16, 16 ],
+          "offset": [ 1, 19 ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_armor_and_saddle_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "carpet_1@horse.carpet_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [ 16, 16 ],
+          "offset": [ 1, 19 ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_carpet_and_saddle_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "inv_panel": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 43, 18 ],
+    "controls": [
+      { "inv_bg_panel@horse.inv_bg_panel": { } },
+      { "inv_grid@horse.inv_grid": { } }
+    ]
+  },
+  "close_button_base": {
+    "type": "button",
+    "size": [ 21, 21 ],
+    "layer": 10,
+    "offset": [ -2, 2 ],
+    "locked_control": "",
+    "default_control": "default",
+    "hover_control": "hover",
+    "pressed_control": "pressed",
+    "focus_enabled": false,
+    "$close_button_panel_size": [ 15, 15 ],
+    "$close_button_to_button_id": "button.menu_exit",
+
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$close_button_to_button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "$close_button_to_button_id",
+        "mapping_type": "focused"
+      },
+      {
+        // Catch ESC here too
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "$close_button_to_button_id",
+        "mapping_type": "global"
+      }
+    ],
+    "controls": [
+      {
+        "default@common.close_button_panel": {
+          "$close_button_texture": "$default_texture"
+        }
+      },
+      {
+        "hover@common.close_button_panel": {
+          "$close_button_texture": "$hover_texture"
+        }
+      },
+      {
+        "pressed@common.close_button_panel": {
+          "$close_button_texture": "$pressed_texture"
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "$visibility_binding_name",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+
+  "x_close_button@common.close_button": {
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$close_button_to_button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "$close_button_to_button_id",
+        "mapping_type": "focused"
+      },
+      {
+        // Catch ESC here too
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "$close_button_to_button_id",
+        "mapping_type": "global"
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "$visibility_binding_name",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+
+  // Visibility binding overtakes ignore condition, so wrap in parent that can ignore, then child can bind visibility
+  "ignorable_x_close_button": {
+    "type": "panel",
+    "size": [ "100%c", "100%c" ],
+    "controls": [
+      { "button@npc_interact.x_close_button": {} }
+    ]
+  },
+  "player_render": {
+    "type": "panel",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [ 0, 0 ],
+    "size": [ 166, 166 ],
+    "controls": [
+      {
+        "renderer_bg@horse.renderer_bg2": {
+          "layer": 3
+        }
+      },
+      {
+        "horse_custom_panel": {
+          "type": "panel",
+          "size": [ "40%", "40%" ],
+          "offset": [ 0, -25 ],
+
+          "controls": [
+            {
+              "player_renderer": {
+                "type": "custom",
+                "renderer": "live_player_renderer",
+                "property_bag": {
+                  "#look_at_cursor": true
+                },
+                "animation_reset_name": "screen_animation_reset",
+                "anims": [
+                  "@common.screen_exit_size_animation_push",
+                  "@common.screen_exit_size_animation_pop",
+                  "@common.screen_entrance_size_animation_push",
+                  "@common.screen_entrance_size_animation_pop"
+                ],
+                "layer": 8,
+                "anchor_from": "top_left",
+                "anchor_to": "top_left"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "horse_renderer": {
+    "type": "panel",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [ 0, 0 ],
+    "size": [ 166, 166 ],
+    "controls": [
+      {
+        "renderer_bg@horse.renderer_bg": {
+          "layer": 3
+        }
+      },
+      {
+        "horse_custom_panel": {
+          "type": "panel",
+          "size": [ 60, 60],
+          "offset": [ 0, 65 ],
+
+          "controls": [
+            {
+              "player_custom": {
+                "type": "custom",
+                "property_bag": {
+                  "#look_at_cursor": true
+                },
+                "animation_reset_name": "screen_animation_reset",
+                "anims": [
+                  "@common.screen_exit_size_animation_push",
+                  "@common.screen_exit_size_animation_pop",
+                  "@common.screen_entrance_size_animation_push",
+                  "@common.screen_entrance_size_animation_pop"
+                ],
+                "renderer": "live_horse_renderer",
+                "layer": 8,
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "bindings": [
+                  {
+                    "binding_name": "#entity_id"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  //---------------------------------------------------------------------------
+  // Screens
+  //---------------------------------------------------------------------------
+
+  "horse_panel": {
+    "type": "panel",
+    "offset": [ 0, -32 ],
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      { "flying_item_renderer@common.flying_item_renderer": {} },
+      { "selected_item_details_factory@common.selected_item_details_factory": {} },
+      { "item_lock_notification_factory@common.item_lock_notification_factory": {} },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "controls": [
+            {
+              "button@npc_interact.x_close_button": {
+                "offset": [ 111, 142 ]
+              }
+            },
+            {
+              "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {
+                "offset": [ 108, 74 ]
+              }
+            },
+            {
+              "hotbar_grid_template@common.hotbar_grid_template": {
+                "offset": [ 0, 70 ]
+              }
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {
+                "offset": [ 0, 0 ]
+              }
+            },			
+            { "inv_panel3@horse.inv_panel3": {} },
+            { "inv_panel4@horse.inv_panel4": {} },
+            { "inv_panel5@horse.inv_bg69_panel": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+
+  "horse_screen@common.inventory_screen_common": {
+    "$close_on_player_hurt|default": false,
+    "close_on_player_hurt": "$close_on_player_hurt",
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "horse.horse_panel",
+        "$screen_bg_content": "common.screen_background1"
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "horse.horse_panel",
+        "$screen_bg_content": "common.screen_background1",
+        "$close_on_player_hurt": true
+      }
+    ]
+  }
+}

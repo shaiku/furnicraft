@@ -1,0 +1,176 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.cookie_jar",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 0.5, 0]
+			},
+			"bones": [
+				{
+					"name": "base",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-4, 8, -4],
+							"size": [8, 2, 8],
+							"inflate": 0.2,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 4], "material_instance": "color"},
+								"east": {"uv": [0, 0], "uv_size": [16, 4], "material_instance": "color"},
+								"south": {"uv": [0, 0], "uv_size": [16, 4], "material_instance": "color"},
+								"west": {"uv": [0, 0], "uv_size": [16, 4], "material_instance": "color"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "color"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "color"}
+							}
+						},
+						{
+							"origin": [-3.75, 0.5, -3.75],
+							"size": [7.5, 7.5, 7.5],
+							"uv": {
+								"north": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "glass"},
+								"east": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "glass"},
+								"south": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "glass"},
+								"west": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "glass"},
+								"down": {"uv": [10, 10], "uv_size": [-4, -4], "material_instance": "glass"}
+							}
+						},
+						{
+							"origin": [-4, 0, -4],
+							"size": [8, 8, 8],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "glass"}
+							}
+						}
+					]
+				},
+				{
+					"name": "one",
+					"pivot": [0, 0, 0.4],
+					"cubes": [
+						{
+							"origin": [-3.5, 0.5, -3.1],
+							"size": [5, 1, 5],
+							"uv": {
+								"north": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"east": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"south": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"west": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"up": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"},
+								"down": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"}
+							}
+						}
+					]
+				},
+				{
+					"name": "two",
+					"pivot": [0.5, 1.5, 0.55],
+					"cubes": [
+						{
+							"origin": [-2.2, 1.5, -1.95],
+							"size": [5, 1, 5],
+							"pivot": [0.3, 1.5, 0.55],
+							"rotation": [-148, -75, 155],
+							"uv": {
+								"north": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"east": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"south": {"uv": [4, 3], "uv_size": [8, 1], "material_instance": "cookie"},
+								"west": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"up": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"},
+								"down": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"}
+							}
+						}
+					]
+				},
+				{
+					"name": "three",
+					"pivot": [-0.75, 2.75, -0.6],
+					"cubes": [
+						{
+							"origin": [-3.05, 2.75, -3.1],
+							"size": [5, 1, 5],
+							"pivot": [-0.55, 2.75, -0.6],
+							"rotation": [3, 9, -11],
+							"uv": {
+								"north": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"east": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"south": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"west": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"up": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"},
+								"down": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"}
+							}
+						}
+					]
+				},
+				{
+					"name": "four",
+					"pivot": [0, 3.5, -0.75],
+					"cubes": [
+						{
+							"origin": [-3.8, 4, -4.45],
+							"size": [5, 1, 5],
+							"pivot": [-0.3, 3.5, -0.95],
+							"rotation": [-180, 20, 180],
+							"uv": {
+								"north": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"east": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"south": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"west": {"uv": [4, 3], "uv_size": [8, 1], "material_instance": "cookie"},
+								"up": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"},
+								"down": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"}
+							}
+						}
+					]
+				},
+				{
+					"name": "five",
+					"pivot": [0.5, 5, 0],
+					"cubes": [
+						{
+							"origin": [-2.4, 5, -2.5],
+							"size": [5, 1, 5],
+							"pivot": [0.1, 5, 0],
+							"rotation": [17.08393, 55.83725, 11.23227],
+							"uv": {
+								"north": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"east": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"south": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"west": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"up": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"},
+								"down": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"}
+							}
+						}
+					]
+				},
+				{
+					"name": "six",
+					"pivot": [-0.75, 6.25, -0.75],
+					"cubes": [
+						{
+							"origin": [-3.25, 6.25, -3.25],
+							"size": [5, 1, 5],
+							"pivot": [-0.75, 6.25, -0.75],
+							"rotation": [-173.19266, 10.63796, -168.94475],
+							"uv": {
+								"north": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"east": {"uv": [4, 6], "uv_size": [8, 1], "material_instance": "cookie"},
+								"south": {"uv": [4, 9], "uv_size": [8, 1], "material_instance": "cookie"},
+								"west": {"uv": [4, 3], "uv_size": [8, 1], "material_instance": "cookie"},
+								"up": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"},
+								"down": {"uv": [12, 11], "uv_size": [-8, -8], "material_instance": "cookie"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

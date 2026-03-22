@@ -1,0 +1,594 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:nature_roof_windows_one",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true],
+                "furnicraft:materials": ["dirt", "grass_block", "podzol", "mycelium", "moss_block", "snow", "sand", "red_sand", "clay", "mud", "azalea", "flowering_azalea"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.wroof.one"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.windows_roof",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,10,16]
+			},
+			"tag:roof_windows": {},
+			"minecraft:custom_components": [
+			  "furnicraft:material_acacia_planks",
+			  "furnicraft:material_birch_planks",
+			  "furnicraft:material_cherry_planks",
+			  "furnicraft:material_dark_oak_planks",
+			  "furnicraft:material_jungle_planks",
+			  "furnicraft:material_mangrove_planks",
+			  "furnicraft:material_oak_planks",
+			  "furnicraft:material_spruce_planks",
+			  "furnicraft:material_crimson_planks",
+			  "furnicraft:material_warped_planks",
+			  "furnicraft:material_bamboo_planks",
+			  "furnicraft:material_bamboo_mosaic_planks"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ],
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,10,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.windows_roof_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"open": false,
+			        		"close": true
+			        	}
+			        }
+				}
+            },
+			
+            
+
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'dirt' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "dirt",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "dirt",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_grass_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'grass_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "grass_carried_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "grass_carried_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_podzol",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'podzol' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "dirt_podzol_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "dirt_podzol_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_mycelium",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'mycelium' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mycelium_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "mycelium_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_moss_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'moss_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "moss_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "moss_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_snow",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'snow' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "snow",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "snow",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_sand",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'sand' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "sandstone_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "sandstone_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_red_sand",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'red_sand' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "redsandstone_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "redsandstone_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_clay",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'clay' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "clay",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "clay",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_mud",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'mud' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mud",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "mud",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_azalea",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'azalea' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "azalea_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "azalea_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_flowering_azalea",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'flowering_azalea' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "flowering_azalea_top",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "flowering_azalea_top",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_dirt",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ]
+				}
+            },
+			
+			
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+                      "furnicraft:roof_windows_close",
+			          "furnicraft:material_dirt",
+			          "furnicraft:material_grass_block",
+			          "furnicraft:material_podzol",
+			          "furnicraft:material_mycelium",
+			          "furnicraft:material_moss_block",
+			          "furnicraft:material_snow",
+			          "furnicraft:material_sand",
+			          "furnicraft:material_red_sand",
+			          "furnicraft:material_clay",
+			          "furnicraft:material_mud",
+			          "furnicraft:material_azalea",
+			          "furnicraft:material_flowering_azalea"
+                    ],
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,0,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.windows_roof_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"open": true,
+			        		"close": false
+			        	}
+			        }
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			}
+		]
+	}
+}

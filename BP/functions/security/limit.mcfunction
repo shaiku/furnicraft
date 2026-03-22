@@ -1,0 +1,2 @@
+execute if entity @s run tellraw @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=8] {"rawtext": [{"translate":"sclimit_text.name"}]}
+execute if entity @s run playsound block.false_permissions @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=8] ~~~ 0.5

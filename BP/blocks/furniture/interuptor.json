@@ -1,0 +1,273 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:interuptor_luz",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				},
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.furnicraft"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.interuptor_1",
+			"minecraft:material_instances": {
+				"*": {
+					"render_method": "alpha_test",
+					"texture": "block"
+				},
+				"on": {
+					"render_method": "alpha_test",
+					"texture": "block"
+				},
+				"off": {
+					"render_method": "alpha_test",
+					"texture": "block"
+				},
+				"claygris": {
+					"render_method": "opaque",
+					"texture": "clay_cyan"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:tv": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-1],
+				"size": [16,11,2]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-0],
+				"size": [16,11,1]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+                      "furnicraft:lights_off",
+                      "furnicraft:click_on"
+                    ],
+			        "minecraft:light_emission": 0,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:material_instances": {
+				        "*": {
+					        "render_method": "alpha_test",
+					        "texture": "block"
+				        },
+				        "on": {
+					        "render_method": "alpha_test",
+					        "texture": "nada"
+				        },
+				        "off": {
+					        "render_method": "alpha_test",
+					        "texture": "block"
+				        },
+				        "claygris": {
+					        "render_method": "opaque",
+					        "texture": "clay_cyan"
+				        }
+				    }
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+                      "furnicraft:lights_on",
+                      "furnicraft:click_on"
+                    ],
+                    "minecraft:tick": {
+                        "interval_range": [101,101],
+                        "looping": false
+                    },
+			        "minecraft:light_emission": 0,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:material_instances": {
+				        "*": {
+					        "render_method": "alpha_test",
+					        "texture": "block"
+				        },
+				        "on": {
+					        "render_method": "alpha_test",
+					        "texture": "block"
+				        },
+				        "off": {
+					        "render_method": "alpha_test",
+					        "texture": "nada"
+				        },
+				        "claygris": {
+					        "render_method": "opaque",
+					        "texture": "clay_cyan"
+				        }
+				    }
+				}
+            },
+
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_1",
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_1",
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_1",
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_1",
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,0,-3.5],
+				        "size": [5,2,7]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			},
+			
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_2",
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        },
+					"minecraft:transformation": {
+                        "rotation": [0,90,0]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_2",
+					"minecraft:transformation": {
+                        "rotation": [0,270,0]
+                    },
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_2",
+					"minecraft:transformation": {
+                        "rotation": [0,180,0]
+                    },
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+					"minecraft:geometry": "geometry.interuptor_2",
+					"minecraft:transformation": {
+                        "rotation": [0,0,0]
+                    },
+			        "minecraft:selection_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        },
+			        "minecraft:collision_box": {
+				        "origin": [-2.5,6,6],
+				        "size": [5,7,2]
+			        }
+				}
+			}
+		]
+	}
+}

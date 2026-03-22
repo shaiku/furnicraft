@@ -1,0 +1,120 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:concerts_lights_three",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.concerts"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.lights_concerts",
+			    "bone_visibility": {
+			 		"lights_three": true,
+					"lights_two": false,
+					"lights_one": false
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+				"gray": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+				"light_gray": {
+					"texture": "concrete_silver",
+					"render_method": "opaque"
+				},
+				"black": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+				"lights_red": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+				"lights_blue": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+				"lights_green": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+				"lights_purple": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 10,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 0, 16 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

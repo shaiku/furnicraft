@@ -1,0 +1,102 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:large_dumbbell",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.gym"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.large_dumbbell",
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+                "silver": {
+				    "texture": "concrete_silver",
+				    "render_method": "opaque"
+				},
+                "white": {
+				    "texture": "concrete_blanco",
+				    "render_method": "opaque"
+				},
+                "gray": {
+				    "texture": "concrete_gris",
+				    "render_method": "opaque"
+				}
+			},
+			"tag:gym": {},
+			"minecraft:collision_box": {
+				"origin": [-8,2,-1],
+				"size": [16,2,2]
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-3],
+				"size": [16,6,6]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:large_dumbbell"
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,128 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:market_check",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.market"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.market_check",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_gris",
+					"render_method": "alpha_test"
+				},
+                "claysilver": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+                "clayred": {
+					"texture": "concrete_rojo",
+					"render_method": "opaque"
+				},
+                "clayblack": {
+					"texture": "concrete_lima",
+					"render_method": "opaque"
+				},
+                "block": {
+					"texture": "block",
+					"render_method": "opaque"
+				},
+                "glass": {
+					"texture": "glass",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:market": {},
+            "minecraft:selection_box": {
+                "origin": [ -7, 0, -7 ],
+                "size": [ 14, 1, 14 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -7, 0, 3.5 ],
+                "size": [ 14, 13, 3.5 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+			          "furnicraft:market_check"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+			          "furnicraft:market_check"
+                    ],
+                    "minecraft:tick": {
+                        "interval_range": [101,101],
+                        "looping": false
+				    }
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

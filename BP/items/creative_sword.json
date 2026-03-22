@@ -1,0 +1,35 @@
+{
+	"format_version": "1.21.40",
+	"minecraft:item": {
+		"description": {
+			"identifier": "furnicraft:creative_sword",
+            "menu_category": {
+              "category": "equipment",
+              "is_hidden_in_commands": false
+            }
+		},
+		"components": {
+			"minecraft:max_stack_size": 1,
+            "minecraft:foil": true,
+            "minecraft:hand_equipped": true,
+            "minecraft:can_destroy_in_creative": false,
+			"minecraft:icon":{
+  			  "textures": {
+   			     "default": "creative_sword"
+   			 }
+			},
+			"minecraft:tags": {
+  			  "tags": [
+  			      "minecraft:is_sword"
+   			 ]
+			},
+			"minecraft:damage": {
+ 			   "value": 250
+			},
+			"minecraft:creative_category": {
+				"parent": "itemGroup.name.cosplay"
+			}
+		},
+		"events": {}
+	}
+}

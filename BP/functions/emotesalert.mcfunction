@@ -1,0 +1,1 @@
+execute if entity @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},m=survival] run titleraw @p[r=1] actionbar {"rawtext": [{"translate":"emo3_text.name"}]}

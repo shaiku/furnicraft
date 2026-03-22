@@ -1,0 +1,103 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:backpack_inventory",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "furnicraft:off": {
+          "minecraft:collision_box": {
+            "width": 0.0,
+            "height": 0.0
+          }
+       },
+      "furnicraft:on": {
+          "minecraft:collision_box": {
+            "width": 0.4,
+            "height": 0.4
+          },
+          "minecraft:custom_hit_test": {
+              "hitboxes": [
+                  {
+                      "pivot": [0, 0, 0],
+                      "width": 0.4,
+                      "height": 0.4
+                  }
+              ]
+          }
+       }
+    },
+    "components": {
+      "minecraft:tameable": {},
+      "minecraft:type_family": {
+        "family": [ "backpack" ]
+      },
+      "minecraft:breathable": {
+        "breathes_solids": true,
+        "breathes_lava": true,
+        "generates_bubbles": false
+      },
+      "minecraft:inventory": {
+        "container_type": "inventory",
+        "inventory_size": 54,
+        "restrict_to_owner": false,
+        "private": false
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "cause": "all",
+          "deals_damage": false
+        }
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:health": {
+        "value": 9,
+        "max": 9
+      },
+      "minecraft:nameable": {
+        "allow_name_tag_renaming": false,
+        "always_show": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1
+      },
+      "minecraft:physics": {
+        "has_collision": false,
+        "has_gravity": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    },
+    "events": {
+      "furnicraft:off": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:on"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:off"
+          ]
+        }
+      },
+      "furnicraft:on": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:off"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:on"
+          ]
+        }
+      }
+    }
+  }
+}

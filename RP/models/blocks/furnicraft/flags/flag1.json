@@ -1,0 +1,193 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.flag1",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "body5",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "body2",
+					"parent": "body5",
+					"pivot": [0, 43, -3.5],
+					"cubes": [
+						{
+							"origin": [-6, 4, -1.5],
+							"size": [12, 24, 1],
+							"uv": {
+								"north": {"uv": [1, 1], "uv_size": [20, 40]},
+								"east": {"uv": [0, 1], "uv_size": [1, 40]},
+								"south": {"uv": [22, 1], "uv_size": [20, 40]},
+								"west": {"uv": [21, 1], "uv_size": [1, 40]},
+								"up": {"uv": [1, 0], "uv_size": [20, 1]},
+								"down": {"uv": [21, 1], "uv_size": [20, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "body",
+					"parent": "body5",
+					"pivot": [0, 13, 4.5],
+					"cubes": [
+						{
+							"origin": [-0.5, 0, -0.5],
+							"size": [1, 27, 1],
+							"uv": {
+								"north": {"uv": [46, 2], "uv_size": [2, 42], "material_instance": "wood"},
+								"east": {"uv": [44, 2], "uv_size": [2, 42], "material_instance": "wood"},
+								"south": {"uv": [50, 2], "uv_size": [2, 42], "material_instance": "wood"},
+								"west": {"uv": [48, 2], "uv_size": [2, 42], "material_instance": "wood"},
+								"up": {"uv": [46, 0], "uv_size": [2, 2], "material_instance": "wood"},
+								"down": {"uv": [48, 2], "uv_size": [2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-5, 27, -0.5],
+							"size": [10, 1, 1],
+							"uv": {
+								"north": {"uv": [2, 44], "uv_size": [20, 2], "material_instance": "wood"},
+								"east": {"uv": [0, 44], "uv_size": [2, 2], "material_instance": "wood"},
+								"south": {"uv": [24, 44], "uv_size": [20, 2], "material_instance": "wood"},
+								"west": {"uv": [22, 44], "uv_size": [2, 2], "material_instance": "wood"},
+								"up": {"uv": [2, 42], "uv_size": [20, 2], "material_instance": "wood"},
+								"down": {"uv": [22, 44], "uv_size": [20, -2], "material_instance": "wood"}
+							}
+						}
+					]
+				},
+				{
+					"name": "body4",
+					"parent": "body",
+					"pivot": [0, 13, 4.5],
+					"cubes": [
+						{
+							"origin": [-4.5, 0, -0.5],
+							"size": [4, 1, 1],
+							"uv": {
+								"north": {"uv": [4, 43], "uv_size": [4, 1], "material_instance": "wood"},
+								"east": {"uv": [3, 43], "uv_size": [1, 1], "material_instance": "wood"},
+								"south": {"uv": [9, 43], "uv_size": [4, 1], "material_instance": "wood"},
+								"west": {"uv": [8, 43], "uv_size": [1, 1], "material_instance": "wood"},
+								"up": {"uv": [4, 42], "uv_size": [4, 1], "material_instance": "wood"},
+								"down": {"uv": [8, 43], "uv_size": [4, -1], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [0.5, 0, -0.5],
+							"size": [4, 1, 1],
+							"uv": {
+								"north": {"uv": [8, 43], "uv_size": [-4, 1], "material_instance": "wood"},
+								"east": {"uv": [9, 43], "uv_size": [-1, 1], "material_instance": "wood"},
+								"south": {"uv": [13, 43], "uv_size": [-4, 1], "material_instance": "wood"},
+								"west": {"uv": [4, 43], "uv_size": [-1, 1], "material_instance": "wood"},
+								"up": {"uv": [8, 42], "uv_size": [-4, 1], "material_instance": "wood"},
+								"down": {"uv": [12, 43], "uv_size": [-4, -1], "material_instance": "wood"}
+							}
+						}
+					]
+				},
+				{
+					"name": "body3",
+					"parent": "body4",
+					"pivot": [0, 13, 4.5],
+					"rotation": [0, -90, 0],
+					"cubes": [
+						{
+							"origin": [-4, 0, 4],
+							"size": [4, 1, 1],
+							"uv": {
+								"north": {"uv": [8, 43], "uv_size": [-4, 1], "material_instance": "wood"},
+								"east": {"uv": [9, 43], "uv_size": [-1, 1], "material_instance": "wood"},
+								"south": {"uv": [13, 43], "uv_size": [-4, 1], "material_instance": "wood"},
+								"west": {"uv": [4, 43], "uv_size": [-1, 1], "material_instance": "wood"},
+								"up": {"uv": [8, 42], "uv_size": [-4, 1], "material_instance": "wood"},
+								"down": {"uv": [12, 43], "uv_size": [-4, -1], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-9, 0, 4],
+							"size": [4, 1, 1],
+							"uv": {
+								"north": {"uv": [4, 43], "uv_size": [4, 1], "material_instance": "wood"},
+								"east": {"uv": [3, 43], "uv_size": [1, 1], "material_instance": "wood"},
+								"south": {"uv": [9, 43], "uv_size": [4, 1], "material_instance": "wood"},
+								"west": {"uv": [8, 43], "uv_size": [1, 1], "material_instance": "wood"},
+								"up": {"uv": [4, 42], "uv_size": [4, 1], "material_instance": "wood"},
+								"down": {"uv": [8, 43], "uv_size": [4, -1], "material_instance": "wood"}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [71, 0, 0],
+					"translation": [0, -0.5, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [71, 0, 0],
+					"translation": [0, -0.5, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 87, 0],
+					"translation": [3.25, 2, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 87, 0],
+					"translation": [3.25, 2, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.3, 0.3, 0.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [30, -135, 0],
+					"translation": [-0.25, -3, 0],
+					"scale": [0.55, 0.55, 0.55],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": true
+				},
+				"head": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 12.75, -0.25],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"fixed": {
+					"rotation": [0, 0, 0],
+					"translation": [0, -3, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

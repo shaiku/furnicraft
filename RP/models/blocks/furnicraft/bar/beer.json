@@ -1,0 +1,207 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.beer",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [2, 3, -3],
+					"cubes": [
+						{
+							"origin": [-3, 2.3, -3],
+							"size": [6, 4.25, 6],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "liquid"},
+								"east": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "liquid"},
+								"south": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "liquid"},
+								"west": {"uv": [6, 6], "uv_size": [4, 4], "material_instance": "liquid"},
+								"up": {"uv": [10, 10], "uv_size": [-4, -4], "material_instance": "liquid"},
+								"down": {"uv": [10, 10], "uv_size": [-4, -4], "material_instance": "liquid"}
+							}
+						},
+						{
+							"origin": [3, 0, -3],
+							"size": [1, 8, 6],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"south": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"up": {"uv": [4, 11], "uv_size": [-1, -6], "material_instance": "wood"},
+								"down": {"uv": [3, 11], "uv_size": [-1, -6], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-3, 0, 3],
+							"size": [6, 8, 1],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"east": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"west": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"up": {"uv": [6, 1], "uv_size": [-6, -1], "material_instance": "wood"},
+								"down": {"uv": [6, 1], "uv_size": [-6, -1], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-3, 0, -3],
+							"size": [6, 0.5, 6],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [6, 0.5], "material_instance": "wood2"},
+								"east": {"uv": [0, 0], "uv_size": [6, 0.5], "material_instance": "wood2"},
+								"south": {"uv": [0, 0], "uv_size": [6, 0.5], "material_instance": "wood2"},
+								"west": {"uv": [0, 0], "uv_size": [6, 0.5], "material_instance": "wood2"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "wood2"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "wood2"}
+							}
+						},
+						{
+							"origin": [-3, 0, -4],
+							"size": [6, 8, 1],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"east": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"west": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"up": {"uv": [6, 1], "uv_size": [-6, -1], "material_instance": "wood"},
+								"down": {"uv": [6, 1], "uv_size": [-6, -1], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-4, 0, -3],
+							"size": [1, 8, 6],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"south": {"uv": [2, 0], "uv_size": [2, 16], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "wood"},
+								"up": {"uv": [3, 11], "uv_size": [-1, -6], "material_instance": "wood"},
+								"down": {"uv": [3, 11], "uv_size": [-1, -6], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-0.5, 5.5, -5],
+							"size": [1, 1, 1],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"east": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"south": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"west": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"up": {"uv": [2, 5], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 5], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-5, 0.5, -6],
+							"size": [4, 1, 1],
+							"pivot": [0, 1, 0],
+							"rotation": [-15, 0, 90],
+							"uv": {
+								"north": {"uv": [0, 3], "uv_size": [6, 2], "material_instance": "wood"},
+								"east": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"south": {"uv": [0, 3], "uv_size": [6, 2], "material_instance": "wood"},
+								"west": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"up": {"uv": [6, 5], "uv_size": [-6, -2], "material_instance": "wood"},
+								"down": {"uv": [6, 5], "uv_size": [-6, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-0.5, 1.5, -5],
+							"size": [1, 1, 1],
+							"pivot": [0, 0, 0],
+							"rotation": [0, -15, 0],
+							"uv": {
+								"north": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"east": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"south": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"west": {"uv": [0, 3], "uv_size": [2, 2], "material_instance": "wood"},
+								"up": {"uv": [2, 5], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 5], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [75, 180, 0],
+					"translation": [-2, 2.5, 1.75],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [75, -138, 0],
+					"translation": [-2.75, 2.25, 2],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, -177, 0],
+					"translation": [2.25, 3.5, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 225, 0],
+					"translation": [0.75, 4.25, 1],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 2, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [30, 225, 0],
+					"translation": [0, 4.5, 0],
+					"scale": [1.3, 1.3, 1.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"head": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 14.25, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"fixed": {
+					"rotation": [0, 80, 0],
+					"translation": [0, 4.25, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

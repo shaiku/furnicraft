@@ -1,0 +1,1167 @@
+{
+  "namespace": "how_to_play",
+
+  "how_to_play_screen@how_to_play_common.screen_base": {
+    "$selector_stack_panel": "how_to_play.how_to_play_selector_stack_panel",
+    "$section_content_panels": "how_to_play.how_to_play_section_content_panels",
+    "$header_safezone_control": "common_store.store_top_bar_filler",
+    "$header_bar_control": "common_store.store_top_bar",
+    "$is_full_screen_layout": true,
+    "$fill_alpha": 1.0
+  },
+  "how_to_play_selector_stack_panel": {
+    "type": "stack_panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "orientation": "vertical",
+    "$default_selector_toggle_index": 2,
+    "controls": [
+      {
+        "how_to_play_selector_pane": {
+          "type": "stack_panel",
+          "controls": [
+            // Make sure the $toggle_group_forced_index values match the respective enum values in HowToPlayScreenController.h
+            { "getting_credits_category@how_to_play_common.topic_category": { "$category": "gettingSettled" } },
+            { "food_button@how_to_play.food_button": { "$toggle_group_forced_index": 0 } },
+            { "beds_new_button@how_to_play.beds_new_button": { "$toggle_group_forced_index": 1 } },
+            { "getting_furniture_category@how_to_play_common.topic_category": { "$category": "gettingStarted" } },
+            { "moving_around_button@how_to_play.moving_around_button": { "$toggle_group_forced_index": 3 } },
+            { "recipe_book_button@how_to_play.recipe_book_button": { "$toggle_group_forced_index": 8 } },
+            { "getting_sca_category@how_to_play_common.topic_category": { "$category": "preparingForTheNight" } },
+            { "gathering_resources_button@how_to_play.gathering_resources_button": { "$toggle_group_forced_index": 4 } },
+            { "selecting_items_button@how_to_play.selecting_items_button": { "$toggle_group_forced_index": 5 } },
+            { "getting_animals_category@how_to_play_common.topic_category": { "$category": "survivingTheFirstNight" } },
+            { "placing_blocks_button@how_to_play.placing_blocks_button": { "$toggle_group_forced_index": 6 } }
+          ]
+        }
+      }
+    ]
+  },
+
+  "how_to_play_section_content_panels": {
+    "type": "stack_panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "size": [ "100% - 5px", "100%c + 5px" ],
+    "offset": [ 2, 0 ],
+    "controls": [
+      {
+        "general_tips_sections": {
+          "type": "stack_panel",
+          "controls": [
+            {
+              "section_contents_header@how_to_play_common.section_contents_header": {}
+            },
+            { "food_section@how_to_play.food_section": {} },
+            { "beds_new_section@how_to_play.beds_new_section": {} },
+
+            { "moving_around_section@how_to_play.moving_around_section": {} },
+            { "recipe_book_section@how_to_play.recipe_book_section": {} },
+            { "gathering_resources_section@how_to_play.gathering_resources_section": {} },
+            { "selecting_items_section@how_to_play.selecting_items_section": {} },
+            { "placing_blocks_section@how_to_play.placing_blocks_section": {} },
+            {
+              "section_contents_footer@how_to_play_common.section_contents_footer": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "food_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "food"
+  },
+
+  "food_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "food_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "image_logo@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/patreon",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_credits_0@how_to_play_common.padding": {} },
+      {
+        "paragraph_credits_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text1"
+        }
+      },
+      {
+        "paragraph_credits_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text2"
+        }
+      },
+      {
+        "paragraph_credits_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text3"
+        }
+      },
+      {
+        "paragraph_credits_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text4"
+        }
+      },
+      {
+        "paragraph_credits_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text5"
+        }
+      },
+      {
+        "paragraph_credits_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text6"
+        }
+      },
+      { "padding_credits_1@how_to_play_common.padding": {} },
+      {
+        "paragraph_credits_6@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text0"
+        }
+      },
+      {
+        "paragraph_credits_7@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text7"
+        }
+      },
+      { "padding_credits_3@how_to_play_common.padding": {} },
+      {
+        "paragraph_credits_8@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text8"
+        }
+      },
+      { "padding_credits_4@how_to_play_common.padding": {} },
+      {
+        "paragraph_credits_9@how_to_play_common.paragraph": {
+          "$text": "howtoplay.intro.text9"
+        }
+      },
+      {
+        "image_spam1@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/spam",
+          "size": [ "75%", "75px" ]
+        }
+      },
+      {
+        "header_patreon_1@how_to_play_common.header": {
+          "$text": "howtoplay.patreon.text0"
+        }
+      },
+      {
+        "paragraph_patreon_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.patreon.text"
+        }
+      },
+      {
+        "header_patreon_2@how_to_play_common.header": {
+          "$text": "howtoplay.patreon.text1"
+        }
+      },
+      {
+        "paragraph_patreon_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.patreon.text2"
+        }
+      },
+      {
+        "paragraph_patreon_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.patreon.text3"
+        }
+      },
+      {
+        "paragraph_patreon_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.patreon.text4"
+        }
+      },
+      { "padding_patreon_1@how_to_play_common.padding": {} },
+      {
+        "image_patreon_2@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/pops",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_patreon_3@how_to_play_common.padding": {} },
+      {
+        "paragraph_patreon_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.patreon.text5"
+        }
+      },
+      {
+        "paragraph_patreon_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.patreon.text6"
+        }
+      }
+    ]
+  },
+
+  "beds_new_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "bedsNew"
+  },
+
+  "beds_new_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "bedsNew_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_changes_1@how_to_play_common.header": {
+          "$text": "howtoplay.changes.title.text"
+        }
+      },
+      {
+        "paragraph_changes_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.changes.text"
+        }
+      },
+      {
+        "header_changes_2@how_to_play_common.header": {
+          "$text": "howtoplay.changes.text.0"
+        }
+      },
+      {
+        "paragraph_furniture_changes_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.1"
+        }
+      },
+      {
+        "paragraph_furniture_changes_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.2"
+        }
+      },
+      {
+        "paragraph_furniture_changes_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.3"
+        }
+      },
+      {
+        "paragraph_furniture_changes_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.4"
+        }
+      },
+      {
+        "paragraph_furniture_changes_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.5"
+        }
+      },
+      {
+        "paragraph_furniture_changes_6@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.6"
+        }
+      },
+      {
+        "paragraph_furniture_changes_7@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.7"
+        }
+      },
+      {
+        "paragraph_furniture_changes_8@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.8"
+        }
+      },
+      {
+        "paragraph_furniture_changes_9@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.9"
+        }
+      },
+      {
+        "paragraph_furniture_changes_10@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.10"
+        }
+      },
+      {
+        "paragraph_furniture_changes_11@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.11"
+        }
+      },
+      {
+        "paragraph_furniture_changes_12@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.12"
+        }
+      },
+      {
+        "paragraph_furniture_changes_13@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.13"
+        }
+      },
+      {
+        "paragraph_furniture_changes_14@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.14"
+        }
+      },
+      {
+        "paragraph_furniture_changes_15@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.15"
+        }
+      },
+      {
+        "paragraph_furniture_changes_16@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.16"
+        }
+      },
+      {
+        "paragraph_furniture_changes_17@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.17"
+        }
+      },
+      {
+        "paragraph_furniture_changes_18@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.18"
+        }
+      },
+      {
+        "paragraph_furniture_changes_19@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.19"
+        }
+      },
+      {
+        "paragraph_furniture_changes_20@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.changes.text.20"
+        }
+      },
+      {
+        "header_changes_3@how_to_play_common.header": {
+          "$text": "howtoplay.changes.text.1"
+        }
+      },
+      {
+        "paragraph_sca_changes_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.1"
+        }
+      },
+      {
+        "paragraph_sca_changes_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.2"
+        }
+      },
+      {
+        "paragraph_sca_changes_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.3"
+        }
+      },
+      {
+        "paragraph_sca_changes_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.4"
+        }
+      },
+      {
+        "paragraph_sca_changes_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.5"
+        }
+      },
+      {
+        "paragraph_sca_changes_6@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.6"
+        }
+      },
+      {
+        "paragraph_sca_changes_7@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.7"
+        }
+      },
+      {
+        "paragraph_sca_changes_8@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.8"
+        }
+      },
+      {
+        "paragraph_sca_changes_9@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.9"
+        }
+      },
+      {
+        "paragraph_sca_changes_10@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.changes.text.10"
+        }
+      },
+      {
+        "header_changes_4@how_to_play_common.header": {
+          "$text": "howtoplay.changes.final.text"
+        }
+      }
+    ]
+  },
+
+  "inventory_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "inventory"
+  },
+
+  "inventory_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "inventory_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "image_patreon_1@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/patreon",
+          "size": [ "100%", "200px" ]
+        }
+      }
+    ]
+  },
+
+  "moving_around_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "movingAround"
+  },
+
+  "moving_around_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "movingAround_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_furniture_1@how_to_play_common.header": {
+          "$text": "howtoplay.furniture.text00"
+        }
+      },
+      {
+        "paragraph_furniture_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text0"
+        }
+      },
+      { "padding_furniture_1@how_to_play_common.padding": {} },
+      {
+        "paragraph_furniture_01@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text1"
+        }
+      },
+      { "padding_furniture_2@how_to_play_common.padding": {} },
+      {
+        "image_portada@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/portada",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_3@how_to_play_common.padding": {} },
+      {
+        "header_furniture_2@how_to_play_common.header": {
+          "$text": "howtoplay.furniture.text2"
+        }
+      },
+      {
+        "paragraph_furniture_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text3"
+        }
+      },
+      {
+        "paragraph_furniture_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text4"
+        }
+      },
+      {
+        "image_arcilla@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/arcilla",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_4@how_to_play_common.padding": {} },
+      {
+        "header_furniture_3@how_to_play_common.header": {
+          "$text": "howtoplay.furniture.text5"
+        }
+      },
+      {
+        "paragraph_furniture_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text6"
+        }
+      },
+      {
+        "paragraph_furniture_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text4"
+        }
+      },
+      {
+        "image_bench@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/bench",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_5@how_to_play_common.padding": {} },
+      {
+        "header_furniture_4@how_to_play_common.header": {
+          "$text": "howtoplay.furniture.text7"
+        }
+      },
+      {
+        "paragraph_furniture_6@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text8"
+        }
+      },
+      {
+        "paragraph_furniture_7@how_to_play_common.paragraph": {
+          "$text": "howtoplay.furniture.text9"
+        }
+      },
+      {
+        "image_bench2@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/bench2",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_6@how_to_play_common.padding": {} },
+      {
+        "header_furniture_5@how_to_play_common.header": {
+          "$text": "howtoplay.furniture.text10"
+        }
+      },
+      {
+        "image_furniture1@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture1",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_7@how_to_play_common.padding": {} },
+      {
+        "image_furniture2@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture2",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_8@how_to_play_common.padding": {} },
+      {
+        "image_furniture3@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture3",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_9@how_to_play_common.padding": {} },
+      {
+        "image_furniture4@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture4",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_10@how_to_play_common.padding": {} },
+      {
+        "image_furniture5@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture5",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_11@how_to_play_common.padding": {} },
+      {
+        "image_furniture6@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture6",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_furniture_12@how_to_play_common.padding": {} },
+      {
+        "image_furniture7@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/furniture7",
+          "size": [ "100%", "200px" ]
+        }
+      }
+    ]
+  },
+  
+  "recipe_book_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "recipeBook"
+  },
+
+  "recipe_book_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "recipeBook_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_usefurniture_1@how_to_play_common.header": {
+          "$text": "howtoplay.important.text0"
+        }
+      },
+      { "padding_usefurniture_1@how_to_play_common.padding": {} },
+      {
+        "paragraph_usefurniture_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.important.text1"
+        }
+      },
+      { "padding_usefurniture_2@how_to_play_common.padding": {} },
+      {
+        "paragraph_usefurniture_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.important.text2"
+        }
+      },
+      {
+        "paragraph_usefurniture_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.important.text3"
+        }
+      },
+      {
+        "paragraph_usefurniture_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.important.text4"
+        }
+      },
+      {
+        "paragraph_usefurniture_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.important.text5"
+        }
+      },
+      { "padding_usefurniture_3@how_to_play_common.padding": {} },
+      {
+        "paragraph_usefurniture_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.important.text"
+        }
+      },
+      {
+        "header_material_0@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_0@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/colors",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_1@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_colors",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_1@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_2@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/logs",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_3@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_logs",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_2@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_4@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/strippeds",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_5@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_strippeds",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_3@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_6@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/planks",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_7@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_planks",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_4@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_8@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/stones",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_9@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_stones",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_5@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_10@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/bricks",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_11@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_bricks",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_6@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_12@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/natural",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_13@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_natural",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_7@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_14@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/nether",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_15@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_nether",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_8@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_16@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/end",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_17@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_end",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_material_9@how_to_play_common.header": {
+          "$text": "howtoplay.material.text"
+        }
+      },
+      {
+        "image_materials_18@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/ores",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "image_materials_19@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/materials/f_ores",
+          "size": [ "100%", "200px" ]
+        }
+      }
+    ]
+  },
+
+  "gathering_resources_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "gatheringResources"
+  },
+
+  "gathering_resources_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "gatheringResources_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_sca_1@how_to_play_common.header": {
+          "$text": "howtoplay.sca.text0"
+        }
+      },
+      {
+        "paragraph_sca_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text1"
+        }
+      },
+      {
+        "header_sca_2@how_to_play_common.header": {
+          "$text": "howtoplay.sca.text2"
+        }
+      },
+      {
+        "paragraph_sca_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text3"
+        }
+      },
+      { "padding_sca_1@how_to_play_common.padding": {} },
+      {
+        "image_sca1@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/menu",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_2@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text4"
+        }
+      },
+      { "padding_sca_3@how_to_play_common.padding": {} },
+      {
+        "image_sca2@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/talk",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_4@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text5"
+        }
+      },
+      { "padding_sca_5@how_to_play_common.padding": {} },
+      {
+        "image_sca3@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/menu2",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_6@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text6"
+        }
+      },
+      { "padding_sca_7@how_to_play_common.padding": {} },
+      {
+        "image_sca4@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/love",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_8@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text7"
+        }
+      },
+      { "padding_sca_9@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_6@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text8"
+        }
+      },
+      { "padding_sca_10@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_7@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text9"
+        }
+      },
+      { "padding_sca_11@how_to_play_common.padding": {} },
+      {
+        "image_sca5@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/propuse",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_12@how_to_play_common.padding": {} },
+      {
+        "image_sca8@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/married",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_13@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_8@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text10"
+        }
+      },
+      { "padding_sca_14@how_to_play_common.padding": {} },
+      {
+        "image_sca9@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/married2",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_15@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_9@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text11"
+        }
+      },
+      {
+        "header_sca_3@how_to_play_common.header": {
+          "$text": "howtoplay.sca.text12"
+        }
+      },
+      {
+        "paragraph_sca_10@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text13"
+        }
+      },
+      { "padding_sca_16@how_to_play_common.padding": {} },
+      {
+        "image_sca10@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/procate",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_17@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_11@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text15"
+        }
+      },
+      { "padding_sca_18@how_to_play_common.padding": {} },
+      {
+        "image_sca11@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/procate2",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_sca_4@how_to_play_common.header": {
+          "$text": "howtoplay.sca.text16"
+        }
+      },
+      {
+        "paragraph_sca_12@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text17"
+        }
+      },
+      { "padding_sca_19@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_13@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text18"
+        }
+      },
+      { "padding_sca_20@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_14@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text19"
+        }
+      },
+      { "padding_sca_21@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_15@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text20"
+        }
+      },
+      { "padding_sca_22@how_to_play_common.padding": {} },
+      {
+        "image_sca12@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/babys",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      { "padding_sca_23@how_to_play_common.padding": {} },
+      {
+        "paragraph_sca_16@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text24"
+        }
+      },
+      {
+        "image_sca13@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/info",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_sca_5@how_to_play_common.header": {
+          "$text": "howtoplay.sca.text21"
+        }
+      },
+      {
+        "paragraph_sca_17@how_to_play_common.paragraph": {
+          "$text": "howtoplay.sca.text22"
+        }
+      },
+      { "padding_sca_24@how_to_play_common.padding": {} },
+      {
+        "image_sca14@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/adopt",
+          "size": [ "100%", "200px" ]
+        }
+      }
+    ]
+  },
+
+  "selecting_items_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "selectingItems"
+  },
+
+  "selecting_items_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "selectingItems_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_rosegold_1@how_to_play_common.header": {
+          "$text": "howtoplay.rosegold.text0"
+        }
+      },
+      {
+        "paragraph_rosegold_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text1"
+        }
+      },
+      { "padding_rosegold_1@how_to_play_common.padding": {} },
+      {
+        "paragraph_rosegold_1@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text2"
+        }
+      },
+      {
+        "paragraph_rosegold_2@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text3"
+        }
+      },
+      {
+        "header_rosegold_2@how_to_play_common.header": {
+          "$text": "howtoplay.rosegold.text4"
+        }
+      },
+      {
+        "paragraph_rosegold_3@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text5"
+        }
+      },
+      { "padding_rosegold_2@how_to_play_common.padding": {} },
+      {
+        "paragraph_rosegold_4@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text6"
+        }
+      },
+      {
+        "image_rosegold1@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/anvil",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_rosegold_3@how_to_play_common.header": {
+          "$text": "howtoplay.rosegold.text7"
+        }
+      },
+      {
+        "paragraph_rosegold_5@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text8"
+        }
+      },
+      { "padding_rosegold_3@how_to_play_common.padding": {} },
+      {
+        "paragraph_rosegold_6@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text9"
+        }
+      },
+      {
+        "image_rosegold2@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/ring",
+          "size": [ "100%", "200px" ]
+        }
+      },
+      {
+        "header_rosegold_4@how_to_play_common.header": {
+          "$text": "howtoplay.rosegold.text10"
+        }
+      },
+      {
+        "paragraph_rosegold_7@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text11"
+        }
+      },
+      { "padding_rosegold_4@how_to_play_common.padding": {} },
+      {
+        "paragraph_rosegold_8@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text12"
+        }
+      },
+      { "padding_rosegold_5@how_to_play_common.padding": {} },
+      {
+        "paragraph_rosegold_9@how_to_play_common.paragraph": {
+          "$text": "howtoplay.rosegold.text13"
+        }
+      },
+      {
+        "image_rosegold3@how_to_play_common.image": {
+          "texture": "textures/ui/furnicraft/sca/tools",
+          "size": [ "100%", "200px" ]
+        }
+      }
+    ]
+  },
+
+  "placing_blocks_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "placingBlocks"
+  },
+
+  "placing_blocks_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "placingBlocks_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_16@how_to_play_common.header": {
+          "$text": "howtoplay.cherry.text0"
+        }
+      },
+      {
+        "paragraph_48@how_to_play_common.paragraph": {
+          "$text": "howtoplay.cherry.text1"
+        }
+      }
+    ]
+  }
+}

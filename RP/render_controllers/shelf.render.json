@@ -1,0 +1,44 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.sf_afm.shelf": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.texture[q.property('sf_afm:variant')]"
+      ],
+      "arrays": {
+        "textures": {
+          "Array.texture": [
+            "Texture.acacia",
+            "Texture.bamboo",
+            "Texture.birch",
+            "Texture.cherry",
+            "Texture.crimson",
+            "Texture.dark_oak",
+            "Texture.jungle",
+            "Texture.mangrove",
+            "Texture.oak",
+            "Texture.spruce",
+            "Texture.warped"
+          ]
+        }
+      },
+      "part_visibility": [
+        {
+          "base": false
+        },
+        {
+          "left_support": false
+        },
+        {
+          "right_support": false
+        }
+      ]
+    }
+  }
+}

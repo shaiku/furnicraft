@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:planks"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      "WWW",
+      "WFW",
+      "WWW"
+    ],
+    "key": {
+      "F": {
+        "item": "furnicraft:clay"
+      },
+      "W": {
+        "item": "minecraft:planks"
+      }
+    },
+    "result": {
+      "item": "furnicraft:planks",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

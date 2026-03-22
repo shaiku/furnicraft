@@ -1,0 +1,180 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.wooden_roof",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{
+							"origin": [-8, 7.25934, -7.86021],
+							"size": [16, 3.3, 22.628],
+							"pivot": [0, 5.11093, 4.81615],
+							"rotation": [45, 0, 0],
+							"uv": {
+								"north": {"uv": [12.7, 0], "uv_size": [3.3, 16], "uv_rotation": 90, "material_instance": "planks"},
+								"east": {"uv": [0, 0], "uv_size": [16, 3.3], "material_instance": "planks"},
+								"south": {"uv": [0, 12.7], "uv_size": [16, 3.3], "material_instance": "planks"},
+								"west": {"uv": [0, 0], "uv_size": [16, 3.3], "material_instance": "planks"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "uv_rotation": 270, "material_instance": "planks"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 0, -6],
+							"size": [16, 1, 13],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 1], "material_instance": "planks"},
+								"east": {"uv": [1, 15], "uv_size": [15, 1], "material_instance": "planks"},
+								"south": {"uv": [0, 0], "uv_size": [16, 1], "material_instance": "planks"},
+								"west": {"uv": [0, 15], "uv_size": [15, 1], "material_instance": "planks"},
+								"up": {"uv": [16, 15], "uv_size": [-16, -15], "material_instance": "planks"},
+								"down": {"uv": [16, 15], "uv_size": [-16, -15], "uv_rotation": 180, "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 1, -4],
+							"size": [16, 2, 11],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"east": {"uv": [1, 13], "uv_size": [11, 2], "material_instance": "planks"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"west": {"uv": [4, 13], "uv_size": [11, 2], "material_instance": "planks"},
+								"up": {"uv": [1, 14], "uv_size": [-1, -14], "material_instance": "planks"},
+								"down": {"uv": [1, 14], "uv_size": [-1, -14], "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 3, -2],
+							"size": [16, 2, 9],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"east": {"uv": [1, 11], "uv_size": [9, 2], "material_instance": "planks"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"west": {"uv": [6, 11], "uv_size": [9, 2], "material_instance": "planks"},
+								"up": {"uv": [1, 11], "uv_size": [-1, -11], "material_instance": "planks"},
+								"down": {"uv": [1, 11], "uv_size": [-1, -11], "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 5, 1],
+							"size": [16, 2, 6],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"east": {"uv": [1, 9], "uv_size": [6, 2], "material_instance": "planks"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"west": {"uv": [9, 9], "uv_size": [6, 2], "material_instance": "planks"},
+								"up": {"uv": [1, 10], "uv_size": [-1, -10], "material_instance": "planks"},
+								"down": {"uv": [1, 10], "uv_size": [-1, -10], "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 7, 2],
+							"size": [16, 2, 5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"east": {"uv": [1, 7], "uv_size": [5, 2], "material_instance": "planks"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"west": {"uv": [10, 7], "uv_size": [5, 2], "material_instance": "planks"},
+								"up": {"uv": [1, 9], "uv_size": [-1, -9], "material_instance": "planks"},
+								"down": {"uv": [1, 9], "uv_size": [-1, -9], "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 9, 4.5],
+							"size": [16, 2, 2.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"east": {"uv": [1, 5], "uv_size": [2.5, 2], "material_instance": "planks"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "planks"},
+								"west": {"uv": [12.5, 5], "uv_size": [2.5, 2], "material_instance": "planks"},
+								"up": {"uv": [1, 6], "uv_size": [-1, -6], "material_instance": "planks"},
+								"down": {"uv": [1, 6], "uv_size": [-1, -6], "material_instance": "planks"}
+							}
+						},
+						{
+							"origin": [-8, 0, 7],
+							"size": [16, 15, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "planks"},
+								"east": {"uv": [0, 1], "uv_size": [1, 15], "material_instance": "planks"},
+								"south": {"uv": [0, 1], "uv_size": [16, 15], "material_instance": "planks"},
+								"west": {"uv": [15, 1], "uv_size": [1, 15], "material_instance": "planks"},
+								"up": {"uv": [16, 1], "uv_size": [-16, -1], "material_instance": "planks"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -1], "material_instance": "planks"}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [75, 45, 0],
+					"translation": [0, 2.5, 0],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [75, 45, 0],
+					"translation": [0, 2.5, 0],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 113, 0],
+					"translation": [2, 2.25, 0],
+					"scale": [0.3, 0.3, 0.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 107, 0],
+					"translation": [1.5, 2.5, 0],
+					"scale": [0.3, 0.3, 0.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.3, 0.3, 0.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [30, -135, 0],
+					"translation": [0, -0.75, 0],
+					"scale": [0.7, 0.7, 0.7],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": true
+				},
+				"head": {
+					"rotation": [4, -3, 0],
+					"translation": [0, -7.75, 3],
+					"scale": [2, 2, 2],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"fixed": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, -3],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

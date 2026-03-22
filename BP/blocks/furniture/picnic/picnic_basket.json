@@ -1,0 +1,781 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:picnic_basket",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:materials": ["stripped_birch_log", "stripped_cherry_log", "stripped_dark_oak_log", "stripped_jungle_log", "stripped_mangrove_log", "stripped_oak_log", "stripped_spruce_log", "stripped_crimson_stem", "stripped_warped_stem", "stripped_bomboo_block", "stripped_pale_log", "stripped_acacia_log"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.park"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.picnic_basket",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-7,0,-8],
+				"size": [14,15,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-6,0,-8],
+				"size": [12,8,16]
+			},
+			"tag:materials_chairs": {},
+			"minecraft:custom_components": [
+			  "furnicraft:material_stripped_acacia_log",
+			  "furnicraft:material_stripped_birch_log",
+			  "furnicraft:material_stripped_cherry_log",
+			  "furnicraft:material_stripped_dark_oak_log",
+			  "furnicraft:material_stripped_jungle_log",
+			  "furnicraft:material_stripped_mangrove_log",
+			  "furnicraft:material_stripped_oak_log",
+			  "furnicraft:material_stripped_spruce_log",
+			  "furnicraft:material_stripped_crimson_stem",
+			  "furnicraft:material_stripped_warped_stem",
+			  "furnicraft:material_stripped_bomboo_block"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_acacia_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "macacia",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "macacia",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_birch_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_birch_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mbirch",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mbirch",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_cherry_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_cherry_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mcherry",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mcherry",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_dark_oak_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mdark_oak",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mdark_oak",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_jungle_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_jungle_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mjungle",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mjungle",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_mangrove_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_mangrove_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mmangrove",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mmangrove",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_oak_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_oak_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "moak",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "moak",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_spruce_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_spruce_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mspruce",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mspruce",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_crimson_stem",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_crimson_stem' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mcrimson",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mcrimson",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_warped_stem",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_warped_stem' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mwarped",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mwarped",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_bomboo_block",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_bomboo_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mbamboo",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mbamboo",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_pale_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stripped_pale_log' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mpale",
+					        "render_method": "blend"
+				        },
+				        "log": {
+					        "texture": "mpale",
+					        "render_method": "opaque"
+				        },
+				        "red": {
+					        "texture": "concrete_rojo",
+					        "render_method": "opaque"
+				        },
+				        "green": {
+					        "texture": "concrete_verde",
+					        "render_method": "opaque"
+				        },
+				        "etiqueta": {
+					        "texture": "wool_rojo",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass_lima",
+					        "render_method": "blend"
+				        },
+				        "glassblack": {
+					        "texture": "glass_negro",
+					        "render_method": "blend"
+				        },
+				        "liquid": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "opaque"
+				        },
+				        "food": {
+					        "texture": "fhamburger",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stripped_acacia_log",
+			          "furnicraft:material_stripped_acacia_log",
+			          "furnicraft:material_stripped_birch_log",
+			          "furnicraft:material_stripped_cherry_log",
+			          "furnicraft:material_stripped_dark_oak_log",
+			          "furnicraft:material_stripped_jungle_log",
+			          "furnicraft:material_stripped_mangrove_log",
+			          "furnicraft:material_stripped_oak_log",
+			          "furnicraft:material_stripped_spruce_log",
+			          "furnicraft:material_stripped_crimson_stem",
+			          "furnicraft:material_stripped_warped_stem",
+			          "furnicraft:material_stripped_bomboo_block",
+			          "furnicraft:material_stripped_pale_log"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0]
+					}
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,515 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:nether_bench",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:materials": ["netherrack", "nether_brick", "red_nether_brick", "soul_sand", "soul_soil", "nether_wart_block", "warped_wart_block", "obsidian", "crying_obsidian", "magma", "shroomlight", "glowstone"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.material.bench"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.material_bench",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-6,0,-6],
+				"size": [12,10,12]
+			},
+			"minecraft:collision_box": {
+				"origin": [-6,0,-6],
+				"size": [12,8,12]
+			},
+			"tag:material_bench": {},
+			"minecraft:custom_components": [
+			  "furnicraft:spawn_ride_down",
+			  "furnicraft:material_netherrack",
+			  "furnicraft:material_nether_brick",
+			  "furnicraft:material_red_nether_brick",
+			  "furnicraft:material_soul_sand",
+			  "furnicraft:material_soul_soil",
+			  "furnicraft:material_nether_wart_block",
+			  "furnicraft:material_warped_wart_block",
+			  "furnicraft:material_obsidian",
+			  "furnicraft:material_crying_obsidian",
+			  "furnicraft:material_magma",
+			  "furnicraft:material_shroomlight",
+			  "furnicraft:material_glowstone"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'netherrack' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "netherrack",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "netherrack",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "netherrack",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_nether_brick",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'nether_brick' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "nether_brick",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_red_nether_brick",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'red_nether_brick' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "red_nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "red_nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "red_nether_brick",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_soul_sand",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'soul_sand' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "soul_sand",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "soul_sand",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "soul_sand",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_soul_soil",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'soul_soil' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "soul_soil",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "soul_soil",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "soul_soil",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_nether_wart_block",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'nether_wart_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "nether_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "nether_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "nether_wart_block",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_warped_wart_block",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'warped_wart_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "warped_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "warped_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "warped_wart_block",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_obsidian",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'obsidian' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "obsidian",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "obsidian",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "obsidian",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_crying_obsidian",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'crying_obsidian' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "crying_obsidian",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "crying_obsidian",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "crying_obsidian",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 8,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_magma",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'magma' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "magma",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "magma",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "magma",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 6,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_shroomlight",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'shroomlight' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "shroomlight",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "shroomlight",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "shroomlight",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 12,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_glowstone",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'glowstone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "glowstone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "glowstone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "glowstone",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 12,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_netherrack",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0]
+					}
+				}
+			}
+		]
+	}
+}

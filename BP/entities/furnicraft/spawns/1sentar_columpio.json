@@ -1,0 +1,116 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:columpio_entity",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+	},
+    "component_groups": {
+      "furnicraft:spawn": {
+       "minecraft:variant": {
+         "value": 0
+       },
+       "minecraft:health": {
+         "value": 1,
+         "max": 1
+       }
+     },
+      "furnicraft:despawn": {
+       "minecraft:variant": {
+         "value": 1
+       },
+       "minecraft:scale": {
+         "value": 0.0
+       },
+       "minecraft:health": {
+         "value": 0,
+         "max": 0
+       }
+     }
+   },
+    "components": {
+      "minecraft:type_family": {
+        "family": [ "furnicraft", "panic", "slide", "animation" ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      },
+      "minecraft:health": {
+        "value": 0.5,
+        "max": 0.5
+      },
+      "minecraft:push_through": {
+      "value": 1
+      },
+      "minecraft:knockback_resistance": {
+        "value": 100,
+        "max": 100
+       },
+      "minecraft:scale": {
+       "value": 1.8
+      },
+      "minecraft:nameable": {
+      },
+      "minecraft:timer": {
+        "looping": true,
+        "time": 0,
+        "time_down_event": {
+          "event": "minecraft:despawnede"
+        }
+      },
+      "minecraft:environment_sensor": {
+        "triggers": {
+          "filters": {
+            "test": "distance_to_nearest_player",
+            "operator": ">",
+            "value": 16
+          },
+          "event": "minecraft:despawned"
+        }
+      },
+      "minecraft:rideable": {
+        "seat_count": 1,
+        "family_types": [
+          "player"
+        ],
+        "seats": {
+          "position": [ 0.0, 0.0, 0.0 ],
+          "rotate_rider_by": -0,
+          "lock_rider_rotation": 90
+        }
+      },
+			 "minecraft:persistent": {},
+    "minecraft:despawn": {
+      "despawn_from_distance": {
+        }
+      },
+      "minecraft:physics": {
+      "has_gravity": false
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "minecraft:spawn"
+          ]
+        }
+      },
+      "furnicraft:despawn": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:spawn"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:despawn"
+          ]
+        }
+      }
+    }
+  }
+}

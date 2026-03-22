@@ -1,0 +1,98 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:skeleton_steve",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.hospital"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.skeleton_steve",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "nether_wart_block",
+					"render_method": "alpha_test"
+				},
+				"slab": {
+					"texture": "stone_slab_top",
+					"render_method": "opaque"
+				},
+                "steve": {
+					"texture": "steve",
+					"render_method": "opaque"
+				},
+                "skeleton": {
+					"texture": "skeleton",
+					"render_method": "alpha_test"
+				},
+                "blood": {
+					"texture": "nether_wart_block",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:hospital": {},
+            "minecraft:selection_box": {
+                "origin": [ -6, 0, -6 ],
+                "size": [ 12, 16, 12 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -6, 0, -6 ],
+                "size": [ 12, 16, 12 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:nada"
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

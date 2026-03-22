@@ -1,0 +1,31 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:columpio_entity",
+      "materials": { "default": "televisor" },
+      "textures": {
+        "default": "textures/blocks/concrete_white",
+        "armor": "textures/blocks/concrete_gray"
+      },
+      "geometry": {
+        "default": "geometry.columpio_entity",
+        "armor": "geometry.Columpio_entity2"
+      },
+      "animations": {
+        "move": "animation.ventilador.on"
+      },
+      "animation_controllers": [
+        { "move": "controller.animation.ventilador.move" }
+      ],
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+      ],
+      "spawn_egg": {
+        "texture": "humanos",
+		"texture_index": 0
+      }
+    }
+  }
+}

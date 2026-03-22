@@ -1,0 +1,143 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.soda",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 0.5, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-2, 6, -2],
+							"size": [4, 0.75, 4],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [4, 0.75], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [4, 0.75], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [4, 0.75], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [4, 0.75], "material_instance": "white"},
+								"up": {"uv": [4, 4], "uv_size": [-4, -4], "material_instance": "white"},
+								"down": {"uv": [4, 4], "uv_size": [-4, -4], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-2, 0, -2],
+							"size": [4, 5, 4],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [4, 5], "material_instance": "color"},
+								"east": {"uv": [0, 0], "uv_size": [4, 5], "material_instance": "color"},
+								"south": {"uv": [0, 0], "uv_size": [4, 5], "material_instance": "color"},
+								"west": {"uv": [0, 0], "uv_size": [4, 5], "material_instance": "color"},
+								"up": {"uv": [4, 4], "uv_size": [-4, -4], "material_instance": "color"},
+								"down": {"uv": [4, 4], "uv_size": [-4, -4], "material_instance": "color"}
+							}
+						},
+						{
+							"origin": [-0.5, 7.95, -1.5],
+							"size": [1, 0.75, 1],
+							"pivot": [0, 6.95, -1],
+							"rotation": [17.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"south": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "color"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "color"}
+							}
+						},
+						{
+							"origin": [-0.5, 6.45, -1.5],
+							"size": [1, 0.75, 1],
+							"pivot": [0, 6.95, -1],
+							"rotation": [17.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"south": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "color"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "color"}
+							}
+						},
+						{
+							"origin": [-0.5, 7.2, -1.5],
+							"size": [1, 0.75, 1],
+							"pivot": [0, 6.95, -1],
+							"rotation": [17.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "white"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-0.5, 8.7, -1.5],
+							"size": [1, 0.5, 1],
+							"pivot": [0, 6.95, -1],
+							"rotation": [17.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "white"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "white"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-0.5, 9.66195, -0.11509],
+							"size": [1, 0.75, 1],
+							"pivot": [0, 6.76523, -0.52843],
+							"rotation": [48.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"south": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "color"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "color"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "color"}
+							}
+						},
+						{
+							"origin": [-0.5, 8.91195, -0.11509],
+							"size": [1, 0.75, 1],
+							"pivot": [0, 6.76523, -0.52843],
+							"rotation": [48.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.75], "material_instance": "white"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "white"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-2.5, 5, -2.5],
+							"size": [5, 1, 5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [5, 1], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [5, 1], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [5, 1], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [5, 1], "material_instance": "white"},
+								"up": {"uv": [5, 5], "uv_size": [-5, -5], "material_instance": "white"},
+								"down": {"uv": [5, 5], "uv_size": [-5, -5], "material_instance": "white"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

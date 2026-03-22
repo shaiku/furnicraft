@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:backpack_blue"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      "SFS",
+      "LCL",
+      "SPS"
+    ],
+    "key": {
+      "F": {
+        "item": "furnicraft:clay"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "C": {
+        "item": "minecraft:chest"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "P": {
+        "item": "minecraft:blue_dye"
+      }
+    },
+    "result": {
+      "item": "furnicraft:backpack_blue_item",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

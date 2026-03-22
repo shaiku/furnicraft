@@ -1,0 +1,358 @@
+{
+    "format_version":"1.17",
+    "minecraft:npc_dialogue":{
+        "scenes":[
+            {
+                "scene_tag":"camera1_menu",
+				"npc_name": "void_text.name",
+                "on_open_commands": ["playsound note.bell @initiator"],
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cam1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cam2_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator camerafree_menu"
+                        ]
+                    },
+                    {
+                        "name":"cam3_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator camera3rd_menu"
+                        ]
+                    },
+                    {
+                        "name":"cam4_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator zoom_menu"
+                        ]
+                    },
+                    {
+                        "name":"resett_text.name",
+                        "commands":[
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera1",
+						    "tag @initiator remove camera2",
+						    "tag @initiator remove camera3",
+						    "tag @initiator remove camera4",
+						    "tag @initiator remove camera5",
+						    "camera @initiator clear",
+						    "tag @initiator add camera0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"camerafree_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cam1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cfree1_text.name",
+                        "commands":[
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera1",
+						    "tag @initiator remove camera2",
+						    "tag @initiator remove camera3",
+						    "tag @initiator remove camera4",
+						    "tag @initiator remove camera5",
+						    "camera @initiator clear",
+						    "tag @initiator add camestatic"
+                        ]
+                    },
+                    {
+                        "name":"cfree2_text.name",
+                        "commands":[
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera1",
+						    "tag @initiator remove camera2",
+						    "tag @initiator remove camera3",
+						    "tag @initiator remove camera4",
+						    "tag @initiator remove camera5",
+						    "camera @initiator clear",
+						    "camera @initiator set minecraft:free pos ~~1.66~",
+						    "camera @initiator target_entity @initiator"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator camera1_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"camera3rd_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cam1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cseg1_text.name",
+                        "commands":[
+						    "camera @initiator clear",
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera2",
+						    "tag @initiator remove camera3",
+						    "tag @initiator remove camera4",
+						    "tag @initiator remove camera5",
+						    "tag @initiator add camera1"
+                        ]
+                    },
+                    {
+                        "name":"cseg2_text.name",
+                        "commands":[
+						    "camera @initiator clear",
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera1",
+						    "tag @initiator remove camera3",
+						    "tag @initiator remove camera4",
+						    "tag @initiator remove camera5",
+						    "tag @initiator add camera2"
+                        ]
+                    },
+                    {
+                        "name":"cseg3_text.name",
+                        "commands":[
+						    "camera @initiator clear",
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera1",
+						    "tag @initiator remove camera2",
+						    "tag @initiator remove camera4",
+						    "tag @initiator remove camera5",
+						    "tag @initiator add camera3"
+                        ]
+                    },
+                    {
+                        "name":"cseg4_text.name",
+                        "commands":[
+						    "camera @initiator clear",
+						    "tag @initiator remove camestatic",
+						    "tag @initiator remove camera1",
+						    "tag @initiator remove camera2",
+						    "tag @initiator remove camera3",
+						    "tag @initiator remove camera5",
+						    "tag @initiator add camera4"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator camera1_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"zoom_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cam1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cz0_text.name",
+                        "commands":[
+						    "tag @initiator add zoom0",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz1_text.name",
+                        "commands":[
+						    "tag @initiator add zoom1",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz2_text.name",
+                        "commands":[
+						    "tag @initiator add zoom2",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz3_text.name",
+                        "commands":[
+						    "tag @initiator add zoom3",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz5_text.name",
+                        "commands":[
+						    "tag @initiator add zoom5",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"next_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator zoom2_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"zoom2_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cam1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cz8_text.name",
+                        "commands":[
+						    "tag @initiator add zoom8",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz10_text.name",
+                        "commands":[
+						    "tag @initiator add zoom10",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz15_text.name",
+                        "commands":[
+						    "tag @initiator add zoom15",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz20_text.name",
+                        "commands":[
+						    "tag @initiator add zoom20",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom0",
+						    "tag @initiator remove zoom25"
+                        ]
+                    },
+                    {
+                        "name":"cz25_text.name",
+                        "commands":[
+						    "tag @initiator add zoom25",
+						    "tag @initiator remove zoom1",
+						    "tag @initiator remove zoom2",
+						    "tag @initiator remove zoom3",
+						    "tag @initiator remove zoom5",
+						    "tag @initiator remove zoom8",
+						    "tag @initiator remove zoom10",
+						    "tag @initiator remove zoom15",
+						    "tag @initiator remove zoom20",
+						    "tag @initiator remove zoom0"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_entity,r=1] @initiator camera1_menu"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

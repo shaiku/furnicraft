@@ -1,0 +1,140 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:paintings_daftpunk",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+            },
+			"states": {
+                "furnicraft:paintings":["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.pc2"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.paintings_daftpunk",
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:paintings": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,3.5],
+				"size": [16,16,1]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,3.5],
+				"size": [16,16,1]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+              "furnicraft:nada"
+			]
+		},
+		"permutations": [		
+            {
+				"condition": "query.block_state('furnicraft:paintings') == 'one' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mspruce",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mspruce",
+				        	"render_method": "opaque"
+				        },
+                        "planks2": {
+				        	"texture": "log_spruce",
+				        	"render_method": "opaque"
+				        },
+                        "fpaintings": {
+				        	"texture": "fpaintsdf_1",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:paintings_two"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:paintings') == 'two' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "mspruce",
+					        "render_method": "opaque"
+				        },
+                        "planks": {
+				        	"texture": "mspruce",
+				        	"render_method": "opaque"
+				        },
+                        "planks2": {
+				        	"texture": "log_spruce",
+				        	"render_method": "opaque"
+				        },
+                        "fpaintings": {
+				        	"texture": "fpaintsdf_2",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:paintings_one"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		]
+	}
+}

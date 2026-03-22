@@ -1,0 +1,55 @@
+{
+	"format_version": "1.21.40",
+	"minecraft:item": {
+		"description": {
+			"identifier": "furnicraft:megumin_staff",
+            "menu_category": {
+              "category": "equipment",
+              "is_hidden_in_commands": false
+            }
+		},
+		"components": {
+			"minecraft:max_stack_size": 1,
+            "minecraft:foil": false,
+            "minecraft:hand_equipped": false,
+            "minecraft:can_destroy_in_creative": false,
+			"minecraft:icon":{
+  			  "textures": {
+   			     "default": "megumin_staff"
+   			 }
+			},
+			"minecraft:tags": {
+  			  "tags": [
+  			      "minecraft:is_sword"
+   			 ]
+			},
+			"minecraft:enchantable": {
+   			 "slot": "sword",
+   			 "value": 10
+			},
+			"minecraft:damage": {
+ 			   "value": 7
+			},
+			"minecraft:durability": {
+   			 "max_durability": 600
+			},
+			"minecraft:creative_category": {
+				"parent": "itemGroup.name.cosplay"
+			},
+			"minecraft:use_modifiers": {
+ 			  "movement_modifier": 0.5,
+  			  "use_duration": 0.0
+			},
+			"minecraft:cooldown": {
+ 			   "category": "meguminstaff",
+  			  "duration": 5.0
+			},
+			"minecraft:interact_button": "staff_use.name",
+			"minecraft:custom_components": [
+				"furnicraft:durability",
+				"furnicraft:meguminstaff"
+			]
+		},
+		"events": {}
+	}
+}

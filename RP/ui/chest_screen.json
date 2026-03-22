@@ -1,0 +1,3951 @@
+{
+  "namespace": "chest",
+
+  "all_cell_image": {
+    "type": "image",
+    "size": [
+      18,
+      18
+    ],
+    "texture": "textures/ui/chests/void",
+    "layer": 1
+  },
+  "chest_grid_item@common.container_item": {
+    "$item_collection_name": "container_items"
+  },
+  "cherry_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/cherry_background.png",
+    "layer": 0
+  },
+  "white_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/white_background.png",
+    "layer": 0
+  },
+  "silver_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/silver_background.png",
+    "layer": 0
+  },
+  "gray_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/gray_background.png",
+    "layer": 0
+  },
+  "black_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/black_background.png",
+    "layer": 0
+  },
+  "brown_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/brown_background.png",
+    "layer": 0
+  },
+  "red_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/red_background.png",
+    "layer": 0
+  },
+  "orange_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/orange_background.png",
+    "layer": 0
+  },
+  "yellow_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/yellow_background.png",
+    "layer": 0
+  },
+  "lime_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/lime_background.png",
+    "layer": 0
+  },
+  "green_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/green_background.png",
+    "layer": 0
+  },
+  "cyan_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/cyan_background.png",
+    "layer": 0
+  },
+  "lightblue_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/lightblue_background.png",
+    "layer": 0
+  },
+  "blue_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/blue_background.png",
+    "layer": 0
+  },
+  "purple_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/purple_background.png",
+    "layer": 0
+  },
+  "magenta_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/magenta_background.png",
+    "layer": 0
+  },
+  "pink_backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/pink_background.png",
+    "layer": 0
+  },
+  "backpack@common.dialog_background_common": {
+    "texture": "textures/ui/chests/backpack_raccoon_background.png",
+    "layer": 0
+  },
+  "mailbox@common.dialog_background_common": {
+    "texture": "textures/ui/chests/mailbox_background.png",
+    "layer": 0
+  },
+  "fridge@common.dialog_background_common": {
+    "texture": "textures/ui/chests/fridge_background.png",
+    "layer": 0
+  },
+  "closet@common.dialog_background_common": {
+    "texture": "textures/ui/chests/closets_background.png",
+    "layer": 0
+  },
+  "nightstand@common.dialog_background_common": {
+    "texture": "textures/ui/chests/nightstand_background.png",
+    "layer": 0
+  },
+  "cash@common.dialog_background_common": {
+    "texture": "textures/ui/chests/cashregister_background.png",
+    "layer": 0
+  },
+  "trash1@common.dialog_background_common": {
+    "texture": "textures/ui/chests/trash1_background.png",
+    "layer": 0
+  },
+  "trash2@common.dialog_background_common": {
+    "texture": "textures/ui/chests/trash2_background.png",
+    "layer": 0
+  },
+  "cabinet1@common.dialog_background_common": {
+    "texture": "textures/ui/chests/cabinet1_background.png",
+    "layer": 0
+  },
+  "cabinet2@common.dialog_background_common": {
+    "texture": "textures/ui/chests/cabinet2_background.png",
+    "layer": 0
+  },
+  "cabinet3@common.dialog_background_common": {
+    "texture": "textures/ui/chests/cabinet3_background.png",
+    "layer": 0
+  },
+  "lockers@common.dialog_background_common": {
+    "texture": "textures/ui/chests/lockers_background.png",
+    "layer": 0
+  },
+  "gifts@common.dialog_background_common": {
+    "texture": "textures/ui/chests/gifts_background.png",
+    "layer": 0
+  },
+  "chest_label": {
+    "$display_title|default": "$container_title",
+    "text": "$display_title"
+  },
+
+  //Screen Configs
+  "small_chest_screen": {
+    "$display_title|default": "$container_title",
+    "$container_size|default": 27,
+
+    "modifications": [
+      //Furnaces Screen
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§b§a§c§k§p§a§c§k')",
+          "$screen_content": "chest.backpack_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§h§e§r§r§y')",
+          "$screen_content": "chest.backpack_cherry_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§w§h§i§t§e')",
+          "$screen_content": "chest.backpack_white_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§s§i§l§v§e§r')",
+          "$screen_content": "chest.backpack_silver_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§g§r§a§y')",
+          "$screen_content": "chest.backpack_gray_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§b§l§a§c§k')",
+          "$screen_content": "chest.backpack_black_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§b§r§o§w§n')",
+          "$screen_content": "chest.backpack_brown_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§r§e§d')",
+          "$screen_content": "chest.backpack_red_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§o§r§a§n§g§e')",
+          "$screen_content": "chest.backpack_orange_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§y§e§l§l§o§w')",
+          "$screen_content": "chest.backpack_yellow_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§l§i§m§e')",
+          "$screen_content": "chest.backpack_lime_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§g§r§e§e§n')",
+          "$screen_content": "chest.backpack_green_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§y§a§n')",
+          "$screen_content": "chest.backpack_cyan_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§l§i§g§h§t§b§l§u§e')",
+          "$screen_content": "chest.backpack_lightblue_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§b§l§u§e')",
+          "$screen_content": "chest.backpack_blue_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§p§u§r§p§l§e')",
+          "$screen_content": "chest.backpack_purple_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§m§a§g§e§n§t§a')",
+          "$screen_content": "chest.backpack_magenta_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§p§i§n§k')",
+          "$screen_content": "chest.backpack_pink_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "§f§lBackpack§r",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§m§a§i§l')",
+          "$screen_content": "chest.mailbox_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§f§r§i§d§g§e')",
+          "$screen_content": "chest.fridge_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 24
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§l§o§s§e§t')",
+          "$screen_content": "chest.closet_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 24
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§n§i§g§t§h')",
+          "$screen_content": "chest.nightstand_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 24
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§a§s§h')",
+          "$screen_content": "chest.cash_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 4
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§t§r§a§s§h§1')",
+          "$screen_content": "chest.trash1_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 4
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§t§r§a§s§h§2')",
+          "$screen_content": "chest.trash2_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 4
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§a§b§i§n§e§t§1')",
+          "$screen_content": "chest.cabinet1_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 20
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§a§b§i§n§e§t§2')",
+          "$screen_content": "chest.cabinet2_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 20
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§c§a§b§i§n§e§t§3')",
+          "$screen_content": "chest.cabinet3_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 20
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§l§o§c§k§e§r')",
+          "$screen_content": "chest.lockers_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 5
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§g§i§f§t§s')",
+          "$screen_content": "chest.gifts_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 6
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§f§0§f')",
+          "$screen_content": "chest.backpack_raccoon_large_chest_panel",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 55
+        }
+      },
+      {
+        "array_name": "variables",
+        "operation": "insert_back",
+        "value": {
+          "requires": "($display_title = '§l§bFURNICRAFT§r§f' and $pocket_screen)",
+          "$screen_content": "utility_backpacks.backpack_root",
+          "$screen_bg_content": "common.screen_background",
+          "$display_title": "",
+          "$container_size": 59
+        }
+      }
+	]
+  },
+  "small_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 54 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 9, 3 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "collection_name": "container_items"
+  },
+
+  "backpack_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 9, 6 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "slot_grid": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "size": [
+      18,
+      18
+    ],
+    "layer": 1,
+    "$slot_index": 0,
+    "collection_name": "container_items",
+    "$overlay": "",
+    "controls": [{
+      "grid_item@chest.chest_grid_item": {
+        "$background_images": "chest.all_cell_image",
+        "$cell_overlay_ref": "$overlay",
+        "collection_index": "$slot_index"
+      }
+    }]
+  },
+    "settings_icon": {
+        "type": "image",
+        "texture": "textures/ui/icon_setting",
+        "layer": 3,
+        "size": [
+            12,
+            12
+        ]
+    },
+  
+////mail
+  "mail_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "mail_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            54,
+            36.5
+          ]
+        }
+      },
+      {
+        "mail_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            72,
+            36.5
+          ]
+        }
+      },
+      {
+        "mail_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            90,
+            36.5
+          ]
+        }
+      },
+      {
+        "mail_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            54,
+            54.5
+          ]
+        }
+      },
+      {
+        "mail_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            72,
+            54.5
+          ]
+        }
+      },
+      {
+        "mail_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            90,
+            54.5
+          ]
+        }
+      }
+	]
+  },
+  "mailbox_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "mailbox_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.mail_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "mailbox_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.mailbox"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.mailbox_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////gifts
+  "gift_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "gifts_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            54,
+            54.5
+          ]
+        }
+      },
+      {
+        "gifts_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            72,
+            54.5
+          ]
+        }
+      },
+      {
+        "gifts_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            90,
+            54.5
+          ]
+        }
+      },
+	  ///
+      {
+        "gifts_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            54,
+            72.5
+          ]
+        }
+      },
+      {
+        "gifts_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            72,
+            72.5
+          ]
+        }
+      },
+      {
+        "gifts_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            90,
+            72.5
+          ]
+        }
+      }
+	]
+  },
+  "gifts_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "gifts_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.gift_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "gifts_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.gifts"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "gifts_panel_top_half@chest.gifts_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////fridge
+  "fridge_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "fridge_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            26.5,
+            -5.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            44.5,
+            -5.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            62.5,
+            -5.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            82.5,
+            -5.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            100.5,
+            -5.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            118.5,
+            -5.5
+          ]
+        }
+      },
+	  ///
+      {
+        "fridge_slot_6@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 6,
+          "offset": [
+            26.5,
+            16.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_7@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 7,
+          "offset": [
+            44.5,
+            16.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_8@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 8,
+          "offset": [
+            62.5,
+            16.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_9@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 9,
+          "offset": [
+            82.5,
+            16.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_10@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 10,
+          "offset": [
+            100.5,
+            16.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_11@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 11,
+          "offset": [
+            118.5,
+            16.5
+          ]
+        }
+      },
+	  ///
+      {
+        "fridge_slot_12@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 12,
+          "offset": [
+            26.5,
+            38.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_13@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 13,
+          "offset": [
+            44.5,
+            38.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_14@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 14,
+          "offset": [
+            62.5,
+            38.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_15@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 15,
+          "offset": [
+            82.5,
+            38.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_16@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 16,
+          "offset": [
+            100.5,
+            38.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_17@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 17,
+          "offset": [
+            118.5,
+            38.5
+          ]
+        }
+      },
+	  ///
+      {
+        "fridge_slot_18@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 18,
+          "offset": [
+            26.5,
+            59.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_19@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 19,
+          "offset": [
+            44.5,
+            59.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_20@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 20,
+          "offset": [
+            62.5,
+            59.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_21@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 21,
+          "offset": [
+            82.5,
+            59.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_22@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 22,
+          "offset": [
+            100.5,
+            59.5
+          ]
+        }
+      },
+      {
+        "fridge_slot_23@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 23,
+          "offset": [
+            118.5,
+            59.5
+          ]
+        }
+      }
+	]
+  },
+  "fridge_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "fridges_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.fridge_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "fridge_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.fridge"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.fridges_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////closet
+  "closet_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "closet_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            1.5,
+            6.5
+          ]
+        }
+      },
+      {
+        "closet_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            19.5,
+            6.5
+          ]
+        }
+      },
+      {
+        "closet_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            37.5,
+            6.5
+          ]
+        }
+      },
+      {
+        "closet_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            59.5,
+            6.5
+          ]
+        }
+      },
+      {
+        "closet_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            77.5,
+            6.5
+          ]
+        }
+      },
+      {
+        "closet_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            95.5,
+            6.5
+          ]
+        }
+      },
+	  ///
+      {
+        "closet_slot_6@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 6,
+          "offset": [
+            1.5,
+            24.5
+          ]
+        }
+      },
+      {
+        "closet_slot_7@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 7,
+          "offset": [
+            19.5,
+            24.5
+          ]
+        }
+      },
+      {
+        "closet_slot_8@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 8,
+          "offset": [
+            37.5,
+            24.5
+          ]
+        }
+      },
+      {
+        "closet_slot_9@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 9,
+          "offset": [
+            59.5,
+            24.5
+          ]
+        }
+      },
+      {
+        "closet_slot_10@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 10,
+          "offset": [
+            77.5,
+            24.5
+          ]
+        }
+      },
+      {
+        "closet_slot_11@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 11,
+          "offset": [
+            95.5,
+            24.5
+          ]
+        }
+      },
+	  ///
+      {
+        "closet_slot_12@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 12,
+          "offset": [
+            1.5,
+            42.5
+          ]
+        }
+      },
+      {
+        "closet_slot_13@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 13,
+          "offset": [
+            19.5,
+            42.5
+          ]
+        }
+      },
+      {
+        "closet_slot_14@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 14,
+          "offset": [
+            37.5,
+            42.5
+          ]
+        }
+      },
+      {
+        "closet_slot_15@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 15,
+          "offset": [
+            59.5,
+            42.5
+          ]
+        }
+      },
+      {
+        "closet_slot_16@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 16,
+          "offset": [
+            77.5,
+            42.5
+          ]
+        }
+      },
+      {
+        "closet_slot_17@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 17,
+          "offset": [
+            95.5,
+            42.5
+          ]
+        }
+      },
+	  ///
+      {
+        "closet_slot_18@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 18,
+          "offset": [
+            1.5,
+            60.5
+          ]
+        }
+      },
+      {
+        "closet_slot_19@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 19,
+          "offset": [
+            19.5,
+            60.5
+          ]
+        }
+      },
+      {
+        "closet_slot_20@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 20,
+          "offset": [
+            37.5,
+            60.5
+          ]
+        }
+      },
+      {
+        "closet_slot_21@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 21,
+          "offset": [
+            59.5,
+            60.5
+          ]
+        }
+      },
+      {
+        "closet_slot_22@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 22,
+          "offset": [
+            77.5,
+            60.5
+          ]
+        }
+      },
+      {
+        "closet_slot_23@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 23,
+          "offset": [
+            95.5,
+            60.5
+          ]
+        }
+      }
+	]
+  },
+  "closet_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "closets_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.closet_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "closet_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.closet"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.closets_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////cabinet1
+  "cabinet1_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "cabinet1_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            40.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            58.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            85.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            103.5,
+            10.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet1_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            40.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            58.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_6@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 6,
+          "offset": [
+            85.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_7@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 7,
+          "offset": [
+            103.5,
+            28.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet1_slot_8@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 8,
+          "offset": [
+            40.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_9@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 9,
+          "offset": [
+            58.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_10@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 10,
+          "offset": [
+            85.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_11@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 11,
+          "offset": [
+            103.5,
+            46.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet1_slot_12@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 12,
+          "offset": [
+            40.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_13@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 13,
+          "offset": [
+            58.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_14@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 14,
+          "offset": [
+            85.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_15@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 15,
+          "offset": [
+            103.5,
+            64.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet1_slot_16@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 16,
+          "offset": [
+            40.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_17@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 17,
+          "offset": [
+            58.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_18@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 18,
+          "offset": [
+            85.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet1_slot_19@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 19,
+          "offset": [
+            103.5,
+            82.5
+          ]
+        }
+      }
+	]
+  },
+  "cabinet1_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "cabinets1_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.cabinet1_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "cabinet1_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.cabinet1"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.cabinets1_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////cabinet2
+  "cabinet2_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "cabinet2_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            40.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            58.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            85.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            103.5,
+            10.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet2_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            40.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            58.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_6@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 6,
+          "offset": [
+            85.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_7@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 7,
+          "offset": [
+            103.5,
+            28.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet2_slot_8@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 8,
+          "offset": [
+            40.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_9@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 9,
+          "offset": [
+            58.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_10@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 10,
+          "offset": [
+            85.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_11@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 11,
+          "offset": [
+            103.5,
+            46.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet2_slot_12@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 12,
+          "offset": [
+            40.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_13@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 13,
+          "offset": [
+            58.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_14@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 14,
+          "offset": [
+            85.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_15@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 15,
+          "offset": [
+            103.5,
+            64.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet2_slot_16@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 16,
+          "offset": [
+            40.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_17@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 17,
+          "offset": [
+            58.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_18@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 18,
+          "offset": [
+            85.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet2_slot_19@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 19,
+          "offset": [
+            103.5,
+            82.5
+          ]
+        }
+      }
+	]
+  },
+  "cabinet2_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "cabinets2_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.cabinet2_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "cabinet2_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.cabinet2"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.cabinets2_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////cabinet1
+  "cabinet3_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "cabinet3_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            40.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            58.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            85.5,
+            10.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            103.5,
+            10.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet3_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            40.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            58.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_6@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 6,
+          "offset": [
+            85.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_7@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 7,
+          "offset": [
+            103.5,
+            28.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet3_slot_8@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 8,
+          "offset": [
+            40.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_9@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 9,
+          "offset": [
+            58.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_10@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 10,
+          "offset": [
+            85.5,
+            46.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_11@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 11,
+          "offset": [
+            103.5,
+            46.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet3_slot_12@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 12,
+          "offset": [
+            40.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_13@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 13,
+          "offset": [
+            58.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_14@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 14,
+          "offset": [
+            85.5,
+            64.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_15@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 15,
+          "offset": [
+            103.5,
+            64.5
+          ]
+        }
+      },
+	  ///
+      {
+        "cabinet3_slot_16@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 16,
+          "offset": [
+            40.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_17@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 17,
+          "offset": [
+            58.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_18@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 18,
+          "offset": [
+            85.5,
+            82.5
+          ]
+        }
+      },
+      {
+        "cabinet3_slot_19@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 19,
+          "offset": [
+            103.5,
+            82.5
+          ]
+        }
+      }
+	]
+  },
+  "cabinet3_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "cabinets3_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.cabinet3_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "cabinet3_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.cabinet3"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.cabinets3_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////nightstand
+  "nightstand_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "closet_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            46,
+            15.5
+          ]
+        }
+      },
+      {
+        "closet_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            64,
+            15.5
+          ]
+        }
+      },
+      {
+        "closet_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            82,
+            15.5
+          ]
+        }
+      },
+      {
+        "closet_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            100,
+            15.5
+          ]
+        }
+      },
+	  ///
+      {
+        "closet_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            46,
+            57
+          ]
+        }
+      },
+      {
+        "closet_slot_5@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 5,
+          "offset": [
+            64,
+            57
+          ]
+        }
+      },
+      {
+        "closet_slot_6@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 6,
+          "offset": [
+            82,
+            57
+          ]
+        }
+      },
+      {
+        "closet_slot_7@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 7,
+          "offset": [
+            100,
+            57
+          ]
+        }
+      }
+	]
+  },
+  "nightstand_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "nightstands_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.nightstand_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "nightstand_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.nightstand"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.nightstands_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////cash
+  "cash_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "cash_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            44.5,
+            77.5
+          ]
+        }
+      },
+      {
+        "cash_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            62.5,
+            77.5
+          ]
+        }
+      },
+      {
+        "cash_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            80.5,
+            77.5
+          ]
+        }
+      },
+      {
+        "cash_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            98.5,
+            77.5
+          ]
+        }
+      }
+	]
+  },
+  "cash_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "cashs_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.cash_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "cash_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.cash"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.cashs_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////trash1
+  "trash1_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "trash1_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            92,
+            51.5
+          ]
+        }
+      },
+      {
+        "trash1_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            110,
+            51.5
+          ]
+        }
+      },
+      {
+        "trash1_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            92,
+            69.5
+          ]
+        }
+      },
+      {
+        "trash1_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            110,
+            69.5
+          ]
+        }
+      }
+	]
+  },
+  "trash1_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "trashs1_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.trash1_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "trash1_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.trash1"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.trashs1_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+////trash2
+  "trash2_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "trash2_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            92,
+            51.5
+          ]
+        }
+      },
+      {
+        "trash2_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            110,
+            51.5
+          ]
+        }
+      },
+      {
+        "trash2_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            92,
+            69.5
+          ]
+        }
+      },
+      {
+        "trash2_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            110,
+            69.5
+          ]
+        }
+      }
+	]
+  },
+  "trash2_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "trashs2_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.trash2_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "trash2_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.trash2"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "mailbox_panel_top_half@chest.trashs2_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+///lockers
+  "locker_panel_top_half": {
+    "type": "panel",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [{
+    },
+      {
+        "locker_slot_0@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 0,
+          "offset": [
+            80,
+            14.5
+          ]
+        }
+      },
+      {
+        "locker_slot_1@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 1,
+          "offset": [
+            62,
+            47.5
+          ]
+        }
+      },
+      {
+        "locker_slot_2@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 2,
+          "offset": [
+            80,
+            47.5
+          ]
+        }
+      },
+      {
+        "locker_slot_3@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 3,
+          "offset": [
+            62,
+            65.5
+          ]
+        }
+      },
+      {
+        "locker_slot_4@chest.slot_grid": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "$slot_index": 4,
+          "offset": [
+            80,
+            65.5
+          ]
+        }
+      }
+	]
+  },
+  "lockers_large_chest_grid": {
+    "type": "grid",
+    "size": [ 162, 108 ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [ 3, 2 ],
+    "grid_item_template": "chest.chest_grid_item",
+    "$background_images": "chest.all_cell_image",
+    "collection_name": "container_items"
+  },
+  "lockers_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.locker_panel_top_half": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+  "lockers_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.lockers"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "lockers_panel_top_half@chest.lockers_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+///backpack
+  
+  "small_chest_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", "50%" ],
+    "offset": [ 0, 12 ],
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "small_chest_grid@chest.small_chest_grid": {
+          "offset": [ 7, 9 ]
+        }
+      }
+    ]
+  },
+
+  "backpack_panel_top_half": {
+    "type": "panel",
+    "size": [ "100%", 132 ],
+    "offset": [ 0, 6 ],
+    "layer": 1,
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "controls": [
+      { "chest_label@chest.chest_label": {} },
+      {
+        "large_chest_grid@chest.backpack_large_chest_grid": {
+          "offset": [ 7, 10 ]
+        }
+      }
+    ]
+  },
+///backpackscolors
+  "backpack_large_chest_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  
+  "backpack_white_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.white_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_silver_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.silver_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_gray_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.gray_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_black_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.black_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_brown_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.brown_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_red_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.red_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_orange_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.orange_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_yellow_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.yellow_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_lime_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.lime_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_green_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.green_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_cyan_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.cyan_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_lightblue_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.lightblue_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_blue_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.blue_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_purple_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.purple_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_magenta_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.magenta_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_pink_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.pink_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+  "backpack_cherry_panel": {
+    "type": "panel",
+    "controls": [
+      { "container_gamepad_helpers@common.container_gamepad_helpers": {} },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {
+          "control_name": "@chest.selected_item_details"
+        }
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {
+          "control_name": "@common.item_lock_notification"
+        }
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [ 176, 220 ],
+          "layer": 1,
+          "controls": [{
+              "common_panel@common.common_panel": {
+                "$dialog_background|default": "chest.cherry_backpack"
+              }
+            },
+            {
+              "chest_panel": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  { "inventory_panel_bottom_half_with_label@common.inventory_panel_bottom_half_with_label": {} },
+                  { "hotbar_grid@common.hotbar_grid_template": {} },
+                  { "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {} },
+                  { "flying_item_renderer@common.flying_item_renderer": { "layer": 15 } },
+                  { "backpack_panel_top_half@chest.backpack_panel_top_half": {} }
+                ]
+              }
+            },
+            { "inventory_selected_icon_button@common.inventory_selected_icon_button": {} },
+            { "gamepad_cursor@common.gamepad_cursor_button": {} }
+          ]
+        }
+      }
+    ]
+  },
+///chests
+  "small_chest_screen@common.inventory_screen_common": {
+    "$close_on_player_hurt|default": false,
+    "$use_custom_pocket_toast|default": false,
+    "close_on_player_hurt": "$close_on_player_hurt",
+    "use_custom_pocket_toast": "$use_custom_pocket_toast",
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "chest.small_chest_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4
+      },
+      {
+        "requires": "$pocket_screen",
+        "$use_custom_pocket_toast": true,
+        "$screen_content": "pocket_containers.small_chest_panel"
+      }
+    ]
+  },
+  "large_chest_screen@common.inventory_screen_common": {
+    "$close_on_player_hurt|default": false,
+    "$use_custom_pocket_toast|default": false,
+    "close_on_player_hurt": "$close_on_player_hurt",
+    "use_custom_pocket_toast": "$use_custom_pocket_toast",
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_content": "chest.large_chest_panel",
+        "$screen_bg_content": "common.screen_background",
+        "$screen_background_alpha": 0.4
+      },
+      {
+        "requires": "$pocket_screen",
+        "$use_custom_pocket_toast": true,
+        "$screen_content": "pocket_containers.large_chest_panel"
+      }
+    ]
+  }
+}

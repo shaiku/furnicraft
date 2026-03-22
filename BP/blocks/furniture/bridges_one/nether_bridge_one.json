@@ -1,0 +1,1733 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:nether_bridge_one",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:north": [false,true],
+				"furnicraft:south": [false,true],
+				"furnicraft:west": [false,true],
+				"furnicraft:east": [false,true],
+                "furnicraft:materials": ["netherrack", "nether_brick", "red_nether_brick", "soul_sand", "soul_soil", "nether_wart_block", "warped_wart_block", "obsidian", "crying_obsidian", "magma", "shroomlight", "glowstone"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.bridges_one"
+			}
+		},
+		"components": {
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:bridges": {},
+			"minecraft:selection_box": {
+				"origin": [-8,12,-8],
+				"size": [16,4,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,12,-8	],
+				"size": [16,4,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:bridges",
+			  "furnicraft:color_white",
+			  "furnicraft:color_silver",
+			  "furnicraft:color_gray",
+			  "furnicraft:color_black",
+			  "furnicraft:color_brown",
+			  "furnicraft:color_red",
+			  "furnicraft:color_orange",
+			  "furnicraft:color_yellow",
+			  "furnicraft:color_lime",
+			  "furnicraft:color_green",
+			  "furnicraft:color_cyan",
+			  "furnicraft:color_lightblue",
+			  "furnicraft:color_blue",
+			  "furnicraft:color_purple",
+			  "furnicraft:color_magenta",
+			  "furnicraft:color_pink"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'netherrack' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "netherrack",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "netherrack",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "netherrack",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_nether_brick",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'nether_brick' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "nether_brick",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_red_nether_brick",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'red_nether_brick' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "red_nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "red_nether_brick",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "red_nether_brick",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_soul_sand",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'soul_sand' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "soul_sand",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "soul_sand",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "soul_sand",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_soul_soil",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'soul_soil' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "soul_soil",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "soul_soil",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "soul_soil",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_nether_wart_block",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'nether_wart_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "nether_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "nether_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "nether_wart_block",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_warped_wart_block",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'warped_wart_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "warped_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "warped_wart_block",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "warped_wart_block",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_obsidian",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'obsidian' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "obsidian",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "obsidian",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "obsidian",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_crying_obsidian",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'crying_obsidian' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "crying_obsidian",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "crying_obsidian",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "crying_obsidian",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 8,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_magma",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'magma' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "magma",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "magma",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "magma",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 6,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_shroomlight",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'shroomlight' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "shroomlight",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "shroomlight",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "shroomlight",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 12,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_glowstone",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'glowstone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "glowstone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "glowstone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "glowstone",
+					        "render_method": "opaque"
+				        }
+			        },
+			        "minecraft:light_emission": 12,
+			        "minecraft:light_dampening": 0,
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_netherrack",
+			          "furnicraft:bridges",
+			          "furnicraft:material_netherrack",
+			          "furnicraft:material_nether_brick",
+			          "furnicraft:material_red_nether_brick",
+			          "furnicraft:material_soul_sand",
+			          "furnicraft:material_soul_soil",
+			          "furnicraft:material_nether_wart_block",
+			          "furnicraft:material_warped_wart_block",
+			          "furnicraft:material_obsidian",
+			          "furnicraft:material_crying_obsidian",
+			          "furnicraft:material_magma",
+			          "furnicraft:material_shroomlight",
+			          "furnicraft:material_glowstone"
+                    ]
+				}
+            },
+////normal
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+////south
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+////north
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+////east
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+////west
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": false,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": false,
+			        		"esleft": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.bridge_one",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": true,
+			        		"right": true,
+			        		"esquina": false,
+			        		"esright": true,
+			        		"esleft": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			}
+			
+			
+		]
+	}
+}

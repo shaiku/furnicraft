@@ -1,0 +1,676 @@
+{
+	"format_version": "1.20.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:pizza",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+			},
+			"states": {
+                "furnicraft:interact":[false,true],
+				"furnicraft:food": ["nine", "eight", "seven", "six", "five", "four", "three", "two", "one", "zero"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.kitchen2"
+			}
+		},
+		"components": {
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.2
+			},
+			"minecraft:selection_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 3, 16 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 3, 16 ]
+			}
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_open"
+                    ],
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.pizza",
+			        	"bone_visibility": {
+							"pizza": true,
+			        		"box": true,
+			        		"box_close": false,
+			        		"box_open": true
+			        	}
+			        },
+			        "minecraft:light_dampening": 0,
+			        "minecraft:light_emission": 0
+				}
+            },
+
+            {
+				"condition": "query.block_state('furnicraft:food') == 'zero' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_zero.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_one",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },			
+            {
+				"condition": "query.block_state('furnicraft:food') == 'one' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_one.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_two",
+                      "furnicraft:pizza_remove_zero",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'two' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_two.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_three",
+                      "furnicraft:pizza_remove_one",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'three' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_three.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_four",
+                      "furnicraft:pizza_remove_two",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'four' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_four.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_five",
+                      "furnicraft:pizza_remove_three",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'five' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_five.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_six",
+                      "furnicraft:pizza_remove_four",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'six' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_six.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_seven",
+                      "furnicraft:pizza_remove_five",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'seven' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_seven.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_eight",
+                      "furnicraft:pizza_remove_six",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'eight' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_eight.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_nine",
+                      "furnicraft:pizza_remove_seven",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'nine' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+				        	"texture": "pizza",
+				        	"render_method": "alpha_test"
+				        },
+				        "box": {
+					        "texture": "pizza",
+					        "render_method": "opaque"
+				        },
+                        "part1": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part2": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part3": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part4": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part5": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part6": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part7": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part8": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        },
+                        "part9": {
+					        "texture": "pizza",
+					        "render_method": "alpha_test"
+				        }
+			        },
+					"minecraft:loot": "loot_tables/food/pizza/pizza_nine.json",
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_remove_eight",
+                      "furnicraft:pizza_open"
+                    ]
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:pizza_close"
+                    ],
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.pizza",
+			        	"bone_visibility": {
+							"pizza": true,
+			        		"box": true,
+			        		"box_close": true,
+			        		"box_open": false
+			        	}
+			        }
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

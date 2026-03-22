@@ -1,0 +1,313 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:neon_daftpunk",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+                "furnicraft:model": ["one", "two", "three"],
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.neon"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.neon_daftpunk",
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -8, 0, 3.5 ],
+                "size": [ 16, 16, 1 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -8, 0, 3.5 ],
+                "size": [ 16, 0, 1 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open"
+                    ],
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.neon_daftpunk",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"right": true,
+			        		"left": true,
+			        		"neon": false
+			        	}
+			        },
+			        "minecraft:light_dampening": 0,
+			        "minecraft:light_emission": 0
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:model') == 'one' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "alpha_test"
+				        },
+				        "silver": {
+					        "texture": "concrete_silver",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "alpha_test"
+				        },
+                        "neon": {
+					        "texture": "neon_daftpunk",
+					        "render_method": "blend"
+				        },
+				        "silver_right": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow_right": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "neon_right": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        },
+				        "silver_left": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow_left": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "neon_left": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        },
+                        "nada": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -8, 0, 3.5 ],
+                        "size": [ 16, 16, 1 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -8, 0, 3.5 ],
+                        "size": [ 16, 0, 1 ]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_two",
+                      "furnicraft:open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:model') == 'two' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_silver",
+					        "render_method": "blend"
+				        },
+				        "silver": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "neon": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        },
+				        "silver_right": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow_right": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "neon_right": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        },
+				        "silver_left": {
+					        "texture": "concrete_silver",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow_left": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "alpha_test"
+				        },
+                        "neon_left": {
+					        "texture": "neon_daftpunk_left",
+					        "render_method": "blend"
+				        },
+                        "nada": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -2.5, 0, 3.5 ],
+                        "size": [ 7, 16, 1 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -2.5, 0, 3.5 ],
+                        "size": [ 7, 0, 1 ]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_three",
+                      "furnicraft:open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:model') == 'three' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "blend"
+				        },
+				        "silver": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "neon": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        },
+				        "silver_right": {
+					        "texture": "concrete_silver",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow_right": {
+					        "texture": "concrete_amarillo",
+					        "render_method": "alpha_test"
+				        },
+                        "neon_right": {
+					        "texture": "neon_daftpunk_right",
+					        "render_method": "blend"
+				        },
+				        "silver_left": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+				        "yellow_left": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        },
+                        "neon_left": {
+					        "texture": "nada",
+					        "render_method": "blend"
+				        },
+                        "nada": {
+					        "texture": "nada",
+					        "render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -4.5, 0, 3.5 ],
+                        "size": [ 7, 16, 1 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -4.5, 0, 3.5 ],
+                        "size": [ 7, 0, 1 ]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:stairs_model_one",
+                      "furnicraft:open"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close"
+                    ],
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.neon_daftpunk",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"right": true,
+			        		"left": true,
+			        		"neon": true
+			        	}
+			        },
+			        "minecraft:light_dampening": 0,
+			        "minecraft:light_emission": 4
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		],
+		"events": {
+		}
+	}
+}

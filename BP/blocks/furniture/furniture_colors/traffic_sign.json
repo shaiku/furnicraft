@@ -1,0 +1,885 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:traffic_sign",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:selection":["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.city"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.traffic_signs",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_verde",
+					"render_method": "opaque"
+				},
+                "block": {
+					"texture": "block",
+					"render_method": "opaque"
+				},
+                "planks": {
+					"texture": "moak",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:city": {},
+			"minecraft:collision_box": {
+				"origin": [-1,0,-0.5],
+				"size": [2,16,2]
+			},
+			"minecraft:selection_box": {
+				"origin": [-5,0,-1],
+				"size": [10,16,3]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:city",
+			  "furnicraft:color_white",
+			  "furnicraft:color_silver",
+			  "furnicraft:color_gray",
+			  "furnicraft:color_black",
+			  "furnicraft:color_brown",
+			  "furnicraft:color_red",
+			  "furnicraft:color_orange",
+			  "furnicraft:color_yellow",
+			  "furnicraft:color_lime",
+			  "furnicraft:color_green",
+			  "furnicraft:color_cyan",
+			  "furnicraft:color_lightblue",
+			  "furnicraft:color_blue",
+			  "furnicraft:color_purple",
+			  "furnicraft:color_magenta",
+			  "furnicraft:color_pink"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'one' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": true,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_two"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'two' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": true,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_three"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'three' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": true,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_four"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'four' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": true,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_five"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'five' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": true,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_six"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'six' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": true,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_seven"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'seven' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": true,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_eight"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'eight' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_azul",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": true,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_nine"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'nine' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": true,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_ten"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'ten' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": true,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_eleven"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'eleven' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": true,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_twelve"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'twelve' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": true,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_thirteen"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'thirteen' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": true,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_fourteen"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'fourteen' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": true,
+			        		"fifteen": false,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_fifteen"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'fifteen' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": true,
+			        		"sixteen": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_sixteen"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:selection') == 'sixteen' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "concrete_rojo",
+					        "render_method": "alpha_test"
+				        },
+                        "gray": {
+				        	"texture": "concrete_gris",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "sing": {
+				        	"texture": "city_sing",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.traffic_signs",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false,
+			        		"seven": false,
+			        		"eight": false,
+			        		"nine": false,
+			        		"ten": false,
+			        		"eleven": false,
+			        		"twelve": false,
+			        		"thirteen": false,
+			        		"fourteen": false,
+			        		"fifteen": false,
+			        		"sixteen": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:selection_one"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		]
+	}
+}

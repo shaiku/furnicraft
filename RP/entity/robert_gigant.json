@@ -1,0 +1,26 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:robert_gigant",
+      "materials": { "default": "televisor" },
+      "textures": {
+        "default": "textures/entity/humanos/special/0"
+      },
+      "geometry": {
+        "default": "geometry.npc_male"
+      },
+      "animations": {
+        "move": "animation.npc_gigant.robert_navidad_one"
+      },
+      "animation_controllers": [
+        { "move": "controller.animation.ventilador.move" }
+      ],
+      "render_controllers": [ "controller.render.explosion" ],
+      "spawn_egg": {
+        "texture": "humanos",
+		"texture_index": 0
+      }
+    }
+  }
+}

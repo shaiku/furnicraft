@@ -1,0 +1,102 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:satanic",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.halloween"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.satanic_new",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_rojo",
+					"render_method": "alpha_test"
+				},
+				"claywhite": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+				"clayblack": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+				"satanic": {
+					"texture": "satanic",
+					"render_method": "alpha_test"
+				},
+				"deco": {
+					"texture": "decoration",
+					"render_method": "opaque"
+				},
+				"nada": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:halloween": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,2,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,1,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:satanic"
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

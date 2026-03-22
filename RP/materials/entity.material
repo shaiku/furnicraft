@@ -1,0 +1,21 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "televisor:entity_alphatest": {},
+    "muebles:entity": {},
+    "furni:entity_alphatest": {
+      "+states": [ "Blending" ]
+    },
+    "furni_emissive_alpha:entity_alphatest": {
+      "+defines": [
+        "ALPHA_TEST",
+        "USE_EMISSIVE"
+      ]
+    },
+    "furni_animated:entity":{
+       "+defines":[
+         "USE_UV_ANIM"
+      ]
+    }
+  }
+}

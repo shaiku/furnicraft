@@ -1,0 +1,51 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.gum",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "rightArm",
+					"pivot": [-5, 9.2, 0],
+					"cubes": [
+						{
+							"origin": [-7, -1, -2.5],
+							"size": [2, 2, 2],
+							"inflate": 0.035,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [128, 128]},
+								"east": {"uv": [0, 0], "uv_size": [128, 128]},
+								"south": {"uv": [0, 0], "uv_size": [128, 128]},
+								"west": {"uv": [0, 0], "uv_size": [128, 128]},
+								"up": {"uv": [128, 128], "uv_size": [-128, -128]},
+								"down": {"uv": [128, 128], "uv_size": [-128, -128]}
+							}
+						},
+						{
+							"origin": [-7, -1, -2.5],
+							"size": [2, 2, 2],
+							"inflate": 0.03,
+							"pivot": [-6, 0, -1.5],
+							"rotation": [-45, -45, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [128, 128]},
+								"east": {"uv": [0, 0], "uv_size": [128, 128]},
+								"south": {"uv": [0, 0], "uv_size": [128, 128]},
+								"west": {"uv": [0, 0], "uv_size": [128, 128]},
+								"up": {"uv": [128, 128], "uv_size": [-128, -128]},
+								"down": {"uv": [128, 128], "uv_size": [-128, -128]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

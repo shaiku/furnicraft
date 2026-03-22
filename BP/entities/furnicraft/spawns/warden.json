@@ -1,0 +1,70 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:warden",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+	},
+    "components": {
+      "minecraft:type_family": {
+        "family": [ "furnicraft", "warden", "tv" ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.0,
+        "height": 0.0
+      },
+      "minecraft:health": {
+        "value": 0.5,
+        "max": 0.5
+      },
+      "minecraft:push_through": {
+      "value": 1
+      },
+      "minecraft:knockback_resistance": {
+        "value": 100,
+        "max": 100
+       },
+      "minecraft:scale": {
+       "value": 1.0
+      },
+      "minecraft:nameable": {
+      },
+      "minecraft:environment_sensor": {
+        "triggers": {
+          "filters": {
+            "test": "distance_to_nearest_player",
+            "operator": ">",
+            "value": 10
+          },
+          "event": "furnicraft:despawn"
+        }
+      },
+      "minecraft:timer": {
+        "looping": true,
+        "time": 20,
+        "time_down_event": {
+          "event": "furnicraft:despawn"
+        }
+      },
+	  "minecraft:persistent": {},
+      "minecraft:despawn": {
+        "despawn_from_distance": {
+        }
+      },
+      "minecraft:physics": {
+      "has_gravity": false
+      }
+    },
+    "events": {
+	  "furnicraft:despawn": {
+		   "queue_command": {
+		       "command": [
+				   "kill @e[family=warden,r=2]"
+		       ]
+		    }
+	     }
+      }
+   }
+}

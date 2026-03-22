@@ -1,0 +1,155 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:cash_register",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.market"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.furnicraft",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_negro",
+					"render_method": "alpha_test"
+				},
+				"clay": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+                "claygray": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+                "claysilver": {
+					"texture": "concrete_silver",
+					"render_method": "opaque"
+				},
+                "wool": {
+					"texture": "wool_blanco",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:nightstand": {},
+            "minecraft:selection_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open",
+			  "furnicraft:chests"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:selection_box": {
+                        "origin": [ -7, 0, -7 ],
+                        "size": [ 14, 10, 13 ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [ -7, 0, -7 ],
+                        "size": [ 14, 10, 13 ]
+                    },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.cash_register",
+			        	"bone_visibility": {
+			        		"off": true,
+			        		"on": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+			          "furnicraft:chests_cash_register",
+			          "furnicraft:cash_register"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:selection_box": {
+                        "origin": [ -7, 0, -3 ],
+                        "size": [ 14, 10, 9 ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [ -7, 0, -7 ],
+                        "size": [ 14, 10, 13 ]
+                    },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.cash_register",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"on": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:close"
+                    ],
+                    "minecraft:tick": {
+                        "interval_range": [101,101],
+                        "looping": false
+                    }
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

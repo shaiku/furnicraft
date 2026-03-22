@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:artic_fox_cosplay_stand",
+      "item": { "furnicraft:artic_fox_cosplay": "query.owner_identifier == 'furnicraft:stand_cosplays'" },
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/models/armor/artic_fox",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.fox_cosplay"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.fox_cosplay.stand",
+        "sneaking": "animation.fox_cosplay.stand",
+        "gliding": "animation.fox_cosplay.stand",
+        "sleeping": "animation.fox_cosplay.stand",
+        "swimming": "animation.fox_cosplay.stand"
+      },
+      "scripts": {
+        "parent_setup": "variable.chest_layer_visible = 0.0;",
+        "animate": [
+          "default_controller"
+        ]
+      },
+      "render_controllers": [ "controller.render.armor" ]
+    }
+  }
+}

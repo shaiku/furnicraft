@@ -1,0 +1,128 @@
+{
+	"format_version": "1.10.0",
+	"geometry.camara_seguridad_off": {
+		"texturewidth": 128,
+		"textureheight": 128,
+		"visible_bounds_width": 3,
+		"visible_bounds_height": 2,
+		"visible_bounds_offset": [0, 1, 0],
+		"bones": [
+			{
+				"name": "bone",
+				"pivot": [0, 0, 0],
+				"rotation": [0, 180, 0]
+			},
+			{
+				"name": "body4",
+				"parent": "bone",
+				"pivot": [0, -0.3, -1.6],
+				"rotation": [-22.5, 0, 0],
+				"cubes": [
+					{"origin": [-1, 5.15338, 0.25316], "size": [2, 2, 3], "uv": [0, 0], "inflate": -0.5}
+				]
+			},
+			{
+				"name": "head",
+				"parent": "bone",
+				"pivot": [0, 6, 3.4],
+				"rotation": [20, 0, 0],
+				"cubes": [
+					{"origin": [-1.2, 6.33215, 0.38755], "size": [0, 2, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [1.1, 6.33215, 0.38755], "size": [0, 2, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-1, 6.31287, 0.60505], "size": [2, 2, 1], "uv": [85, 62]},
+					{"origin": [-1.05, 8.51287, 0.40505], "size": [1, 0, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.85, 6.11287, 0.90505], "size": [1, 2, 5.3], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.05, 8.51287, 0.40505], "size": [1, 0, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.15, 6.11287, 0.90505], "size": [1, 2, 5.3], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.5, 6.81287, 0.70505], "size": [1, 1, 0], "uv": [2, 106], "inflate": 0.2},
+					{"origin": [-0.5, 6.81287, 0.40505], "size": [1, 1, 1], "uv": [33, 72]},
+					{"origin": [-1.3, 7.61287, 0.10505], "size": [1, 1, 1], "uv": [43, 118], "inflate": -0.4}
+				]
+			},
+			{
+				"name": "body2",
+				"parent": "bone",
+				"pivot": [0, 0, 0],
+				"rotation": [-5, 0, 0],
+				"cubes": [
+					{"origin": [-1, 4.03192, 1.9667], "size": [2, 4, 2], "uv": [0, 0], "inflate": -0.5},
+					{"origin": [-1, 3.43051, 3.87413], "size": [2, 2, 3], "uv": [0, 0], "inflate": -0.5}
+				]
+			},
+			{
+				"name": "body",
+				"parent": "bone",
+				"pivot": [0, 0, 0],
+				"cubes": [
+					{"origin": [-1, 2.55, 7], "size": [2, 3, 1], "uv": [56, 87], "inflate": 0.5}
+				]
+			}
+		]
+	},
+	"geometry.camara_seguridad_entity": {
+		"texturewidth": 100,
+		"textureheight": 100,
+		"visible_bounds_width": 3,
+		"visible_bounds_height": 2,
+		"visible_bounds_offset": [0, 1, 0],
+		"bones": [
+			{
+				"name": "head",
+				"pivot": [0, 6.2, -4.4],
+				"rotation": [20, 0, 0],
+				"cubes": [
+					{"origin": [-1.2, 3.67646, -0.15125], "size": [0, 2, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [1.1, 3.67646, -0.15125], "size": [0, 2, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-1, 3.65718, 0.06625], "size": [2, 2, 1], "uv": [85, 62]},
+					{"origin": [-1.05, 5.85718, -0.13375], "size": [2, 0, 5.5], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.85, 3.45718, 0.36625], "size": [1, 2, 5.3], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.15, 3.45718, 0.36625], "size": [1, 2, 5.3], "uv": [0, 0], "inflate": 0.2},
+					{"origin": [-0.5, 4.15718, 0.16625], "size": [1, 1, 0], "uv": [98, 94], "inflate": 0.2},
+					{"origin": [-0.5, 4.15718, -0.13375], "size": [1, 1, 1], "uv": [48, 98]},
+					{"origin": [-1.3, 4.95718, -0.43375], "size": [1, 1, 1], "uv": [57, 98], "inflate": -0.4}
+				]
+			}
+		]
+	},
+	"geometry.camara_seguridad_on": {
+		"texturewidth": 100,
+		"textureheight": 100,
+		"visible_bounds_width": 3,
+		"visible_bounds_height": 2,
+		"visible_bounds_offset": [0, 1, 0],
+		"bones": [
+			{
+				"name": "bone",
+				"pivot": [0, 0, 0],
+				"rotation": [0, 180, 0]
+			},
+			{
+				"name": "body4",
+				"parent": "bone",
+				"pivot": [0, -0.3, -1.6],
+				"rotation": [-22.5, 0, 0],
+				"cubes": [
+					{"origin": [-1, 5.19, 0.3667], "size": [2, 2, 3], "uv": [0, 0], "inflate": -0.5}
+				]
+			},
+			{
+				"name": "body2",
+				"parent": "bone",
+				"pivot": [0, 0, 0],
+				"rotation": [-5, 0, 0],
+				"cubes": [
+					{"origin": [-1, 4.03192, 1.9667], "size": [2, 4, 2], "uv": [0, 0], "inflate": -0.5},
+					{"origin": [-1, 3.43192, 3.9667], "size": [2, 2, 3], "uv": [0, 0], "inflate": -0.5}
+				]
+			},
+			{
+				"name": "body",
+				"parent": "bone",
+				"pivot": [0, 0, 0],
+				"cubes": [
+					{"origin": [-1, 2.55, 7], "size": [2, 3, 1], "uv": [68, 66], "inflate": 0.5}
+				]
+			}
+		]
+	}
+}

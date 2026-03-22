@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:magnet"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      "F F",
+      "H H",
+      "HHH"
+    ],
+    "key": {
+      "F": {
+        "item": "furnicraft:clay"
+      },
+      "H": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "item": "furnicraft:magnet",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

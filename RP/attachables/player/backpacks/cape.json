@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:cape_item",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/models/capes/blue"
+      },
+      "geometry": {
+        "default": "geometry.cape_zero"
+      },
+      "animations": {
+        "default": "animation.player.cape.furnicraft",
+        "default_elytras": "animation.elytra.default.furnicraft",
+        "sneaking_elytras": "animation.elytra.sneaking.furnicraft",
+        "gliding_elytras": "animation.elytra.gliding.furnicraft"
+      },
+      "scripts": {
+	    "animate":[
+	      {"default_elytras":"!c.is_first_person && !query.is_sneaking && query.is_item_name_any('slot.armor.chest', 'minecraft:elytra')"},
+	      {"sneaking_elytras":"!c.is_first_person && query.is_sneaking && query.is_item_name_any('slot.armor.chest', 'minecraft:elytra')"},
+	      {"gliding_elytras":"!c.is_first_person && query.is_gliding && query.is_item_name_any('slot.armor.chest', 'minecraft:elytra')"},
+	      {"default":"!c.is_first_person && !query.is_item_name_any('slot.armor.chest', 'minecraft:elytra')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion"
+        ]
+      }
+   }
+}

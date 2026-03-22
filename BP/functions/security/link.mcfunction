@@ -1,0 +1,2 @@
+execute if entity @s run tellraw @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=8] {"rawtext": [{"translate":"sclink_text.name"}]}
+execute if entity @s run playsound note.harp @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=8] ~~~ 0.5

@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:allay_cosplay",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/allay",
+        "default": "textures/items/cosplay/allay"
+      },
+      "geometry": {
+        "armor": "geometry.allay_cosplay",
+        "default": "geometry.items_render"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.geometry.allay.on",
+        "sneaking": "animation.geometry.allay.off",
+        "gliding": "animation.geometry.allay.on",
+        "sleeping": "animation.geometry.allay.sleep",
+        "swimming": "animation.geometry.allay.on",
+        "item_1st": "animation.item_1st",
+        "item_3rd": "animation.item_3rd",
+        "cosplay_1st": "animation.cosplay_1st_allay",
+        "cosplay_3rd": "animation.cosplay_3rd"
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:allay_cosplay')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:allay_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:allay_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:allay_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:allay_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:allay_cosplay')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

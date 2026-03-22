@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:dragon_wings_stand",
+      "item": { "furnicraft:dragon_wings_item": "query.owner_identifier == 'furnicraft:stand_cosplays'" },
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/models/armor/dragon_wings",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.dragon_wings"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.dragon_wings.on",
+        "sneaking": "animation.dragon_wings.off",
+        "gliding": "animation.dragon_wings.fly",
+        "sleeping": "animation.dragon_wings.sleep",
+        "swimming": "animation.dragon_wings.off"
+      },
+      "scripts": {
+        "parent_setup": "variable.chest_layer_visible = 0.0;",
+        "animate": [
+          "default_controller"
+        ]
+      },
+      "render_controllers": [ "controller.render.armor" ]
+    }
+  }
+}

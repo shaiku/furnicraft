@@ -1,0 +1,1 @@
+tellraw @p[r=6] {"rawtext": [{"translate":"nt2_text.name"}]}

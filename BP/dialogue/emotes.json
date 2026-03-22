@@ -1,0 +1,262 @@
+{
+    "format_version":"1.17",
+    "minecraft:npc_dialogue":{
+        "scenes":[
+            {
+                "scene_tag":"emotes1_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "emo1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"pag1_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:emotes_entity,r=1] @initiator emotesn1_menu"
+                        ]
+                    },
+                    {
+                        "name":"pag3_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:emotes_entity,r=1] @initiator emotestf1_menu"
+                        ]
+                    },
+                    {
+                        "name":"resete_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_reset",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_reset_paper"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"emotesn1_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "emo1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"nemo1_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_sleep",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_sleep_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_sleep_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_sleep_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"nemo2_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_floss",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_floss_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_floss_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_floss_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"nemo3_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_tpose",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_tpose_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_tpose_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_tpose_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"nemo4_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_disco",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_disco_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_disco_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_disco_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"nemo5_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_sit",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_sit_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_sit_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_sit_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"next_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:emotes_entity,r=1] @initiator[r=1] emotesn2_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"emotesn2_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "emo1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"nemo6_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_honor",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_honor_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_honor_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_honor_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"nemo7_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_pena",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_pena_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_pena_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_pena_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay"
+                        ]
+                    },
+                    {
+                        "name":"nemo8_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_big_heart",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_big_heart_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_big_heart_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_big_heart_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay",
+                            "particle furnicraft:emo_heart ~~2.2~"
+                        ]
+                    },
+                    {
+                        "name":"nemo9_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_kiss",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_kiss_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_kiss_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_kiss_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay",
+                            "particle furnicraft:emo_heart ~~2.2~"
+                        ]
+                    },
+                    {
+                        "name":"nemo10_text.name",
+                        "commands":[
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_hug",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_hug_baby animation.humanoid.dance_reset_baby",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_hug_gigant animation.humanoid.dance_reset_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_hug_paper animation.humanoid.dance_reset_paper",
+						    "tag @initiator add EmotePlay",
+                            "particle furnicraft:emo_heart ~~2.2~"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:emotes_entity,r=1] @initiator[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},r=1] emotes1_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"emotestf1_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "emo1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"tfemo1_text.name",
+                        "commands":[
+							"camera @initiator[tag=EmoteGigant] clear",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_gigant_des_baby",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_paper_des_baby",
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_baby",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_reset_baby",
+							"tag @initiator remove EmotePaper",
+							"tag @initiator remove EmoteGigant",
+							"tag @initiator remove EmoteNormal",
+							"tag @initiator add EmoteBaby"
+                        ]
+                    },
+                    {
+                        "name":"tfemo2_text.name",
+                        "commands":[
+							"camera @initiator clear",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_baby_des_gigant",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_paper_des_gigant",
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_gigant2",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_reset_gigant",
+							"tag @initiator remove EmotePaper",
+							"tag @initiator remove EmoteBaby",
+							"tag @initiator remove EmoteNormal",
+							"tag @initiator add EmoteGigant",
+							"camera @initiator set minecraft:follow_orbit view_offset 0 0 entity_offset 0 5 2"
+                        ]
+                    },
+                    {
+                        "name":"tfemo3_text.name",
+                        "commands":[
+							"camera @initiator[tag=EmoteGigant] clear",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_gigant_des_paper",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_baby_des_paper",
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_paper",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_reset_paper",
+							"tag @initiator remove EmoteBaby",
+							"tag @initiator remove EmoteGigant",
+							"tag @initiator remove EmoteNormal",
+							"tag @initiator add EmotePaper"
+                        ]
+                    },
+                    {
+                        "name":"resett_text.name",
+                        "commands":[
+							"camera @initiator clear",
+						    "playanimation @initiator[tag=EmoteBaby] animation.humanoid.dance_baby_des",
+						    "playanimation @initiator[tag=EmoteNormal] animation.humanoid.dance_reset",
+						    "playanimation @initiator[tag=EmoteGigant] animation.humanoid.dance_gigant_des",
+						    "playanimation @initiator[tag=EmotePaper] animation.humanoid.dance_paper_des",
+							"tag @initiator remove EmoteBaby",
+							"tag @initiator remove EmoteGigant",
+							"tag @initiator remove EmotePaper",
+							"tag @initiator add EmoteNormal"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:emotes_entity,r=1] @initiator[hasitem={location=slot.weapon.mainhand,item=furnicraft:emotes_item},r=1] emotes1_menu"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,636 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:ores_roof_windows_one",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true],
+                "furnicraft:materials": ["iron_block", "copper_block", "gold_block", "lapis_block", "emerald_block", "diamond_block", "netherite_block", "amethyst_block", "redstone_block", "coal_block", "quartz_block", "chiseled_quartz_block", "resin_block"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.wroof.one"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.windows_roof",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,10,16]
+			},
+			"tag:roof_windows": {},
+			"minecraft:custom_components": [
+			  "furnicraft:material_acacia_planks",
+			  "furnicraft:material_birch_planks",
+			  "furnicraft:material_cherry_planks",
+			  "furnicraft:material_dark_oak_planks",
+			  "furnicraft:material_jungle_planks",
+			  "furnicraft:material_mangrove_planks",
+			  "furnicraft:material_oak_planks",
+			  "furnicraft:material_spruce_planks",
+			  "furnicraft:material_crimson_planks",
+			  "furnicraft:material_warped_planks",
+			  "furnicraft:material_bamboo_planks",
+			  "furnicraft:material_bamboo_mosaic_planks"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ],
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,10,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.windows_roof_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"open": false,
+			        		"close": true
+			        	}
+			        }
+				}
+            },
+			
+            
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'iron_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "iron_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "iron_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_copper_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'copper_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "copper_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "copper_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_gold_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'gold_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "gold_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "gold_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_lapis_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'lapis_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "lapis_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "lapis_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_emerald_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'emerald_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "emerald_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "emerald_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_diamond_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'diamond_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "diamond_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "diamond_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_netherite_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'netherite_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "netherite_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "netherite_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_amethyst_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'amethyst_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "amethyst_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "amethyst_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_redstone_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'redstone_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "redstone_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "redstone_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_coal_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'coal_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "coal_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "coal_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_quartz_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'quartz_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_chiseled_quartz_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'chiseled_quartz_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block2",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "block2",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_resin_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'resin_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "resin_block",
+					        "render_method": "blend"
+				        },
+				        "*materials": {
+					        "texture": "resin_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_iron_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ]
+				}
+            },
+			
+			
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+                      "furnicraft:roof_windows_close",
+			          "furnicraft:material_iron_block",
+			          "furnicraft:material_copper_block",
+			          "furnicraft:material_gold_block",
+			          "furnicraft:material_lapis_block",
+			          "furnicraft:material_emerald_block",
+			          "furnicraft:material_diamond_block",
+			          "furnicraft:material_netherite_block",
+			          "furnicraft:material_amethyst_block",
+			          "furnicraft:material_redstone_block",
+			          "furnicraft:material_coal_block",
+			          "furnicraft:material_quartz_block",
+			          "furnicraft:material_chiseled_quartz_block",
+			          "furnicraft:material_resin_block"
+                    ],
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,0,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.windows_roof_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"open": true,
+			        		"close": false
+			        	}
+			        }
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,107 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.vallas_up",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "main",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-1, 0, -1],
+							"size": [2, 2, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"east": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"south": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"west": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "block"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "block"}
+							}
+						}
+					]
+				},
+				{
+					"name": "table1",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-8, 0, -1],
+							"size": [1, 2, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"east": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"west": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"up": {"uv": [1, 2], "uv_size": [-1, -2], "material_instance": "block"},
+								"down": {"uv": [1, 2], "uv_size": [-1, -2], "material_instance": "block"}
+							}
+						}
+					]
+				},
+				{
+					"name": "table2",
+					"pivot": [0, 0, -1],
+					"cubes": [
+						{
+							"origin": [7, 0, -1],
+							"size": [1, 2, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"east": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"south": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"west": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"up": {"uv": [1, 2], "uv_size": [-1, -2], "material_instance": "block"},
+								"down": {"uv": [1, 2], "uv_size": [-1, -2], "material_instance": "block"}
+							}
+						}
+					]
+				},
+				{
+					"name": "table3",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-1, 0, -8],
+							"size": [2, 2, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"east": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"south": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"west": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"up": {"uv": [2, 1], "uv_size": [-2, -1], "material_instance": "block"},
+								"down": {"uv": [2, 1], "uv_size": [-2, -1], "material_instance": "block"}
+							}
+						}
+					]
+				},
+				{
+					"name": "table4",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-1, 0, 7],
+							"size": [2, 2, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"east": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"south": {"uv": [0, 0], "uv_size": [2, 2], "material_instance": "block"},
+								"west": {"uv": [0, 0], "uv_size": [1, 2], "material_instance": "block"},
+								"up": {"uv": [2, 1], "uv_size": [-2, -1], "material_instance": "block"},
+								"down": {"uv": [2, 1], "uv_size": [-2, -1], "material_instance": "block"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

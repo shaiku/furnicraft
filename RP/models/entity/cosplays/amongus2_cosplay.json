@@ -1,0 +1,76 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.amongus2_cosplay",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 17,
+				"visible_bounds_height": 10,
+				"visible_bounds_offset": [0, -1, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24.9, 0]
+				},
+				{
+					"name": "body",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "part2",
+					"parent": "body",
+					"pivot": [0, 21, 6],
+					"cubes": [
+						{
+							"origin": [-8, 24, -9],
+							"size": [16, 11, 1],
+							"uv": {
+								"north": {"uv": [48, 51], "uv_size": [16, 10.75]},
+								"east": {"uv": [49, 51], "uv_size": [1, 10.75]},
+								"south": {"uv": [112, 117.25], "uv_size": [16, 10.75]},
+								"west": {"uv": [49, 51], "uv_size": [1, 10.75]},
+								"up": {"uv": [64, 52], "uv_size": [-16, -1]},
+								"down": {"uv": [64, 52], "uv_size": [-16, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "rightArm",
+					"pivot": [-4.8, 22, 0]
+				},
+				{
+					"name": "leftArm",
+					"pivot": [4.8, 22, 0]
+				},
+				{
+					"name": "rightLeg",
+					"pivot": [-2, 11.75, 0]
+				},
+				{
+					"name": "leftLeg",
+					"pivot": [2, 11.75, 0]
+				},
+				{
+					"name": "leftItem",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "rightItem",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "skeleton_head",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "helmet",
+					"pivot": [0, 0, 0]
+				}
+			]
+		}
+	]
+}

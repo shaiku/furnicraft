@@ -1,0 +1,623 @@
+{
+    "format_version":"1.17",
+    "minecraft:npc_dialogue":{
+        "scenes":[
+            {
+                "scene_tag":"security_camera_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "scinfo_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"scamp1_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_1_menu"
+                        ]
+                    },
+                    {
+                        "name":"scamp2_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_2_menu"
+                        ]
+                    },
+                    {
+                        "name":"scamz_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_zoom_menu"
+                        ]
+                    },
+                    {
+                        "name":"scamr_text.name",
+                        "commands":[
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "camera @initiator clear",
+						    "tag @initiator add camera0",
+						    "camera @s fov_clear 1 linear"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"security_camera_1_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "scinfo_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"scam1_text.name",
+                        "commands":[
+						    "tag @initiator add security1",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera1,r=64] run function scoff",
+							"execute unless entity @e[name=camera1,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_1_menu",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera1,r=64] at @s run camera @a[tag=security1,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam2_text.name",
+                        "commands":[
+						    "tag @initiator add security2",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera2,r=64] run function scoff",
+							"execute unless entity @e[name=camera2,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_1_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera2,r=64] at @s run camera @a[tag=security2,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam3_text.name",
+                        "commands":[
+						    "tag @initiator add security3",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera3,r=64] run function scoff",
+							"execute unless entity @e[name=camera3,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_1_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera3,r=64] at @s run camera @a[tag=security3,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam4_text.name",
+                        "commands":[
+						    "tag @initiator add security4",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera4,r=64] run function scoff",
+							"execute unless entity @e[name=camera4,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_1_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera4,r=64] at @s run camera @a[tag=security4,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam5_text.name",
+                        "commands":[
+						    "tag @initiator add security5",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera5,r=64] run function scoff",
+							"execute unless entity @e[name=camera5,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_1_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera5,r=64] at @s run camera @a[tag=security5,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"security_camera_2_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "scinfo_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"scam6_text.name",
+                        "commands":[
+						    "tag @initiator add security6",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera6,r=64] run function scoff",
+							"execute unless entity @e[name=camera6,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_2_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera6,r=64] at @s run camera @a[tag=security6,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam7_text.name",
+                        "commands":[
+						    "tag @initiator add security7",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera7,r=64] run function scoff",
+							"execute unless entity @e[name=camera7,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_2_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera7,r=64] at @s run camera @a[tag=security7,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam8_text.name",
+                        "commands":[
+						    "tag @initiator add security8",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera8,r=64] run function scoff",
+							"execute unless entity @e[name=camera8,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_2_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security9",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera8,r=64] at @s run camera @a[tag=security8,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam9_text.name",
+                        "commands":[
+						    "tag @initiator add security9",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera9,r=64] run function scoff",
+							"execute unless entity @e[name=camera9,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_2_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security10",
+						    "execute as @e[name=camera9,r=64] at @s run camera @a[tag=security9,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scam10_text.name",
+                        "commands":[
+						    "tag @initiator add security10",
+							"camera @initiator fade time 0 0 0.5 color 0 0 0",
+						    "execute unless entity @e[name=camera10,r=64] run function scoff",
+							"execute unless entity @e[name=camera10,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_2_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "tag @initiator remove security6",
+						    "tag @initiator remove security7",
+						    "tag @initiator remove security8",
+						    "tag @initiator remove security9",
+						    "execute as @e[name=camera10,r=64] at @s run camera @a[tag=security10,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"security_camera_zoom_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "scinfo_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"sczp_text.name",
+                        "commands":[
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run camera @a[tag=security1,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run camera @a[tag=security2,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run camera @a[tag=security3,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run camera @a[tag=security4,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run camera @a[tag=security5,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run camera @a[tag=security6,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run camera @a[tag=security7,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run camera @a[tag=security8,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run camera @a[tag=security9,r=64] fov_set 1 1 linear",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run camera @a[tag=security10,r=64] fov_set 1 1 linear",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_zoom_menu"
+                        ]
+                    },
+                    {
+                        "name":"sczn_text.name",
+                        "commands":[
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run camera @a[tag=security1,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run camera @a[tag=security2,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run camera @a[tag=security3,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run camera @a[tag=security4,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run camera @a[tag=security5,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run camera @a[tag=security6,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run camera @a[tag=security7,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run camera @a[tag=security8,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run camera @a[tag=security9,r=64] fov_clear 1 linear",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run camera @a[tag=security10,r=64] fov_clear 1 linear",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_zoom_menu"
+                        ]
+                    },
+                    {
+                        "name":"scl_text.name",
+                        "commands":[
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run camera @a[tag=security1,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run camera @a[tag=security2,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run camera @a[tag=security3,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run camera @a[tag=security4,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run camera @a[tag=security5,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run camera @a[tag=security6,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run camera @a[tag=security7,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run camera @a[tag=security8,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run camera @a[tag=security9,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run camera @a[tag=security10,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~-45",
+						    "dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_zoom_menu",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_left",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_left"
+                        ]
+                    },
+                    {
+                        "name":"scc_text.name",
+                        "commands":[
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run camera @a[tag=security1,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run camera @a[tag=security2,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run camera @a[tag=security3,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run camera @a[tag=security4,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run camera @a[tag=security5,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run camera @a[tag=security6,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run camera @a[tag=security7,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run camera @a[tag=security8,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run camera @a[tag=security9,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run camera @a[tag=security10,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~",
+						    "dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_zoom_menu",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_middle",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_middle"
+                        ]
+                    },
+                    {
+                        "name":"scr_text.name",
+                        "commands":[
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run camera @a[tag=security1,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run camera @a[tag=security2,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run camera @a[tag=security3,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run camera @a[tag=security4,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run camera @a[tag=security5,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run camera @a[tag=security6,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run camera @a[tag=security7,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run camera @a[tag=security8,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run camera @a[tag=security9,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run camera @a[tag=security10,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free ease 1 linear pos ^^^0.17 rot ~25 ~45",
+						    "dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_zoom_menu",
+						    "execute as @initiator[tag=security1] as @e[name=camera1,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security2] as @e[name=camera2,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security3] as @e[name=camera3,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security4] as @e[name=camera4,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security5] as @e[name=camera5,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security6] as @e[name=camera6,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security7] as @e[name=camera7,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security8] as @e[name=camera8,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security9] as @e[name=camera9,r=64] at @s run function security/camera_right",
+						    "execute as @initiator[tag=security10] as @e[name=camera10,r=64] at @s run function security/camera_right"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"security_camera_reset_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "scinfo_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"scam1_text.name",
+                        "commands":[
+						    "tag @initiator add security1",
+						    "execute as @e[name=camera1,r=64] at @s run camera @p[tag=security1,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute unless entity @e[name=camera1,r=64] run function scoff",
+							"execute unless entity @e[name=camera1,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5"
+                        ]
+                    },
+                    {
+                        "name":"scam2_text.name",
+                        "commands":[
+						    "tag @initiator add security2",
+						    "execute as @e[name=camera2,r=64] at @s run camera @p[tag=security2,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute unless entity @e[name=camera2,r=64] run function scoff",
+							"execute unless entity @e[name=camera2,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5"
+                        ]
+                    },
+                    {
+                        "name":"scam3_text.name",
+                        "commands":[
+						    "tag @initiator add security3",
+						    "execute as @e[name=camera3,r=64] at @s run camera @p[tag=security3,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute unless entity @e[name=camera3,r=64] run function scoff",
+							"execute unless entity @e[name=camera3,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5"
+                        ]
+                    },
+                    {
+                        "name":"scam4_text.name",
+                        "commands":[
+						    "tag @initiator add security4",
+						    "execute as @e[name=camera4,r=64] at @s run camera @p[tag=security4,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute unless entity @e[name=camera4,r=64] run function scoff",
+							"execute unless entity @e[name=camera4,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security5"
+                        ]
+                    },
+                    {
+                        "name":"scam5_text.name",
+                        "commands":[
+						    "tag @initiator add security5",
+						    "execute as @e[name=camera5,r=64] at @s run camera @p[tag=security5,hasitem={location=slot.weapon.mainhand,item=furnicraft:camera_monitor},r=64] set minecraft:free pos ^^^0.17 rot ~25 ~",
+						    "execute unless entity @e[name=camera5,r=64] run function scoff",
+							"execute unless entity @e[name=camera5,r=64] run kill @e[type=furnicraft:camera_monitor_entity,r=1]",
+							"dialogue open @e[type=furnicraft:camera_monitor_entity,r=1] @initiator security_camera_menu",
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4"
+                        ]
+                    },
+                    {
+                        "name":"scamr_text.name",
+                        "commands":[
+						    "tag @initiator remove security1",
+						    "tag @initiator remove security2",
+						    "tag @initiator remove security3",
+						    "tag @initiator remove security4",
+						    "tag @initiator remove security5",
+						    "camera @initiator clear",
+						    "tag @initiator add camera0"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

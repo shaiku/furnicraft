@@ -1,0 +1,1678 @@
+{
+	"format_version": "1.21.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:stone_roof_two",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:north": [false,true],
+				"furnicraft:south": [false,true],
+				"furnicraft:west": [false,true],
+				"furnicraft:east": [false,true],
+                "furnicraft:materials": ["stone", "cobblestone", "cobblestone_mossy", "granite", "diorite", "andesite", "blackstone", "prismarine", "deepslate", "cobbled_deepslate", "tuff"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.roof.two"
+			}
+		},
+		"components": {
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:roof_two": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,10,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:roof_two",
+			  "furnicraft:material_acacia_planks",
+			  "furnicraft:material_birch_planks",
+			  "furnicraft:material_cherry_planks",
+			  "furnicraft:material_dark_oak_planks",
+			  "furnicraft:material_jungle_planks",
+			  "furnicraft:material_mangrove_planks",
+			  "furnicraft:material_oak_planks",
+			  "furnicraft:material_spruce_planks",
+			  "furnicraft:material_crimson_planks",
+			  "furnicraft:material_warped_planks",
+			  "furnicraft:material_bamboo_planks",
+			  "furnicraft:material_bamboo_mosaic_planks",
+			  "furnicraft:material_pale_planks"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "stone",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "stone",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "stone",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobblestone",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobblestone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobblestone",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "cobblestone",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "cobblestone",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobblestone_mossy",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobblestone_mossy' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_granite",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'granite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "granite",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "granite",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "granite",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_diorite",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'diorite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "diorite",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "diorite",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "diorite",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_andesite",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'andesite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "andesite",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "andesite",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "andesite",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_blackstone",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'blackstone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "blackstone",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "blackstone",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "blackstone",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_prismarine",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'prismarine' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "prismarine",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "prismarine",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "prismarine",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_deepslate",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'deepslate' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "deepslate",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "deepslate",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "deepslate",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobbled_deepslate",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobbled_deepslate' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_tuff",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'tuff' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "tuff",
+					        "render_method": "alpha_test"
+				        },
+				        "up": {
+					        "texture": "tuff",
+					        "render_method": "alpha_test"
+				        },
+				        "down": {
+					        "texture": "tuff",
+					        "render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stone",
+			          "furnicraft:roof_two",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+////normal
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": true,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": true,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+////south
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+////north
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+////east
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, -90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+////west
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": true,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": true,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": true,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": true,
+			        		"center": false,
+			        		"corner2": false
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			///
+			{
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east') && q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.roof_two",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"left": false,
+			        		"middle": false,
+			        		"right": false,
+			        		"corner": false,
+			        		"center": false,
+			        		"corner2": true
+			        	}
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			}	
+		]
+	}
+}

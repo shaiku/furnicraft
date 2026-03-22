@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:alien_cosplay",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/alien",
+        "default": "textures/items/cosplay/alien"
+      },
+      "geometry": {
+        "armor": "geometry.alien_cosplay",
+        "default": "geometry.items_render"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.alien_cosplay.on",
+        "sneaking": "animation.alien_cosplay.off",
+        "gliding": "animation.alien_cosplay.on",
+        "sleeping": "animation.alien_cosplay.on",
+        "swimming": "animation.alien_cosplay.on",
+        "item_1st": "animation.item_1st",
+        "item_3rd": "animation.item_3rd",
+        "cosplay_1st": "animation.cosplay_1st",
+        "cosplay_3rd": "animation.cosplay_3rd"
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:alien_cosplay')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:alien_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:alien_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:alien_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:alien_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:alien_cosplay')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

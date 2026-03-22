@@ -1,0 +1,122 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:stand_cosplays",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "minecraft:kill": {
+        "minecraft:scale": {
+          "value": 0
+        },
+        "minecraft:health": {
+          "value": 0,
+          "max": 0
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [ "furnicraft", "panic", "cosplays", "fchests" ]
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:health": {
+        "value": 6,
+        "max": 6
+      },
+      "minecraft:collision_box": {
+        "width": 0.0,
+        "height": 0.0
+      },
+      "minecraft:custom_hit_test": {
+          "hitboxes": [
+              {
+                  "pivot": [0, 0.5, 0],
+                  "width": 0.6,
+                  "height": 0.9
+              }
+          ]
+      },
+	  "minecraft:damage_sensor": {
+		"triggers": [
+			{
+				"on_damage": {},
+				"deals_damage": false
+			}
+		 ]
+	  },
+      "minecraft:nameable": {
+        "always_show": false,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:inventory": {
+        "inventory_size": 2,
+        "container_type": "horse",
+        "can_be_siphoned_from": false
+      },
+      "minecraft:equippable": {
+        "slots": [
+          {
+            "slot": 1,
+            "item": "furnicraft",
+            "accepted_items": [
+              "furnicraft:megumin_cosplay",
+              "furnicraft:megumin_staff",
+              "furnicraft:cono_cosplay",
+              "furnicraft:guitarra_item",
+              "furnicraft:miku_cosplay",
+              "furnicraft:headphones_cosplay",
+              "furnicraft:straw_hat_cosplay",
+              "furnicraft:stormbraker",
+              "furnicraft:vr_item",
+              "furnicraft:freddy_cosplay",
+              "furnicraft:bonnie_cosplay",
+              "furnicraft:chica_cosplay",
+              "furnicraft:mexican_hat_cosplay",
+              "furnicraft:katana",
+              "furnicraft:fox_cosplay",
+              "furnicraft:artic_fox_cosplay",
+              "furnicraft:raccoon_cosplay"
+            ]
+          }
+        ]
+      },
+	  "minecraft:movement": {
+		  "value": 0.0
+	  },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/nada.json"
+      },
+	  "minecraft:pushable": {
+		  "is_pushable": false,
+		  "is_pushable_by_piston": false
+	  },
+	  "minecraft:physics": {
+          "has_collision": false,
+          "has_gravity": false
+      }
+    },
+    "events": {
+	  "minecraft:entity_spawned": {
+		   "queue_command": {
+		       "command": [
+		           "execute if block ~ ~ ~ air run kill @e[family=cosplays,r=0.5]"
+		       ]
+		   }
+	  },
+      "minecraft:kill": {
+        "remove": {
+          "component_groups": []
+        },
+        "add": {
+          "component_groups": [
+            "minecraft:kill"
+          ]
+        }
+      }
+    }
+  }
+}

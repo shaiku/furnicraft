@@ -1,0 +1,51 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.magnet.mainhand": {
+			"loop": true,
+			"bones": {
+				"rightArm": {
+					"scale": 1
+				},
+				"body": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.magnet.offhand": {
+			"loop": true,
+			"bones": {
+				"rightArm": {
+					"scale": 0
+				},
+				"body": {
+					"scale": 1
+				}
+			}
+		},
+		"animation.magnet.off": {
+			"loop": true,
+			"bones": {
+				"rightArm": {
+					"scale": 0
+				},
+				"body": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.magnet.on": {
+			"loop": true,
+			"bones": {
+				"magnet2": {
+					"scale": 0
+				},
+				"magnet": {
+					"rotation": [53.74227, -12.67956, -14.60087],
+					"position": [-6.74922, 3.85233, 3.94752],
+					"scale": 1
+				}
+			}
+		}
+	}
+}

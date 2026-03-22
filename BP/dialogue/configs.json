@@ -1,0 +1,251 @@
+{
+    "format_version":"1.17",
+    "minecraft:npc_dialogue":{
+        "scenes":[
+            {
+                "scene_tag":"configs1_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cfs1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cf0_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator cf_gamemodes_menu"
+                        ]
+                    },
+                    {
+                        "name":"cf1_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator cf_time_menu"
+                        ]
+                    },
+                    {
+                        "name":"cf2_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator cf_weather_menu"
+                        ]
+                    },
+                    {
+                        "name":"cf3_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator cf_rc_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"cf_gamemodes_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cfs1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cfgm0_text.name",
+                        "commands":[
+						    "gamemode survival @initiator"
+                        ]
+                    },
+                    {
+                        "name":"cfgm1_text.name",
+                        "commands":[
+						    "gamemode creative @initiator"
+                        ]
+                    },
+                    {
+                        "name":"cfgm2_text.name",
+                        "commands":[
+						    "gamemode adventure @initiator"
+                        ]
+                    },
+                    {
+                        "name":"cfgm3_text.name",
+                        "commands":[
+						    "gamemode spectator @initiator"
+                        ]
+                    },
+                    {
+                        "name":"cfgm4_text.name",
+                        "commands":[
+						    "tag @initiator[tag=invisibility] remove invisibility",
+						    "tag @initiator[tag=!invisibility] add invisibility"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator configs1_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"cf_time_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cfs1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cft1_text.name",
+                        "commands":[
+						    "time set sunrise"
+                        ]
+                    },
+                    {
+                        "name":"cft2_text.name",
+                        "commands":[
+						    "time set day"
+                        ]
+                    },
+                    {
+                        "name":"cft3_text.name",
+                        "commands":[
+						    "time set noon"
+                        ]
+                    },
+                    {
+                        "name":"cft4_text.name",
+                        "commands":[
+						    "time set sunset"
+                        ]
+                    },
+                    {
+                        "name":"cft5_text.name",
+                        "commands":[
+						    "time set midnight"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator configs1_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"cf_weather_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cfs1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cfw1_text.name",
+                        "commands":[
+						    "weather clear"
+                        ]
+                    },
+                    {
+                        "name":"cfw2_text.name",
+                        "commands":[
+						    "weather rain"
+                        ]
+                    },
+                    {
+                        "name":"cfw3_text.name",
+                        "commands":[
+						    "weather thunder"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator configs1_menu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"cf_rc_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "cfs1_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"cfrc1_text.name",
+                        "commands":[
+                            "execute as @initiator run scoreboard players add @s[tag=f_admin] f_invisibility 0",
+                            "execute as @initiator if score @s f_invisibility matches 2 run scoreboard players set @s f_invisibility 1",
+                            "execute as @initiator if score @s f_invisibility matches 0 run scoreboard players set @s f_invisibility 2",
+                            "execute as @initiator if score @s f_invisibility matches 1 run scoreboard players set @s f_invisibility 0"
+                        ]
+                    },
+                    {
+                        "name":"cfrc2_text.name",
+                        "commands":[
+                            "execute as @initiator run scoreboard players add @a[tag=f_admin] f_weather 0",
+                            "execute as @initiator if score @s f_weather matches 2 run scoreboard players set @a[tag=f_admin] f_weather 1",
+                            "execute as @initiator if score @s f_weather matches 0 run scoreboard players set @a[tag=f_admin] f_weather 2",
+							"execute as @a[scores={f_weather=2}] run gamerule doweathercycle false",
+                            "execute as @a[scores={f_weather=1}] run gamerule doweathercycle true",
+                            "execute as @initiator if score @s f_weather matches 2 run function configs/weather_desactivate",
+                            "execute as @initiator if score @s f_weather matches 1 run function configs/weather_activate",
+                            "execute as @initiator if score @s f_weather matches 1 run scoreboard players set @a[tag=f_admin] f_weather 0"
+                        ]
+                    },
+                    {
+                        "name":"cfrc3_text.name",
+                        "commands":[
+                            "execute as @initiator run scoreboard players add @a[tag=f_admin] f_day 0",
+                            "execute as @initiator if score @s f_day matches 2 run scoreboard players set @a[tag=f_admin] f_day 1",
+                            "execute as @initiator if score @s f_day matches 0 run scoreboard players set @a[tag=f_admin] f_day 2",
+							"execute as @a[scores={f_day=2}] run gamerule dodaylightcycle false",
+							"execute as @a[scores={f_day=1}] run gamerule dodaylightcycle true",
+                            "execute as @initiator if score @s f_day matches 2 run function configs/day_desactivate",
+                            "execute as @initiator if score @s f_day matches 1 run function configs/day_activate",
+                            "execute as @initiator if score @s f_day matches 1 run scoreboard players set @a[tag=f_admin] f_day 0"
+                        ]
+                    },
+                    {
+                        "name":"cfrc4_text.name",
+                        "commands":[
+						    "gamerule dodaylightcycle true"
+                        ]
+                    },
+                    {
+                        "name":"cfrc5_text.name",
+                        "commands":[
+						    "gamerule doweathercycle false"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:configs_entity,r=1] @initiator configs1_menu"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

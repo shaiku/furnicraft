@@ -1,0 +1,972 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "furnicraft:diablorisa": {
+        "volume": 0.5,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.humano.spawn",
+          "angry": "mob.humano.spawn",
+          "hurt": "mob.humano.spawn",
+          "death": "mob.humano.spawn",
+          "step": {
+            "sound": "mob.humano.spawn",
+            "volume": 0.35
+          }
+        }
+      },
+      "furnicraft:female_spawn": {
+        "volume": 0,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:male_spawn": {
+        "volume": 0,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:backpack_cmr": {
+        "volume": 1,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "armor.equip_leather",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:backpack_fox": {
+        "volume": 1,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "armor.equip_leather",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:backpack_artic_fox": {
+        "volume": 1,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "armor.equip_leather",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:backpack_raccoon": {
+        "volume": 1,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "armor.equip_leather",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_park_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_picnic_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_bathtub_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_litterbox_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_seesaw_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:camera_monitor_entity": {
+        "volume": 0.0,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:security_camera": {
+        "volume": 0.0,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:configs_entity": {
+        "volume": 0.0,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:warden": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:lights_three": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:resbaladilla_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:columpio_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:stand_cosplays": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:telescope_entity": {
+        "volume": 0.0,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:camera_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_entity": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_normal": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_normal2": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_transversal": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_transform": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_animals": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:emotes_desactivate": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:katana_spawn": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:skibidi_toilet": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.skiribi.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:smart_horn": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "smart.off",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:smart_horn_lights": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "smart.off",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:smart_horn_music": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "smart.off",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:random_sword": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:random_axe": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:random_pickaxe": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:microondas_trade": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:estufa_trade": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:inventory_chest": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:chest": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:chest2": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:rickroll": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.roll.spawn",
+          "angry": "mob.roll.spawn",
+          "hurt": "mob.roll.spawn",
+          "death": "block.confeti",
+          "step": {
+            "sound": "mob.roll.spawn",
+            "volume": 0.5
+          }
+        }
+      },
+      "furnicraft:randomgift": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.confeti.spawn",
+          "angry": "mob.confeti.spawn",
+          "hurt": "mob.confeti.spawn",
+          "death": "block.confeti",
+          "step": {
+            "sound": "mob.confeti.spawn",
+            "volume": 0.5
+          }
+        }
+      },
+      "furnicraft:randomgum": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:ventilador": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sentar": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:pianosound": {
+        "volume": 0.3,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.piano.spawn",
+          "angry": "mob.piano.spawn",
+          "hurt": "mob.piano.spawn",
+          "death": "mob.piano.spawn",
+          "step": {
+            "sound": "mob.piano.spawn",
+            "volume": 0.3
+          }
+        }
+      },
+      "furnicraft:bateriasound": {
+        "volume": 0.3,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.bateria.spawn",
+          "angry": "mob.bateria.spawn",
+          "hurt": "mob.bateria.spawn",
+          "death": "mob.bateria.spawn",
+          "step": {
+            "sound": "mob.bateria.spawn",
+            "volume": 0.3
+          }
+        }
+      },
+      "furnicraft:mariosound": {
+        "volume": 0.9,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.mariosound.spawn",
+          "angry": "mob.mariosound.spawn",
+          "hurt": "mob.mariosound.spawn",
+          "death": "mob.mariosound.spawn",
+          "step": {
+            "sound": "mob.mariosound.spawn",
+            "volume": 0.70
+          }
+        }
+      },
+      "furnicraft:pacmansound": {
+        "volume": 0.9,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.pacmansound.spawn",
+          "angry": "mob.pacmansound.spawn",
+          "hurt": "mob.pacmansound.spawn",
+          "death": "mob.pacmansound.spawn",
+          "step": {
+            "sound": "mob.pacmansound.spawn",
+            "volume": 0.70
+          }
+        }
+      },
+      "furnicraft:pedosound": {
+        "volume": 0.5,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.pedo.spawn",
+          "angry": "mob.pedo.spawn",
+          "hurt": "mob.pedo.spawn",
+          "death": "mob.pedo.spawn",
+          "step": {
+            "sound": "mob.pedo.spawn",
+            "volume": 0.35
+          }
+        }
+      },
+      "furnicraft:sit_middle_entity": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_down_entity": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:sit_up_entity": {
+        "volume": 0.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "furnicraft:explosionsound": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.explosiom.spawn",
+          "angry": "mob.explosiom.spawn",
+          "hurt": "mob.explosiom.spawn",
+          "death": "mob.explosiom.spawn",
+          "step": {
+            "sound": "mob.explosiom.spawn",
+            "volume": 0.35
+          }
+        }
+      },
+      "furnicraft:dingdong": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.dingdong.spawn",
+          "angry": "mob.dingdong.spawn",
+          "hurt": "mob.dingdong.spawn",
+          "death": "mob.dingdong.spawn",
+          "step": {
+            "sound": "mob.dingdong.spawn",
+            "volume": 0.35
+          }
+        }
+      },
+      "furnicraft:npc_male": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.villager.idle",
+          "hurt": "mob.villager.hit",
+          "death": "mob.villager.death",
+          "death.to.zombie": "mob.villager.death",
+          "haggle": "mob.villager.haggle",
+          "haggle.yes": "mob.villager.yes",
+          "haggle.no": "mob.villager.no"
+        }
+      },
+      "furnicraft:npc_female": {
+        "volume": 1.0,
+        "pitch": [ 1.4, 1.8 ],
+        "events": {
+          "ambient": "mob.villager.idle",
+          "hurt": "mob.villager.hit",
+          "death": "mob.villager.death",
+          "death.to.zombie": "mob.villager.death",
+          "haggle": "mob.villager.haggle",
+          "haggle.yes": "mob.villager.yes",
+          "haggle.no": "mob.villager.no"
+        }
+      },
+      "furnicraft:npc_male_baby": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.villager.idle",
+          "hurt": "mob.villager.hit",
+          "death": "mob.villager.death",
+          "death.to.zombie": "mob.villager.death",
+          "haggle": "mob.villager.haggle",
+          "haggle.yes": "mob.villager.yes",
+          "haggle.no": "mob.villager.no"
+        }
+      },
+      "furnicraft:npc_female_baby": {
+        "volume": 1.0,
+        "pitch": [ 1.4, 1.8 ],
+        "events": {
+          "ambient": "mob.villager.idle",
+          "hurt": "mob.villager.hit",
+          "death": "mob.villager.death",
+          "death.to.zombie": "mob.villager.death",
+          "haggle": "mob.villager.haggle",
+          "haggle.yes": "mob.villager.yes",
+          "haggle.no": "mob.villager.no"
+        }
+      },
+      "furnicraft:npc_special": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.villager.idle",
+          "hurt": "mob.villager.hit",
+          "death": "mob.villager.death",
+          "death.to.zombie": "mob.villager.death",
+          "haggle": "mob.villager.haggle",
+          "haggle.yes": "mob.villager.yes",
+          "haggle.no": "mob.villager.no"
+        }
+      },
+      "furnicraft:lover": {
+        "volume": 0.5,
+        "pitch": [ 1.0, 1.0 ],
+        "events": {
+          "ambient": "mob.nada.spawn",
+          "angry": "mob.nada.spawn",
+          "hurt": "mob.nada.spawn",
+          "death": "mob.nada.spawn",
+          "step": {
+            "sound": "mob.nada.spawn",
+            "volume": 0.0
+          }
+        }
+      },
+      "hoglin": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.hoglin.ambient",
+          "angry": "mob.hoglin.angry",
+          "attack": "mob.hoglin.attack",
+          "hurt": "mob.hoglin.hurt",
+          "death": "mob.hoglin.death",
+          "retreat": "mob.hoglin.retreat",
+          "step": {
+            "sound": "mob.hoglin.step",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "piglin": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.piglin.ambient",
+          "angry": "mob.piglin.angry",
+          "attack": "mob.piglin.attack",
+          "celebrate": "mob.piglin.celebrate",
+          "hurt": "mob.piglin.hurt",
+          "death": "mob.piglin.death",
+          "retreat": "mob.piglin.retreat",
+          "jealous": "mob.piglin.jealous",
+          "admire": "mob.piglin.admiring_item",
+          "step": {
+            "sound": "mob.piglin.step",
+            "volume": 0.35
+          }
+        }
+      },
+      "zoglin": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.zoglin.idle",
+          "angry": "mob.zoglin.angry",
+          "hurt": "mob.zoglin.hurt",
+          "death": "mob.zoglin.death",
+          "attack": "mob.zoglin.attack",
+          "step": {
+            "sound": "mob.zoglin.step",
+            "volume": 0.15,
+            "pitch": 1.0
+          }
+        }
+      },
+      "strider": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.strider.idle",
+          "hurt": "mob.strider.hurt",
+          "death": "mob.strider.death",
+          "step": {
+            "sound": "mob.strider.step",
+            "volume": 0.25,
+            "pitch": 1.0
+          },
+          "step_lava": {
+            "sound": "mob.strider.step_lava",
+            "volume": 0.2,
+            "pitch": 1.0
+          },
+          "eat": "mob.strider.eat",
+          "tempt": "mob.strider.tempt",
+          "panic": "mob.strider.panic"
+        }
+      },
+      "phantom": {
+        "volume": 10.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.phantom.idle",
+          "hurt": "mob.phantom.hurt",
+          "death": "mob.phantom.death",
+          "attack": "mob.phantom.bite",
+          "flap": "mob.phantom.flap",
+          "swoop": {
+            "sound": "mob.phantom.swoop",
+            "pitch": [ 0.95, 1.05 ]
+          }
+        }
+      }
+    }    
+  }
+}

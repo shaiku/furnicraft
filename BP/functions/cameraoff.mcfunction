@@ -1,0 +1,2 @@
+execute if entity @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:camera},m=survival] run tellraw @p[r=6] {"rawtext": [{"translate":"emo2_text.name"}]}
+execute if entity @a[hasitem={location=slot.weapon.mainhand,item=furnicraft:camera},m=survival] run playsound block.false_permissions @s

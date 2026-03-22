@@ -1,0 +1,1029 @@
+{
+    "format_version":"1.17",
+    "minecraft:npc_dialogue":{
+        "scenes":[
+            {
+                "scene_tag":"smart_horn_menu",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"lg_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_lights"
+                        ]
+                    },
+                    {
+                        "name":"dcs_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_discs"
+                        ]
+                    },
+                    {
+                        "name":"nt_text.name",
+                        "commands":[
+                            "function smarthorn/noticias",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"sg5_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playanimation @e[r=20] animation.npc_female.reset",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"konami_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"smart_horn_menu2",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"lg_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_lights"
+                        ]
+                    },
+                    {
+                        "name":"dcs_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_discs"
+                        ]
+                    },
+                    {
+                        "name":"ms_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_music"
+                        ]
+                    },
+                    {
+                        "name":"nt_text.name",
+                        "commands":[
+                            "function smarthorn/noticias",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"sg5_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playanimation @e[r=20] animation.npc_female.reset",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"konami_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"smart_horn_discs",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "record_info.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"record_11",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.11 @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_13",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.13 @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_blocks",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.blocks @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_cat",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.cat @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_chirp",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.chirp @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"next_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_discs2"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"smart_horn_discs2",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "record_info.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"record_far",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.far @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_mall",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.mall @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_mellohi",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.mellohi @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_stal",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.stal @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_strad",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.strad @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"next_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_discs3"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"smart_horn_discs3",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "record_info.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"record_wait",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.wait @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_ward",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.ward @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_pigstep",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.pigstep @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_otherside",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.otherside @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_cr",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.creator @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"next_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_discs4"
+                        ]
+                    }
+                ]
+            },
+            {
+                "scene_tag":"smart_horn_discs4",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "record_info.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"record_5",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.5 @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_relic",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.relic @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_precipice",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.precipice @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_tears",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.tears @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"record_lc",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound record.lava_chicken @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator[tag=!konami] smart_horn_menu",
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator[tag=konami] smart_horn_menu2"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"smart_horn_lights",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "lgdesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator[tag=!konami] smart_horn_menu",
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator[tag=konami] smart_horn_menu2"
+                        ]
+                    },
+                    {
+                        "name":"on_text.name",
+                        "commands":[
+                            "function smarthorn/lightson",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"off_text.name",
+                        "commands":[
+                            "function smarthorn/lightsoff",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_1",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_2"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_2",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_3"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_3",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_4"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_4",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_5"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_5",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_6"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_6",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_7"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_7",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_8"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_8",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_9"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_9",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_10"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_10",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"up_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"down_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"left_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"right_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"a_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_1"
+                        ]
+                    },
+                    {
+                        "name":"b_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator konami_code_11"
+                        ]
+                    }
+                ]
+            },
+			
+            {
+                "scene_tag":"konami_code_11",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "mndesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"start_text.name",
+                        "commands":[
+							"function smarthorn/konami_on",
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_menu3",
+						    "tag @initiator add konami",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    }
+                ]
+            },
+			
+			{
+                "scene_tag":"smart_horn_music",
+				"npc_name": "void_text.name",
+                "on_close_commands": [""],
+                "text": {
+                   "rawtext": [
+                     {
+                       "translate": "sgdesc_text.name"
+                     }
+                  ]
+               },
+                "buttons":[
+                    {
+                        "name":"back_text.name",
+                        "commands":[
+						    "dialogue open @e[type=furnicraft:smart_horn,r=1] @initiator smart_horn_menu2"
+                        ]
+                    },
+                    {
+                        "name":"sg1_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound acdc.8b @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"sg2_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound queen.8b @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"sg3_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound daftpunk.8b @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"sg4_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound wham.8b @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    },
+                    {
+                        "name":"sg6_text.name",
+                        "commands":[
+                            "stopsound @a[r=20]",
+                            "playsound dancemonkey.8b @a[r=20] ~ ~ ~",
+                            "playanimation @e[family=furnicraft,r=20] animation.npc_female.noni",
+                            "function smarthorn/played",
+							"kill @e[type=furnicraft:smart_horn,r=1]"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

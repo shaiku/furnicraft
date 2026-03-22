@@ -1,0 +1,1 @@
+titleraw @p[tag=telescope,r=8] actionbar {"rawtext": [{"translate":"action.hint.exit.telescope"}]}

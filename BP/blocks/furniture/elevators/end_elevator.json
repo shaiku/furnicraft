@@ -1,0 +1,142 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:elevator_end",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+                }
+            },
+			"states": {
+                "furnicraft:materials": ["end_stone", "end_bricks", "purpur_block", "purpur_pillar", "ender_chest"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.elevators"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "minecraft:geometry.full_block",
+            "minecraft:unit_cube": {},
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"tag:elevators": {},
+			"minecraft:custom_components": [
+			  "furnicraft:material_end_stone",
+			  "furnicraft:material_end_bricks",
+			  "furnicraft:material_purpur_block",
+			  "furnicraft:material_purpur_pillar",
+			  "furnicraft:material_ender_chest"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'end_stone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "end_stone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_end_bricks",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'end_bricks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "end_bricks",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_purpur_block",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'purpur_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "purpur_block",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_purpur_pillar",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'purpur_pillar' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "purpur_pillar",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_ender_chest",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'ender_chest' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "ender_chest",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_end_stone",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            }
+		]
+	}
+}

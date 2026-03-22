@@ -1,0 +1,145 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:red_barrel",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				},
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.medieval"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.barril2",
+			"minecraft:material_instances": {
+				"*": {
+					"render_method": "opaque",
+					"texture": "concrete_rojo"
+				},
+				"claygreen": {
+					"render_method": "opaque",
+					"texture": "concrete_verde"
+				},
+				"nada": {
+					"render_method": "alpha_test",
+					"texture": "nada"
+				},
+				"side": {
+					"render_method": "opaque",
+					"texture": "barrel_side"
+				},
+				"top": {
+					"render_method": "opaque",
+					"texture": "barrel_top"
+				},
+				"down": {
+					"render_method": "opaque",
+					"texture": "barrel_bottom"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:barrels": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,161,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			}
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:geometry": "geometry.barril2",
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:geometry": "geometry.barril2",
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:geometry": "geometry.barril2",
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:geometry": "geometry.barril2",
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			},
+			
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+					"minecraft:geometry": "geometry.barril3",
+					"minecraft:transformation": {
+                        "rotation": [0,90,0]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+					"minecraft:geometry": "geometry.barril3",
+					"minecraft:transformation": {
+                        "rotation": [0,270,0]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+					"minecraft:geometry": "geometry.barril3",
+					"minecraft:transformation": {
+                        "rotation": [0,180,0]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+					"minecraft:geometry": "geometry.barril3",
+					"minecraft:transformation": {
+                        "rotation": [0,0,0]
+			        }
+				}
+			}
+		]
+	}
+}

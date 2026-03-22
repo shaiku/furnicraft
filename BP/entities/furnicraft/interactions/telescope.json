@@ -1,0 +1,90 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:telescope_entity",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [ "telescope" ]
+      },
+	  "minecraft:entity_sensor": {},
+	  "minecraft:nameable": {
+	  },
+      "minecraft:health": {
+        "value": 6,
+        "max": 6
+      },
+	  "minecraft:damage_sensor": {
+		"triggers": [
+			{
+				"on_damage": {},
+				"deals_damage": false
+			}
+		 ]
+	  },
+      "minecraft:environment_sensor": {
+        "triggers": {
+          "filters": {
+            "test": "distance_to_nearest_player",
+            "operator": ">",
+            "value": 3
+          },
+          "event": "furnicraft:despawn"
+        }
+      },
+      "minecraft:timer": {
+        "looping": false,
+        "time": 0.0,
+        "time_down_event": {
+          "event": "furnicraft:execute"
+        }
+      },
+      "minecraft:collision_box": {
+        "width": 0.0,
+        "height": 0.0
+      },
+	  "minecraft:movement": {
+		  "value": 0
+	  },
+	  "minecraft:pushable": {
+		  "is_pushable": false,
+		  "is_pushable_by_piston": false
+	  },
+	  "minecraft:physics": {
+          "has_collision": false,
+          "has_gravity": false
+      }
+    },
+    "events": {
+	  "minecraft:entity_spawned": {
+		   "queue_command": {
+		       "command": [
+		           "tag @s add start"
+		       ]
+		   }
+	  },
+	  "furnicraft:execute": {
+		   "queue_command": {
+		       "command": [
+		           "camera @p[r=6] set minecraft:free pos ^^50^160 rot ~-35 ~",
+				   "tag @p[r=8] add telescope",
+				   "inputpermission set @p[tag=telescope,r=8] lateral_movement disabled",
+				   "function telescope"
+		       ]
+		    }
+	     }
+      },
+	  "furnicraft:despawn": {
+		   "queue_command": {
+		       "command": [
+				   "kill @e[type=furnicraft:telescope_entity,r=1]"
+		       ]
+		    }
+	     }
+      }
+   }
+}

@@ -1,0 +1,962 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:stone_fence",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+				"furnicraft:north": [false,true],
+				"furnicraft:south": [false,true],
+				"furnicraft:west": [false,true],
+				"furnicraft:east": [false,true],
+                "furnicraft:materials": ["stone", "cobblestone", "cobblestone_mossy", "granite", "diorite", "andesite", "blackstone", "prismarine", "deepslate", "cobbled_deepslate", "tuff"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.fences"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.furnicraft_fence",
+				"bone_visibility": {
+					"main": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table2": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table3": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table4": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table5": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table6": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table7": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table8": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table9": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table10": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table11": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table12": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+					"table13": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table14": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table15": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+					"table16": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')"
+				}
+			},
+			"minecraft:material_instances": {
+			    "*": {
+			    	"texture": "block",
+			    	"render_method": "opaque"
+			    }
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.2
+			},
+			"tag:furnicraft_fence": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:fence"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-2,0,-2],
+			        	"size": [4,16,4]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-2,0,-2],
+			        	"size": [4,16,4]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": true,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": true,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": true,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": true,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": true,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": true,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": true,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": true,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": true,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": true,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && !q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-1,0,-8],
+			        	"size": [2,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": true,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "!q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": true,
+			        		"table14": false,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && !q.block_state('furnicraft:west') && q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [9,16,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": true,
+			        		"table15": false,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+            {
+				"condition": "q.block_state('furnicraft:north') && q.block_state('furnicraft:west') && !q.block_state('furnicraft:south') && q.block_state('furnicraft:east')",
+				"components": {
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,16,9]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.furnicraft_fence",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"table2": false,
+			        		"table3": false,
+			        		"table4": false,
+			        		"table5": false,
+			        		"table6": false,
+			        		"table7": false,
+			        		"table8": false,
+			        		"table9": false,
+			        		"table10": false,
+		        			"table11": false,
+			        		"table12": false,
+			        		"table13": false,
+			        		"table14": false,
+			        		"table15": true,
+			        		"table16": false
+			        	}
+			        }
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'stone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "stone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "stone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "stone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobblestone",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobblestone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobblestone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "cobblestone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "cobblestone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobblestone_mossy",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobblestone_mossy' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "cobblestone_mossy",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_granite",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'granite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "granite",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "granite",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "granite",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_diorite",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'diorite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "diorite",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "diorite",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "diorite",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_andesite",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'andesite' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "andesite",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "andesite",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "andesite",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_blackstone",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'blackstone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "blackstone",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "blackstone",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "blackstone",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_prismarine",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'prismarine' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "prismarine",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "prismarine",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "prismarine",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_deepslate",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'deepslate' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "deepslate",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "deepslate",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "deepslate",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cobbled_deepslate",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cobbled_deepslate' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "cobbled_deepslate",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_tuff",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'tuff' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "tuff",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "tuff",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "tuff",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_stone",
+			          "furnicraft:fence",
+			          "furnicraft:material_stone",
+			          "furnicraft:material_cobblestone",
+			          "furnicraft:material_cobblestone_mossy",
+			          "furnicraft:material_granite",
+			          "furnicraft:material_diorite",
+			          "furnicraft:material_andesite",
+			          "furnicraft:material_blackstone",
+			          "furnicraft:material_prismarine",
+			          "furnicraft:material_deepslate",
+			          "furnicraft:material_cobbled_deepslate",
+			          "furnicraft:material_tuff"
+                    ]
+				}
+            }
+		]
+	}
+}

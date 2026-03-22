@@ -1,0 +1,75 @@
+{
+    "format_version": "1.20.41",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "furnicraft:backpack_cherry_black",
+            "is_summonable": true
+        },
+        "component_groups": {
+          "minecraft:kill": {
+            "minecraft:scale": {
+              "value": 0
+            },
+            "minecraft:health": {
+              "value": 0,
+              "max": 0
+            }
+          }
+        },
+        "components": {
+            "minecraft:fire_immune": true,
+            "minecraft:collision_box": { "height": 1.0, "width": 1.0 },
+            "minecraft:physics": { "has_collision": true, "has_gravity": true, "push_towards_closest_space": true },
+			"minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+            "minecraft:health": { "value": 1, "max": 1, "min": 1 },
+            "minecraft:damage_sensor": { "triggers": [ { "cause": "all", "deals_damage": false } ] },
+            "minecraft:nameable": { "allow_name_tag_renaming": false, "always_show": false },
+            "minecraft:inventory": { "container_type": "inventory", "inventory_size": 54, "private": false, "restrict_to_owner": false },
+            "minecraft:interact": {
+              "interactions": [
+                {
+                  "on_interact": {
+                    "filters": { "test": "is_sneaking", "subject": "player", "operator": "equals", "value": true},
+                    "event": "minecraft:entity_rot"
+                  },
+                  "interact_text": "action.interact.backpackrot"
+                }
+              ]
+            },
+            "minecraft:timer": {
+              "looping": false,
+              "time": 0.0,
+              "time_down_event": {
+                "event": "minecraft:entity_rot"
+              }
+            }
+        },
+        "events": {
+	       "minecraft:entity_spawned": {
+		        "queue_command": {
+		            "command": [
+				        "tp @s[r=0.5] ~ ~0.5 ~ ~",
+				        "playsound armor.equip_generic @a[r=6] ~ ~ ~"
+		            ]
+		        }
+	        },
+	       "minecraft:entity_rot": {
+		        "queue_command": {
+		            "command": [
+				        "tp @s[r=0.5] ~ ~0.05 ~ ~45"
+		            ]
+		        }
+	        },
+            "minecraft:kill": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:kill"
+                    ]
+                }
+            }
+        }
+    }
+}

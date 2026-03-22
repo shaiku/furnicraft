@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:stormbraker"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      "   ",
+      " F ",
+      " S "
+    ],
+    "key": {
+      "F": {
+        "item": "furnicraft:clay"
+      },
+      "S": {
+        "item": "minecraft:diamond_sword"
+      }
+    },
+    "result": {
+      "item": "furnicraft:stormbraker",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

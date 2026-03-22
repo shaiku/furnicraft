@@ -1,0 +1,424 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.earth_globe",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "main",
+					"pivot": [-0.35355, 0, -0.35355],
+					"rotation": [0, 45, 0],
+					"cubes": [
+						{
+							"origin": [-6.8862, 4.74118, -0.92133],
+							"size": [1, 10, 2],
+							"pivot": [0, 10, 0],
+							"rotation": [-0.03357, 0.43481, -14.12658],
+							"uv": {
+								"north": {"uv": [18, 6], "uv_size": [1, 10]},
+								"east": {"uv": [0, 0], "uv_size": [2, 10]},
+								"south": {"uv": [0, 0], "uv_size": [1, 10]},
+								"west": {"uv": [0, 0], "uv_size": [2, 10]},
+								"up": {"uv": [1, 2], "uv_size": [-1, -2]},
+								"down": {"uv": [1, 2], "uv_size": [-1, -2]}
+							}
+						},
+						{
+							"origin": [-1.25355, 2, -0.82929],
+							"size": [1.8, 3.2, 1.8],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1.8, 3.2]},
+								"east": {"uv": [0, 0], "uv_size": [1.8, 3.2]},
+								"south": {"uv": [0, 0], "uv_size": [1.8, 3.2]},
+								"west": {"uv": [0, 0], "uv_size": [1.8, 3.2]}
+							}
+						},
+						{
+							"origin": [-3.35355, 0, -2.92929],
+							"size": [6, 2, 6],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [6, 2]},
+								"east": {"uv": [0, 0], "uv_size": [6, 2]},
+								"south": {"uv": [0, 0], "uv_size": [6, 2]},
+								"west": {"uv": [0, 0], "uv_size": [6, 2]},
+								"up": {"uv": [6, 6], "uv_size": [-6, -6]},
+								"down": {"uv": [6, 6], "uv_size": [-6, -6]}
+							}
+						},
+						{
+							"origin": [-5.8862, 13.74118, -0.92133],
+							"size": [6, 1, 2],
+							"pivot": [0, 10, 0],
+							"rotation": [-0.03357, 0.43481, -14.12658],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [6, 1]},
+								"south": {"uv": [0, 0], "uv_size": [6, 1]},
+								"west": {"uv": [0, 0], "uv_size": [2, 1]},
+								"up": {"uv": [6, 2], "uv_size": [-6, -2]},
+								"down": {"uv": [6, 2], "uv_size": [-6, -2]}
+							}
+						},
+						{
+							"origin": [-5.8862, 4.74118, -0.92133],
+							"size": [6, 1, 2],
+							"pivot": [0, 10, 0],
+							"rotation": [-0.03357, 0.43481, -14.12658],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [6, 1]},
+								"south": {"uv": [0, 0], "uv_size": [6, 1]},
+								"west": {"uv": [0, 0], "uv_size": [2, 1]},
+								"up": {"uv": [6, 2], "uv_size": [-6, -2]},
+								"down": {"uv": [6, 2], "uv_size": [-6, -2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "part1",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-9.96207, -0.43399, -9.99067],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-9.96207, -0.43399, -9.99067],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part2",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-14.05371, -44.5701, -0.10327],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-14.05371, -44.5701, -0.10327],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part3",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-92.5071, -80.02858, 82.4786],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-92.5071, -80.02858, 82.4786],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part4",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-166.15249, -43.71483, 160.26553],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-166.15249, -43.71483, 160.26553],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part5",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-170.03793, 0.43399, 170.00933],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-170.03793, 0.43399, 170.00933],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part6",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-165.94629, 44.5701, 179.89673],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-165.94629, 44.5701, 179.89673],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part7",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-87.4929, 80.02858, -97.5214],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-87.4929, 80.02858, -97.5214],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				},
+				{
+					"name": "part8",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-13.84751, 43.71483, -19.73447],
+							"uv": {
+								"north": {"uv": [0, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [6, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [4, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [2, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [2, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [4, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						},
+						{
+							"origin": [-3.95, 5.65, -3.95],
+							"size": [8, 8, 8],
+							"inflate": 0.05,
+							"pivot": [0.05, 9.65, 0.05],
+							"rotation": [-13.84751, 43.71483, -19.73447],
+							"uv": {
+								"north": {"uv": [8, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"east": {"uv": [14, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"south": {"uv": [12, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"west": {"uv": [10, 2], "uv_size": [2, 2], "material_instance": "earth"},
+								"up": {"uv": [10, 0], "uv_size": [2, 2], "material_instance": "earth"},
+								"down": {"uv": [12, 0], "uv_size": [2, 2], "material_instance": "earth"}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [75, 45, 0],
+					"translation": [0, 2.5, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [75, 45, 0],
+					"translation": [0, 2.5, 0],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 20, 0],
+					"translation": [1.75, 3.5, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 225, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 1.5, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [0, 28, 0],
+					"translation": [-0.5, 0.5, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"head": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 14.25, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"fixed": {
+					"rotation": [0, 47, 0],
+					"translation": [0, 0, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

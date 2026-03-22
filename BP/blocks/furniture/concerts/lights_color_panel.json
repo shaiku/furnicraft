@@ -1,0 +1,222 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:lights_color_panel",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+			},
+			"states": {
+                "furnicraft:interact": [1, 2, 3, 4, 5]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.concerts"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.lights_color_panel",
+			    "bone_visibility": {
+			 		"base": false,
+					"blue": false,
+					"green": false,
+					"red": false,
+					"purple": false,
+					"off": false
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+				"black": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+				"gray": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+				"white": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+				"blue": {
+					"texture": "concrete_azulclaro",
+					"render_method": "opaque"
+				},
+				"green": {
+					"texture": "concrete_lima",
+					"render_method": "opaque"
+				},
+				"red": {
+					"texture": "concrete_rojo",
+					"render_method": "opaque"
+				},
+				"purple": {
+					"texture": "concrete_morado",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -7.25, 0, -6 ],
+                "size": [ 14.5, 3.25, 12.5 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -7.25, 0, -6 ],
+                "size": [ 14.5, 3.25, 12.5 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ],
+            "minecraft:tick": {
+                "interval_range": [70,70],
+                "looping": false
+            }
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == 1",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.lights_color_panel",
+			            "bone_visibility": {
+			         		"base": true,
+			        		"blue": true,
+			        		"green": false,
+			        		"red": false,
+			        		"purple": false,
+			        		"off": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:earth_part2",
+                      "furnicraft:lights_concerts_green"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 2",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.lights_color_panel",
+			            "bone_visibility": {
+			         		"base": true,
+			        		"blue": false,
+			        		"green": true,
+			        		"red": false,
+			        		"purple": false,
+			        		"off": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:earth_part3",
+                      "furnicraft:lights_concerts_red"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 3",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.lights_color_panel",
+			            "bone_visibility": {
+			         		"base": true,
+			        		"blue": false,
+			        		"green": false,
+			        		"red": true,
+			        		"purple": false,
+			        		"off": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:earth_part4",
+                      "furnicraft:lights_concerts_purple"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 4",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.lights_color_panel",
+			            "bone_visibility": {
+			         		"base": true,
+			        		"blue": false,
+			        		"green": false,
+			        		"red": false,
+			        		"purple": true,
+			        		"off": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:earth_part5",
+                      "furnicraft:lights_concerts_off"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 5",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.lights_color_panel",
+			            "bone_visibility": {
+			         		"base": true,
+			        		"blue": false,
+			        		"green": false,
+			        		"red": false,
+			        		"purple": false,
+			        		"off": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:earth_part1",
+                      "furnicraft:lights_concerts_blue"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:dragon_wings_cosplay_armor_stand",
+      "item": { "furnicraft:dragon_wings_cosplay": "query.owner_identifier == 'minecraft:armor_stand'" },
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/dragon_wings",
+        "default": "textures/items/cosplay/dragon_wings"
+      },
+      "geometry": {
+        "armor": "geometry.dragon_wings",
+        "default": "geometry.items_render"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.dragon_wings.on",
+        "sneaking": "animation.dragon_wings.off",
+        "gliding": "animation.dragon_wings.fly",
+        "sleeping": "animation.dragon_wings.sleep",
+        "swimming": "animation.dragon_wings.off",
+        "item_1st": "animation.item_1st",
+        "item_3rd": "animation.item_3rd",
+        "cosplay_1st": "animation.cosplay_1st",
+        "cosplay_3rd": "animation.cosplay_3rd"
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:dragon_wings_cosplay')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:dragon_wings_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:dragon_wings_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:dragon_wings_cosplay')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

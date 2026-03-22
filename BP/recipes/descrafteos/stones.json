@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:stones_descrafteo"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      "   ",
+      " F ",
+      "   "
+    ],
+    "key": {
+      "F": {
+        "item": "minecraft:stones"
+      }
+    },
+    "result": {
+      "item": "furnicraft:cobblestone",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

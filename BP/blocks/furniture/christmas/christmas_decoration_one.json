@@ -1,0 +1,690 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:christmas_decoration_one",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+                "furnicraft:materials": ["oak_leaves", "spruce_leaves", "azalea_leaves", "azalea_leaves_flowered", "pale_leaves", "acacia_leaves", "birch_leaves", "cherry_leaves", "dark_oak_leaves", "jungle_leaves", "mangrove_leaves"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.christmas"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.christmas_decoration",
+			    "bone_visibility": {
+					"main": true,
+					"one": false,
+					"two": false
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "log_side",
+					"render_method": "alpha_test"
+				},
+                "wood": {
+					"texture": "log_side",
+					"render_method": "opaque"
+				},
+                "leaves": {
+					"texture": "leaves_carried",
+					"render_method": "alpha_test"
+				},
+				"star": {
+					"texture": "f_bench",
+					"render_method": "alpha_test"
+				},
+                "lights": {
+					"texture": "rainbow_leds",
+					"render_method": "alpha_test"
+				},
+                "nada": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,15.9,5],
+				"size": [16,0.1,3]
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,11.5,5],
+				"size": [16,4.5,3]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:nada"
+            ]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'pale_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_pale",
+					        "render_method": "alpha_test"
+				        },
+                        "log": {
+				        	"texture": "log_pale",
+				        	"render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_pale",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_acacia_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'acacia_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_acacia",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_acacia",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_acacia",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_birch_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'birch_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_birch",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_birch",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_birch",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cherry_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cherry_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_cherry",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_cherry",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_cherry",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_dark_oak_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'dark_oak_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_dark_oak",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_dark_oak",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_dark_oak",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_jungle_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'jungle_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_jungle",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_jungle",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_jungle",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_mangrove_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'mangrove_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_mangrove",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_mangrove",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_mangrove",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_oak_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'oak_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_oak",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_oak",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_oak",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_spruce_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'spruce_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_spruce",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_spruce",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_spruce",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_azalea_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'azalea_leaves' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_azalea",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_oak",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_azalea",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_azalea_leaves_flowered",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'azalea_leaves_flowered' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "leaves_azalea_flowered",
+					        "render_method": "alpha_test"
+				        },
+				        "log": {
+					        "texture": "log_oak",
+					        "render_method": "opaque"
+				        },
+                        "leaves": {
+				        	"texture": "leaves_azalea_flowered",
+				        	"render_method": "alpha_test"
+				        },
+				        "star": {
+				        	"texture": "f_bench",
+				        	"render_method": "alpha_test"
+				        },
+                        "topknot": {
+				        	"texture": "topknot",
+				        	"render_method": "alpha_test"
+				        },
+                        "red": {
+				        	"texture": "concrete_rojo",
+				        	"render_method": "opaque"
+				        },
+                        "silver": {
+				        	"texture": "concrete_silver",
+				        	"render_method": "opaque"
+				        },
+                        "gold": {
+				        	"texture": "gold_block",
+				        	"render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_pale_leaves",
+			          "furnicraft:material_acacia_leaves",
+			          "furnicraft:material_birch_leaves",
+			          "furnicraft:material_cherry_leaves",
+			          "furnicraft:material_dark_oak_leaves",
+			          "furnicraft:material_jungle_leaves",
+			          "furnicraft:material_mangrove_leaves",
+			          "furnicraft:material_oak_leaves",
+			          "furnicraft:material_spruce_leaves",
+			          "furnicraft:material_azalea_leaves",
+			          "furnicraft:material_azalea_leaves_flowered",
+			          "furnicraft:material_pale_leaves"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0]
+					}
+				}
+			}
+		]
+	}
+}

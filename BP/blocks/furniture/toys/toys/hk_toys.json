@@ -1,0 +1,213 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:hk_toys",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				},
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"states": {
+                "furnicraft:interact": [1, 2, 3, 4]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.ftoys"
+			}
+		},
+		"components": {
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:toys": {},
+            "minecraft:selection_box": {
+                "origin": [ -3, 0, -3 ],
+                "size": [ 6, 8, 6 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -3, 0, -3 ],
+                "size": [ 6, 8, 6 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			}
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == 1",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.hk_toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"1": true,
+			        		"2": false,
+			        		"3": false,
+			        		"4": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fkitty",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose2"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 2",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.hk_toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"1": false,
+			        		"2": true,
+			        		"3": false,
+			        		"4": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fcmroll",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose3"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 3",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.hk_toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": true,
+			        		"4": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fkromi",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose4"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 4",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.hk_toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"1": false,
+			        		"2": false,
+			        		"3": false,
+			        		"4": true
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fmlody",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose1"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					}
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,90,0],
+				        "translation": [0.28, 0, 0]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,270,0],
+				        "translation": [-0.28, 0, 0]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,180,0],
+				        "translation": [0, 0, -0.28]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,0,0],
+				        "translation": [0, 0, 0.28]
+			        }
+				}
+			}
+		]
+	}
+}

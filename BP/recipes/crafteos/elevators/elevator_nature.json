@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:elevator_nature"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      " A ",
+      "WEW",
+      " W "
+    ],
+    "key": {
+      "W": {
+        "item": "minecraft:wool"
+      },
+      "E": {
+        "item": "minecraft:ender_pearl"
+      },
+      "A": {
+        "item": "furnicraft:clay"
+      }
+    },
+    "result": {
+      "item": "furnicraft:elevator_nature",
+      "count": 1
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:stormbraker",
+      "materials": {
+        "default": "muebles",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/models/armor/stormbraker",
+        "enchanted": "textures/models/armor/thunder"
+      },
+      "geometry": {
+        "default": "geometry.stormbraker_cosplay"
+      },
+      "animations": {
+        "wield": "controller.animation.trident.wield",
+        "wield_first_person": "animation.stormbraker_item.new",
+        "wield_first_person_raise": "animation.stormbraker_item.new",
+        "wield_first_person_raise_shake": "animation.stormbraker_item.new",
+        "wield_first_person_riptide": "animation.stormbraker_item.new",
+        "wield_third_person": "animation.trident.wield_third_person",
+        "wield_off_hand_first_person": "animation.katanna_cosplay.new2",
+        "wield_third_person_raise": "animation.trident.wield_third_person_raise"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.charge_amount = math.clamp((query.main_hand_item_max_duration - (query.main_hand_item_use_duration - query.frame_alpha + 1.0)) / 10.0, 0.0, 1.0f);"
+        ],
+        "animate": [
+          "wield"
+        ]
+      },
+      "render_controllers": [ "controller.render.armor" ]
+    }
+  }
+}

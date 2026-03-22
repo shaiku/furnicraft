@@ -1,0 +1,32 @@
+{
+	"format_version": "1.21.40",
+	"minecraft:item": {
+		"description": {
+			"identifier": "furnicraft:wrench",
+            "menu_category": {
+              "category": "equipment",
+              "is_hidden_in_commands": false
+            }
+		},
+		"components": {
+			"minecraft:max_stack_size": 16,
+            "minecraft:foil": false,
+            "minecraft:hand_equipped": true,
+            "minecraft:can_destroy_in_creative": false,
+			"minecraft:icon":{
+  			  "textures": {
+   			     "default": "wrench"
+   			 }
+			},
+			"minecraft:tags": {
+  			  "tags": [
+  			      "minecraft:is_sword"
+   			 ]
+			},
+			"minecraft:creative_category": {
+				"parent": "itemGroup.name.cosplay"
+			}
+		},
+		"events": {}
+	}
+}

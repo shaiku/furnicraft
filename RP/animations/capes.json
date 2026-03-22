@@ -1,0 +1,124 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.player.cape.furnicraft": {
+			"loop": true,
+			"bones": {
+				"fcapes": {
+					"rotation": ["math.lerp(0.0, -126.0, query.cape_flap_amount) - 6.0", 0, 0],
+					"position": [0, "query.get_root_locator_offset('armor_offset.default_neck', 1)", 0]
+				},
+				"fleft_wings": {
+					"scale": 0
+				},
+				"fright_wings": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.elytra.default.furnicraft": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"scale": 1.067
+				},
+				"fleft_wings": {
+					"rotation": [15, 0, -13],
+					"position": [4.5, 4, -2],
+					"scale": [1, 1, 2]
+				},
+				"fright_wings": {
+					"rotation": [15, 0, 13],
+					"position": [-4.5, 4, -2],
+					"scale": [1, 1, 2]
+				},
+				"fcapes": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.elytra.gliding.furnicraft": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"scale": 1.067
+				},
+				"fleft_wings": {
+					"rotation": [
+						"variable.ratio = (query.position_delta(1) < 0) ? 1 - math.pow(-query.movement_direction(1), 1.5) : 1; return math.lerp(15, 20, variable.ratio);",
+						0,
+						"math.lerp(-15, -90, variable.ratio)"
+					],
+					"position": [-3, -3, -2],
+					"scale": 1
+				},
+				"fright_wings": {
+					"rotation": [
+						"variable.ratio = (query.position_delta(1) < 0) ? 1 - math.pow(-query.movement_direction(1), 1.5) : 1; return math.lerp(15, 20, variable.ratio);",
+						0,
+						"math.lerp(15, 90, variable.ratio)"
+					],
+					"position": [3, -3, -2],
+					"scale": 1
+				}
+			}
+		},
+		"animation.elytra.sneaking.furnicraft": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"scale": 1.067
+				},
+				"fleft_wings": {
+					"rotation": [20, -15, -45],
+					"position": [2, 3, -2],
+					"scale": [1, 1, 2]
+				},
+				"fright_wings": {
+					"rotation": [20, 15, 45],
+					"position": [-2, 3, -2],
+					"scale": [1, 1, 2]
+				},
+				"fcapes": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.elytra.sleeping.furnicraft": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"scale": 1.067
+				},
+				"fleft_wings": {
+					"position": [5, 4, -2],
+					"rotation": [0, 0, -15],
+					"scale": [1, 1, 2]
+				},
+				"fright_wings": {
+					"position": [-5, 4, -2],
+					"rotation": [0, 0, 15],
+					"scale": [1, 1, 2]
+				}
+			}
+		},
+		"animation.elytra.swimming.furnicraft": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"scale": 1.067
+				},
+				"fleft_wings": {
+					"position": [5, 2, -2],
+					"rotation": ["query.swim_amount * 15", 0, -15],
+					"scale": [1, 1, 2]
+				},
+				"fright_wings": {
+					"position": [-5, 2, -2],
+					"rotation": ["query.swim_amount * 15", 0, 15],
+					"scale": [1, 1, 2]
+				}
+			}
+		}
+	}
+}

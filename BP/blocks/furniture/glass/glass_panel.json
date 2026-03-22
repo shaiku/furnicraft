@@ -1,0 +1,293 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:glass_panel",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                },
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"menu_category": {
+				"category": "construction",
+				"group": "itemGroup.name.glassPane"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.glass_panel",
+				"bone_visibility": {
+					"on": true,
+					"off": false
+				}
+			},
+			"minecraft:material_instances": {
+			    "*": {
+			    	"texture": "fglass",
+			    	"render_method": "blend",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+			    },
+			    "nada": {
+			    	"texture": "nada",
+			    	"render_method": "blend"
+			    }
+			},
+            "minecraft:loot": "loot_tables/blocks/glass_panel.json",
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.2
+			},
+			"tag:glass_panel": {},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-1],
+				"size": [16,16,2]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-1],
+				"size": [16,0,2]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:glass",
+			  "furnicraft:color_white",
+			  "furnicraft:color_silver",
+			  "furnicraft:color_gray",
+			  "furnicraft:color_black",
+			  "furnicraft:color_brown",
+			  "furnicraft:color_red",
+			  "furnicraft:color_orange",
+			  "furnicraft:color_yellow",
+			  "furnicraft:color_lime",
+			  "furnicraft:color_green",
+			  "furnicraft:color_cyan",
+			  "furnicraft:color_lightblue",
+			  "furnicraft:color_blue",
+			  "furnicraft:color_purple",
+			  "furnicraft:color_magenta",
+			  "furnicraft:color_pink"
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": true,
+			        		"off": false
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0]
+					},
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": true,
+			        		"off": false
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0]
+					},
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": true,
+			        		"off": false
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0]
+					},
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place"
+                    ]
+				}
+            },
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": true,
+			        		"off": false
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-1],
+			        	"size": [16,16,2]
+			        },
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0]
+					},
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": false,
+			        		"off": true
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+					"minecraft:transformation": {
+                        "rotation": [0,90,0]
+                    },
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place_two"
+                    ]
+				}
+            },
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": false,
+			        		"off": true
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+					"minecraft:transformation": {
+                        "rotation": [0,270,0]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place_two"
+                    ]
+				}
+            },
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": false,
+			        		"off": true
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+					"minecraft:transformation": {
+                        "rotation": [0,180,0]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place_two"
+                    ]
+				}
+            },
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.glass_panel",
+			        	"bone_visibility": {
+			        		"on": false,
+			        		"off": true
+			        	}
+			        },
+			        "minecraft:selection_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+			        "minecraft:collision_box": {
+			        	"origin": [-8,7,-8],
+			        	"size": [16,2,16]
+			        },
+					"minecraft:transformation": {
+                        "rotation": [0,0,0]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:glass_place_two"
+                    ]
+				}
+            }
+		]
+	}
+}

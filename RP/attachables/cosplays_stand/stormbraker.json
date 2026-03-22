@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:stormbraker_stand",
+      "item": { "furnicraft:stormbraker": "query.owner_identifier == 'furnicraft:stand_cosplays'" },
+      "materials": {
+        "default": "muebles",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/models/armor/stormbraker",
+        "enchanted": "textures/models/armor/thunder"
+      },
+      "geometry": {
+        "default": "geometry.stormbraker_cosplay"
+      },
+      "animations": {
+        "wield": "controller.animation.trident.wield",
+        "wield_first_person": "animation.stormbraker_item.new",
+        "wield_first_person_raise": "animation.stormbraker_item.new",
+        "wield_first_person_raise_shake": "animation.stormbraker_item.new",
+        "wield_first_person_riptide": "animation.stormbraker_item.new",
+        "wield_third_person": "animation.stormbraker_decoration.new",
+        "wield_third_person_raise": "animation.stormbraker_decoration.new"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.charge_amount = math.clamp((query.main_hand_item_max_duration - (query.main_hand_item_use_duration - query.frame_alpha + 1.0)) / 10.0, 0.0, 1.0f);"
+        ],
+        "animate": [
+          "wield"
+        ]
+      },
+      "render_controllers": [ "controller.render.armor" ]
+    }
+  }
+}

@@ -1,0 +1,423 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.pingpong_table",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-9.25, 0.06765, -5.75],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-9.25, 0.06765, 3.75],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [7.25, 0.06765, 3.75],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [7.25, 0.06765, -5.75],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [7.25, 8.06765, 3],
+							"size": [1.5, 0.25, 0.5],
+							"pivot": [7, 8, 3],
+							"rotation": [0, -22.5, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1.5, 0.25], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 0.25], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [1.5, 0.25], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 0.25], "material_instance": "wood"},
+								"up": {"uv": [1.5, 0.5], "uv_size": [-1.5, -0.5], "material_instance": "wood"},
+								"down": {"uv": [1.5, 0.5], "uv_size": [-1.5, -0.5], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [5.25, 8.06765, 2.25],
+							"size": [2, 0.25, 2],
+							"pivot": [7, 8, 3],
+							"rotation": [0, -22.5, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"east": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"south": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"west": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "red"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "red"}
+							}
+						},
+						{
+							"origin": [-8.65, 8.06765, -3.5],
+							"size": [1.5, 0.25, 0.5],
+							"pivot": [-6.9, 8, -3.25],
+							"rotation": [0, -37.5, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1.5, 0.25], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 0.25], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [1.5, 0.25], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 0.25], "material_instance": "wood"},
+								"up": {"uv": [1.5, 0.5], "uv_size": [-1.5, -0.5], "material_instance": "wood"},
+								"down": {"uv": [1.5, 0.5], "uv_size": [-1.5, -0.5], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-7.15, 8.06765, -4.25],
+							"size": [2, 0.25, 2],
+							"pivot": [-6.9, 8, -3.25],
+							"rotation": [0, -37.5, 0],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"east": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"south": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"west": {"uv": [0, 0], "uv_size": [2, 0.25], "material_instance": "red"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "red"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "red"}
+							}
+						},
+						{
+							"origin": [-1, 0.06765, 3.75],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-1, 0.06765, -5.75],
+							"size": [2, 7, 2],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"east": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"south": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"west": {"uv": [0, 0], "uv_size": [2, 7], "material_instance": "wood"},
+								"up": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"},
+								"down": {"uv": [2, 2], "uv_size": [-2, -2], "material_instance": "wood"}
+							}
+						},
+						{
+							"origin": [-10.5, 7.06765, -7.5],
+							"size": [10.5, 1, 15],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 1], "material_instance": "green"},
+								"east": {"uv": [0, 0], "uv_size": [15, 1], "material_instance": "green"},
+								"south": {"uv": [0, 0], "uv_size": [16, 1], "material_instance": "green"},
+								"west": {"uv": [0, 0], "uv_size": [15, 1], "material_instance": "green"},
+								"up": {"uv": [16, 15], "uv_size": [-16, -15], "material_instance": "green"},
+								"down": {"uv": [16, 15], "uv_size": [-16, -15], "material_instance": "green"}
+							}
+						},
+						{
+							"origin": [0, 7.06765, -7.5],
+							"size": [10.5, 1, 15],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 1], "material_instance": "green"},
+								"east": {"uv": [0, 0], "uv_size": [15, 1], "material_instance": "green"},
+								"south": {"uv": [0, 0], "uv_size": [16, 1], "material_instance": "green"},
+								"west": {"uv": [0, 0], "uv_size": [15, 1], "material_instance": "green"},
+								"up": {"uv": [16, 15], "uv_size": [-16, -15], "material_instance": "green"},
+								"down": {"uv": [16, 15], "uv_size": [-16, -15], "material_instance": "green"}
+							}
+						},
+						{
+							"origin": [-10.25, 8.05, 6.75],
+							"size": [20.5, 0.1, 0.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 0.1], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [16, 0.1], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"up": {"uv": [16, 0.5], "uv_size": [-16, -0.5], "material_instance": "white"},
+								"down": {"uv": [16, 0.5], "uv_size": [-16, -0.5], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-10.25, 8.05, -6.75],
+							"size": [0.5, 0.1, 13.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [13.5, 0.1], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [13.5, 0.1], "material_instance": "white"},
+								"up": {"uv": [0.5, 13.5], "uv_size": [-0.5, -13.5], "material_instance": "white"},
+								"down": {"uv": [0.5, 13.5], "uv_size": [-0.5, -13.5], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [9.75, 8.05, -6.75],
+							"size": [0.5, 0.1, 13.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [13.5, 0.1], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [13.5, 0.1], "material_instance": "white"},
+								"up": {"uv": [0.5, 13.5], "uv_size": [-0.5, -13.5], "material_instance": "white"},
+								"down": {"uv": [0.5, 13.5], "uv_size": [-0.5, -13.5], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-10.25, 8.05, -7.25],
+							"size": [20.5, 0.1, 0.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 0.1], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [16, 0.1], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"up": {"uv": [16, 0.5], "uv_size": [-16, -0.5], "material_instance": "white"},
+								"down": {"uv": [16, 0.5], "uv_size": [-16, -0.5], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-9.75, 8.05, -0.25],
+							"size": [19.5, 0.1, 0.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 0.1], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [16, 0.1], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 0.1], "material_instance": "white"},
+								"up": {"uv": [16, 0.5], "uv_size": [-16, -0.5], "material_instance": "white"},
+								"down": {"uv": [16, 0.5], "uv_size": [-16, -0.5], "material_instance": "white"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, -6.85298],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, -4.90298],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, -1.00298],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, -2.95298],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, 2.89702],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, 4.84702],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.00298, 7.61765, 0.94702],
+							"size": [0, 2.25, 2],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.26, 7.61765, -7.30298],
+							"size": [0.5, 2.25, 0.5],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [-0.26, 7.61765, 6.79702],
+							"size": [0.5, 2.25, 0.5],
+							"inflate": -0.025,
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"east": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"west": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "web"},
+								"up": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"},
+								"down": {"uv": [16, 16], "uv_size": [-16, -16], "material_instance": "web"}
+							}
+						},
+						{
+							"origin": [3.35, 8.06765, -1.8],
+							"size": [0.5, 0.5, 0.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [0.5, 0.5], "material_instance": "white"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 0.5], "material_instance": "white"},
+								"south": {"uv": [0, 0], "uv_size": [0.5, 0.5], "material_instance": "white"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 0.5], "material_instance": "white"},
+								"up": {"uv": [0.5, 0.5], "uv_size": [-0.5, -0.5], "material_instance": "white"},
+								"down": {"uv": [0.5, 0.5], "uv_size": [-0.5, -0.5], "material_instance": "white"}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [69, -3, 0],
+					"translation": [0, 1.25, -0.25],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [69, -3, 0],
+					"translation": [0, 1.25, -0.25],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 7, 8],
+					"translation": [1.5, 3.25, 1.5],
+					"scale": [0.56, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, 7, 8],
+					"translation": [1.5, 3.25, 1.5],
+					"scale": [0.56, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.3, 0.3, 0.3],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [30, 45, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.625, 0.625, 0.625],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": true
+				},
+				"head": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 7.5, 0],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"fixed": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, -3],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

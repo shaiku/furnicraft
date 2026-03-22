@@ -1,0 +1,275 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:big_tv_screen_one",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				}
+            },
+			"states": {
+                "furnicraft:channels":["off", "one", "two", "three", "four", "five", "six"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:material_instances": {
+				"*": {
+				    "texture": "concrete_negro",
+				    "render_method": "opaque"
+				},
+                "color": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+                "screen": {
+					"texture": "tv_eleven",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.1
+			},
+			"tag:tv": {},
+			"minecraft:selection_box": {
+				"origin": [-4.5,0,-1],
+				"size": [9,16,4]
+			},
+			"minecraft:collision_box": {
+				"origin": [-4.5,0,-1],
+				"size": [9,16,4]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:close",
+			  "furnicraft:open"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'off' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 0,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": true,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_one"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'one' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/blocks/big_tv_screen.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"one": true,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_two"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'two' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"one": false,
+			        		"two": true,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_three"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'three' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"one": false,
+			        		"two": false,
+			        		"three": true,
+			        		"four": false,
+			        		"five": false,
+			        		"six": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_four"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'four' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": true,
+			        		"five": false,
+			        		"six": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_five"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'five' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": true,
+			        		"six": false
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_six"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:channels') == 'six' ",
+				"components": {
+                    "minecraft:loot": "loot_tables/nada.json",
+			        "minecraft:light_emission": 3,
+			        "minecraft:light_dampening": 0,
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.big_tv_screen",
+			        	"bone_visibility": {
+			        		"off": false,
+			        		"one": false,
+			        		"two": false,
+			        		"three": false,
+			        		"four": false,
+			        		"five": false,
+			        		"six": true
+			        	}
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:channel_off"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					},
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					},
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					},
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:nada"
+                    ]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:herobrine",
+      "materials": { "default": "televisor" },
+      "textures": {
+        "default": "textures/entity/herobrine"
+      },
+      "geometry": {
+        "default": "geometry.herobrine"
+      },
+      "render_controllers": [ "controller.render.explosion" ],
+      "spawn_egg": {
+        "texture": "humanos",
+		"texture_index": 0
+      }
+    }
+  }
+}

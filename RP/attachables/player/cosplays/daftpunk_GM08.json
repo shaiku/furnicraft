@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:gm08_cosplay",
+      "materials": {
+        "default": "entity_emissive_alpha",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/GM08",
+        "default": "textures/items/cosplay/GM08"
+      },
+      "geometry": {
+        "armor": "geometry.GM08_cosplay",
+        "default": "geometry.items_render"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.gm08_off",
+        "sneaking": "animation.gm08_on",
+        "gliding": "animation.gm08_off",
+        "sleeping": "animation.gm08_off",
+        "swimming": "animation.gm08_off",
+        "item_1st": "animation.item_1st",
+        "item_3rd": "animation.item_3rd",
+        "cosplay_1st": "animation.cosplay_1st",
+        "cosplay_3rd": "animation.cosplay_3rd"
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:gm08_cosplay')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:gm08_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:gm08_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:gm08_cosplay')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:gm08_cosplay')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:gm08_cosplay')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

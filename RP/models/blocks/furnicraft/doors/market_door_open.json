@@ -1,0 +1,143 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.market_door_open",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [7, 0, 0],
+					"cubes": [
+						{
+							"origin": [-7.95, 0, -0.5],
+							"size": [2, 26.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "clay"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [-5.95, 1.5, -0.25],
+							"size": [1.25, 23.5, 0.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 7], "material_instance": "nada"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 7], "material_instance": "nada"},
+								"up": {"uv": [3.5, 0.5], "uv_size": [-3.5, -0.5], "material_instance": "nada"},
+								"down": {"uv": [3.5, 0.5], "uv_size": [-3.5, -0.5], "material_instance": "nada"}
+							}
+						},
+						{
+							"origin": [18.7, 1.5, -0.25],
+							"size": [1.25, 23.5, 0.5],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"east": {"uv": [0, 0], "uv_size": [0.5, 7], "material_instance": "nada"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "material_instance": "glass"},
+								"west": {"uv": [0, 0], "uv_size": [0.5, 7], "material_instance": "nada"},
+								"up": {"uv": [3.5, 0.5], "uv_size": [-3.5, -0.5], "material_instance": "nada"},
+								"down": {"uv": [3.5, 0.5], "uv_size": [-3.5, -0.5], "material_instance": "nada"}
+							}
+						},
+						{
+							"origin": [-5.95, 0, -0.5],
+							"size": [1.75, 1.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"up": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"},
+								"down": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [18.2, 0, -0.5],
+							"size": [1.75, 1.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"up": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"},
+								"down": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [18.2, 25, -0.5],
+							"size": [1.75, 1.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"up": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"},
+								"down": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [-5.95, 25, -0.5],
+							"size": [1.75, 1.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [3.5, 0.5], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 0.5], "material_instance": "clay"},
+								"up": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"},
+								"down": {"uv": [3.5, 1], "uv_size": [-3.5, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [-4.7, 0, -0.5],
+							"size": [1, 26.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [0.5, 8], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [0.5, 8], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"up": {"uv": [0.5, 1], "uv_size": [-0.5, -1], "material_instance": "clay"},
+								"down": {"uv": [0.5, 1], "uv_size": [-0.5, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [17.7, 0, -0.5],
+							"size": [1, 26.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [0.5, 8], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [0.5, 8], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"up": {"uv": [0.5, 1], "uv_size": [-0.5, -1], "material_instance": "clay"},
+								"down": {"uv": [0.5, 1], "uv_size": [-0.5, -1], "material_instance": "clay"}
+							}
+						},
+						{
+							"origin": [19.95, 0, -0.5],
+							"size": [2, 26.5, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"east": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"south": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"west": {"uv": [0, 0], "uv_size": [1, 8], "material_instance": "clay"},
+								"up": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "clay"},
+								"down": {"uv": [1, 1], "uv_size": [-1, -1], "material_instance": "clay"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

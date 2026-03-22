@@ -1,0 +1,45 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:backpack_orange_item",
+      "materials": {
+        "default": "sheep",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/models/backpacks/orange"
+      },
+      "geometry": {
+        "default": "geometry.backpack_zero"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.backpack.equiped_attachable",
+        "sneaking": "animation.backpack.equiped_attachable",
+        "gliding": "animation.backpack.equiped_attachable",
+        "sleeping": "animation.backpack.equiped_attachable",
+        "swimming": "animation.backpack.equiped_attachable",
+        "item_1st": "animation.backpack.equiped_attachable_hand1st",
+        "item_3rd": "animation.backpack.equiped_attachable_hand",
+        "cosplay_1st": "animation.cosplay_1st",
+        "cosplay_3rd": "animation.cosplay_3rd"
+      },
+
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:backpack_orange_item')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:backpack_orange_item')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:backpack_orange_item')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:backpack_orange_item')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:backpack_orange_item')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.armor.head', 'furnicraft:backpack_orange_item')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+		  "render_controllers": [
+			"controller.render.explosion"
+        ]
+      }
+   }
+}

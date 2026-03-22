@@ -1,0 +1,179 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:fridge_two",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.kitchen"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.fridge_two",
+				"bone_visibility": {
+					"main": true,
+					"left_close": false,
+					"left_open": false,
+			 		"right_close": false,
+					"right_open": false
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "block",
+					"render_method": "blend",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+				"color": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+                "color2": {
+					"texture": "clay_cyan",
+					"render_method": "opaque",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+                "glass": {
+					"texture": "glass_blanco",
+					"render_method": "blend",
+                    "face_dimming": true,
+                    "ambient_occlusion": false 
+				},
+                "gray": {
+					"texture": "clay_cyan",
+					"render_method": "opaque"
+				},
+                "white": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+                "red": {
+					"texture": "concrete_rojo",
+					"render_method": "opaque"
+				},
+                "green_glass": {
+					"texture": "glass_verde",
+					"render_method": "blend"
+				},
+                "black_glass": {
+					"texture": "glass_negro",
+					"render_method": "blend"
+				},
+                "blue": {
+					"texture": "concrete_azulclaro",
+					"render_method": "opaque"
+				},
+                "yellow": {
+					"texture": "concrete_amarillo",
+					"render_method": "opaque"
+				},
+                "green": {
+					"texture": "concrete_verde",
+					"render_method": "opaque"
+				},
+                "fbeef": {
+					"texture": "fcooked_beef",
+					"render_method": "blend"
+				},
+                "fpotato": {
+					"texture": "fpotato",
+					"render_method": "blend"
+				},
+                "fpizza": {
+					"texture": "fpizza",
+					"render_method": "blend"
+				},
+                "fhamburgesa": {
+					"texture": "fhamburgesa",
+					"render_method": "blend"
+				},
+                "cake_top": {
+					"texture": "fcake",
+					"render_method": "opaque"
+				},
+                "cake_side": {
+					"texture": "cake_side",
+					"render_method": "opaque"
+				},
+                "cake_down": {
+					"texture": "cake_bottom",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:kitchen": {},
+            "minecraft:selection_box": {
+                "origin": [ -5, 0, -5 ],
+                "size": [ 10, 15, 10 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -5, 0, -5 ],
+                "size": [ 10, 15, 10 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": false
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:fridge_place"
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0.4, 0],
+				        "scale": [1.8, 1.8, 1.8]
+					}
+				}
+			}
+		]
+	}
+}

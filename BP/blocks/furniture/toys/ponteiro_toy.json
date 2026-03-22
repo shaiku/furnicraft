@@ -1,0 +1,846 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:ponteiro_toy",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+				},
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                      "minecraft:block_face"
+                    ]
+                }
+            },
+			"states": {
+                "furnicraft:interact": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.toys"
+			}
+		},
+		"components": {
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "fponteiro",
+					"render_method": "alpha_test"
+				},
+				"skin": {
+					"texture": "fponteiro",
+					"render_method": "alpha_test"
+				},
+                "cube": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+                "fox": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+                "wolf": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+                "cat": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+                "elytras": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				},
+                "base": {
+					"texture": "nada",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_emission": 0,
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"tag:toys": {},
+            "minecraft:selection_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+            },
+            "minecraft:collision_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+			"minecraft:tick": {
+				"interval_range": [70,70],
+				"looping": true
+			}
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == 1",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": true,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose2"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 2",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": true,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose3"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 3",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": true,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose4"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 4",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": true,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose5"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 5",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": true,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose6"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 6",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": true,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose7"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 7",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": true,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose8"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 8",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": true,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose9"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 9",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": true,
+			        		"pose9": false,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "fcommand",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose10"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 10",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": true,
+			        		"pose10": false
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "fwolf",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose11"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:interact') == 11",
+				"components": {
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.toys",
+			        	"bone_visibility": {
+			        		"main": false,
+			        		"pose1": false,
+			        		"pose2": false,
+			        		"pose3": false,
+			        		"pose4": false,
+			        		"pose5": false,
+			        		"pose6": false,
+			        		"pose7": false,
+			        		"pose8": false,
+			        		"pose9": false,
+			        		"pose10": true
+			        	}
+			        },
+			        "minecraft:material_instances": {
+			        	"*": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+			        	"skin": {
+			        		"texture": "fponteiro",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cube": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "fox": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "wolf": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "cat": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "rabbit": {
+			        		"texture": "nada",
+			        		"render_method": "alpha_test"
+			        	},
+                        "elytras": {
+			        		"texture": "felytras",
+			        		"render_method": "alpha_test"
+			        	},
+                        "base": {
+			        		"texture": "glass_blanco",
+			        		"render_method": "blend"
+			        	}
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:toys_pose1"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, -0.24, 0],
+				        "scale": [0.5, 0.5, 0.5]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, -0.24, 0],
+				        "scale": [0.5, 0.5, 0.5]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, -0.24, 0],
+				        "scale": [0.5, 0.5, 0.5]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, -0.24, 0],
+				        "scale": [0.5, 0.5, 0.5]
+					}
+				}
+			},
+			///
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'west'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,90,0],
+				        "translation": [0.28, -0.24, 0],
+				        "scale": [0.5, 0.5, 0.5]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'east'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,270,0],
+				        "translation": [-0.28, -0.24, 0],
+				        "scale": [0.5, 0.5, 0.5]
+                    }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'south'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,180,0],
+				        "translation": [0, -0.24, -0.28],
+				        "scale": [0.5, 0.5, 0.5]
+			        }
+				}
+			},
+			{
+				"condition": "query.block_state('minecraft:block_face') == 'north'",
+				"components": {
+					"minecraft:transformation": {
+                        "rotation": [0,0,0],
+				        "translation": [0, -0.24, 0.28],
+				        "scale": [0.5, 0.5, 0.5]
+			        }
+				}
+			}
+		]
+	}
+}

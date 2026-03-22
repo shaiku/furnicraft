@@ -1,0 +1,290 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:end_roof_windows_one",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:interact":[false,true],
+                "furnicraft:materials": ["end_stone", "end_bricks", "purpur_block", "purpur_pillar", "ender_chest"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.wroof.one"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.windows_roof",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-8,0,-8],
+				"size": [16,16,16]
+			},
+			"minecraft:collision_box": {
+				"origin": [-8,0,-8],
+				"size": [16,10,16]
+			},
+			"tag:roof_windows": {},
+			"minecraft:custom_components": [
+			  "furnicraft:material_acacia_planks",
+			  "furnicraft:material_birch_planks",
+			  "furnicraft:material_cherry_planks",
+			  "furnicraft:material_dark_oak_planks",
+			  "furnicraft:material_jungle_planks",
+			  "furnicraft:material_mangrove_planks",
+			  "furnicraft:material_oak_planks",
+			  "furnicraft:material_spruce_planks",
+			  "furnicraft:material_crimson_planks",
+			  "furnicraft:material_warped_planks",
+			  "furnicraft:material_bamboo_planks",
+			  "furnicraft:material_bamboo_mosaic_planks"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:interact') == false",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ],
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,10,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.windows_roof_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"open": false,
+			        		"close": true
+			        	}
+			        }
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'end_stone' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "end_stone",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "end_stone",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_end_bricks",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'end_bricks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "end_bricks",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "end_bricks",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_purpur_block",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'purpur_block' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "purpur_block",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "purpur_block",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_purpur_pillar",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'purpur_pillar' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "purpur_pillar",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "purpur_pillar",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_ender_chest",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'ender_chest' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "ender_chest",
+					        "render_method": "blend"
+				        },
+				        "materials": {
+					        "texture": "ender_chest",
+					        "render_method": "opaque"
+				        },
+				        "glass": {
+					        "texture": "glass",
+					        "render_method": "blend"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_end_stone",
+                      "furnicraft:open",
+                      "furnicraft:roof_windows_open",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ]
+				}
+            },
+			
+            {
+				"condition": "query.block_state('furnicraft:interact') == true",
+				"components": {
+                    "minecraft:custom_components": [
+                      "furnicraft:close",
+                      "furnicraft:roof_windows_close",
+			          "furnicraft:material_end_stone",
+			          "furnicraft:material_end_bricks",
+			          "furnicraft:material_purpur_block",
+			          "furnicraft:material_purpur_pillar",
+			          "furnicraft:material_ender_chest"
+                    ],
+			        "minecraft:collision_box": {
+			        	"origin": [-8,0,-8],
+			        	"size": [16,0,16]
+			        },
+			        "minecraft:geometry": {
+			        	"identifier": "geometry.windows_roof_one",
+			        	"bone_visibility": {
+			        		"base": false,
+			        		"open": true,
+			        		"close": false
+			        	}
+			        }
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 180, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 0, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 90, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0, 270, 0],
+				        "translation": [0, 0, 0]
+					}
+				}
+			}
+		]
+	}
+}

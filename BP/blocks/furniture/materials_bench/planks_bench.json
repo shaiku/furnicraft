@@ -1,0 +1,554 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:planks_bench",
+			"traits":{
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 180
+                }
+            },
+			"states": {
+                "furnicraft:materials": ["spruce_planks", "crimson_planks", "warped_planks", "bamboo_planks", "bamboo_mosaic_planks", "pale_planks", "acacia_planks", "birch_planks", "cherry_planks", "dark_oak_planks", "jungle_planks", "mangrove_planks", "oak_planks"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.material.bench"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.material_bench",
+			"minecraft:light_dampening": 0,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+				"origin": [-6,0,-6],
+				"size": [12,10,12]
+			},
+			"minecraft:collision_box": {
+				"origin": [-6,0,-6],
+				"size": [12,8,12]
+			},
+			"tag:material_bench": {},
+			"minecraft:custom_components": [
+			  "furnicraft:spawn_ride_down",
+			  "furnicraft:material_acacia_planks",
+			  "furnicraft:material_birch_planks",
+			  "furnicraft:material_cherry_planks",
+			  "furnicraft:material_dark_oak_planks",
+			  "furnicraft:material_jungle_planks",
+			  "furnicraft:material_mangrove_planks",
+			  "furnicraft:material_oak_planks",
+			  "furnicraft:material_spruce_planks",
+			  "furnicraft:material_crimson_planks",
+			  "furnicraft:material_warped_planks",
+			  "furnicraft:material_bamboo_planks",
+			  "furnicraft:material_bamboo_mosaic_planks"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'acacia_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_acacia",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_acacia",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_acacia",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_birch_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'birch_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_birch",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_birch",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_birch",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_cherry_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'cherry_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_cherry",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_cherry",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_cherry",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_dark_oak_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'dark_oak_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_dark_oak",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_dark_oak",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_dark_oak",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_jungle_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'jungle_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_jungle",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_jungle",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_jungle",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_mangrove_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'mangrove_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_mangrove",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_mangrove",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_mangrove",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_oak_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'oak_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_oak",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_oak",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_oak",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_spruce_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'spruce_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_spruce",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_spruce",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_spruce",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_crimson_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'crimson_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_crimson",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_crimson",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_crimson",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_warped_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'warped_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_warped",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_warped",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_warped",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_bamboo_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'bamboo_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_bamboo",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_bamboo",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_bamboo",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_bamboo_mosaic_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'bamboo_mosaic_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_bamboo_mosaic",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_bamboo_mosaic",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_bamboo_mosaic",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_pale_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:materials') == 'pale_planks' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "planks_pale",
+					        "render_method": "opaque"
+				        },
+				        "up": {
+					        "texture": "planks_pale",
+					        "render_method": "opaque"
+				        },
+				        "down": {
+					        "texture": "planks_pale",
+					        "render_method": "opaque"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:brocha_acacia_planks",
+			          "furnicraft:spawn_ride_down",
+			          "furnicraft:material_acacia_planks",
+			          "furnicraft:material_birch_planks",
+			          "furnicraft:material_cherry_planks",
+			          "furnicraft:material_dark_oak_planks",
+			          "furnicraft:material_jungle_planks",
+			          "furnicraft:material_mangrove_planks",
+			          "furnicraft:material_oak_planks",
+			          "furnicraft:material_spruce_planks",
+			          "furnicraft:material_crimson_planks",
+			          "furnicraft:material_warped_planks",
+			          "furnicraft:material_bamboo_planks",
+			          "furnicraft:material_bamboo_mosaic_planks",
+			          "furnicraft:material_pale_planks"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0]
+					}
+				}
+			}
+		]
+	}
+}

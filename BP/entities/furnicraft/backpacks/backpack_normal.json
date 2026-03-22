@@ -1,0 +1,363 @@
+{
+    "format_version": "1.20.41",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "furnicraft:backpack_normal",
+            "is_summonable": true
+        },
+        "component_groups": {
+          "minecraft:color_white": {
+            "minecraft:variant": {
+              "value": 0
+            },
+            "minecraft:color": {
+              "value": 0
+            }
+          },
+          "minecraft:color_orange": {
+            "minecraft:variant": {
+              "value": 1
+            },
+            "minecraft:color": {
+              "value": 1
+            }
+          },
+          "minecraft:color_magenta": {
+            "minecraft:variant": {
+              "value": 2
+            },
+            "minecraft:color": {
+              "value": 2
+            }
+          },
+          "minecraft:color_lightblue": {
+            "minecraft:variant": {
+              "value": 3
+            },
+            "minecraft:color": {
+              "value": 3
+            }
+          },
+          "minecraft:color_yellow": {
+            "minecraft:variant": {
+              "value": 4
+            },
+            "minecraft:color": {
+              "value": 4
+            }
+          },
+          "minecraft:color_lime": {
+            "minecraft:variant": {
+              "value": 5
+            },
+            "minecraft:color": {
+              "value": 5
+            }
+          },
+          "minecraft:color_pink": {
+            "minecraft:variant": {
+              "value": 6
+            },
+            "minecraft:color": {
+              "value": 6
+            }
+          },
+          "minecraft:color_gray": {
+            "minecraft:variant": {
+              "value": 7
+            },
+            "minecraft:color": {
+              "value": 7
+            }
+          },
+          "minecraft:color_silver": {
+            "minecraft:variant": {
+              "value": 8
+            },
+            "minecraft:color": {
+              "value": 8
+            }
+          },
+          "minecraft:color_cyan": {
+            "minecraft:variant": {
+              "value": 9
+            },
+            "minecraft:color": {
+              "value": 9
+            }
+          },
+          "minecraft:color_purple": {
+            "minecraft:variant": {
+              "value": 10
+            },
+            "minecraft:color": {
+              "value": 10
+            }
+          },
+          "minecraft:color_blue": {
+            "minecraft:variant": {
+              "value": 11
+            },
+            "minecraft:color": {
+              "value": 11
+            }
+          },
+          "minecraft:color_brown": {
+            "minecraft:variant": {
+              "value": 12
+            },
+            "minecraft:color": {
+              "value": 12
+            }
+          },
+          "minecraft:color_green": {
+            "minecraft:variant": {
+              "value": 13
+            },
+            "minecraft:color": {
+              "value": 13
+            }
+          },
+          "minecraft:color_red": {
+            "minecraft:variant": {
+              "value": 14
+            },
+            "minecraft:color": {
+              "value": 14
+            }
+          },
+          "minecraft:color_black": {
+            "minecraft:variant": {
+              "value": 15
+            },
+            "minecraft:color": {
+              "value": 15
+            }
+          },
+          "minecraft:kill": {
+            "minecraft:scale": {
+              "value": 0
+            },
+            "minecraft:health": {
+              "value": 0,
+              "max": 0
+            }
+          }
+        },
+        "components": {
+            "minecraft:fire_immune": true,
+            "minecraft:collision_box": { "height": 1.0, "width": 1.0 },
+            "minecraft:physics": { "has_collision": true, "has_gravity": true, "push_towards_closest_space": true },
+			"minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+            "minecraft:health": { "value": 1, "max": 1, "min": 1 },
+            "minecraft:damage_sensor": { "triggers": [ { "cause": "all", "deals_damage": false } ] },
+            "minecraft:nameable": { "allow_name_tag_renaming": false, "always_show": false },
+            "minecraft:inventory": { "container_type": "inventory", "inventory_size": 54, "private": false, "restrict_to_owner": false },
+            "minecraft:interact": {
+              "interactions": [
+                {
+                  "on_interact": {
+                    "filters": { "test": "is_sneaking", "subject": "player", "operator": "equals", "value": true},
+                    "event": "minecraft:entity_rot"
+                  },
+                  "interact_text": "action.interact.backpackrot"
+                }
+              ]
+            },
+            "minecraft:timer": {
+              "looping": false,
+              "time": 0.0,
+              "time_down_event": {
+                "event": "minecraft:entity_rot"
+              }
+            }
+        },
+        "events": {
+	       "minecraft:entity_spawned": {
+		        "queue_command": {
+		            "command": [
+				        "tp @s[r=0.5] ~ ~0.5 ~ ~",
+				        "playsound armor.equip_generic @a[r=6] ~ ~ ~"
+		            ]
+		        }
+	        },
+	       "minecraft:entity_rot": {
+		        "queue_command": {
+		            "command": [
+				        "tp @s[r=0.5] ~ ~0.05 ~ ~45"
+		            ]
+		        }
+	        },
+            "minecraft:kill": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:kill"
+                    ]
+                }
+            },
+            "minecraft:color_white": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_white"
+                    ]
+                }
+            },
+            "minecraft:color_orange": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_orange"
+                    ]
+                }
+            },
+            "minecraft:color_magenta": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_magenta"
+                    ]
+                }
+            },
+            "minecraft:color_lightblue": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_lightblue"
+                    ]
+                }
+            },
+            "minecraft:color_yellow": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_yellow"
+                    ]
+                }
+            },
+            "minecraft:color_lime": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_lime"
+                    ]
+                }
+            },
+            "minecraft:color_pink": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_pink"
+                    ]
+                }
+            },
+            "minecraft:color_silver": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_silver"
+                    ]
+                }
+            },
+            "minecraft:color_gray": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_gray"
+                    ]
+                }
+            },
+            "minecraft:color_cyan": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_cyan"
+                    ]
+                }
+            },
+            "minecraft:color_purple": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_purple"
+                    ]
+                }
+            },
+            "minecraft:color_blue": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_blue"
+                    ]
+                }
+            },
+            "minecraft:color_brown": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_brown"
+                    ]
+                }
+            },
+            "minecraft:color_green": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_green"
+                    ]
+                }
+            },
+            "minecraft:color_red": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_red"
+                    ]
+                }
+            },
+            "minecraft:color_black": {
+              "remove": {
+                "component_groups": []
+              },
+              "add": {
+                "component_groups": [
+                  "minecraft:color_black"
+                    ]
+                }
+            }
+        }
+    }
+}

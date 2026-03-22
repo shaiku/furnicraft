@@ -1,0 +1,91 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:drums",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.musical.instruments"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "geometry.bateria",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "concrete_blanco",
+					"render_method": "opaque"
+				},
+				"clayblack": {
+					"texture": "concrete_negro",
+					"render_method": "opaque"
+				},
+				"claygris": {
+					"texture": "concrete_gris",
+					"render_method": "opaque"
+				},
+				"clayamarillo": {
+					"texture": "concrete_amarillo",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:light_emission": 0,
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -8, 0, -8 ],
+                "size": [ 16, 16, 16 ]
+			},
+            "minecraft:custom_components": [
+              "furnicraft:bateria_place"
+            ]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,180,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,90,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,270,0]
+					}
+				}
+			}
+		],
+		"events": {
+		}
+	}
+}

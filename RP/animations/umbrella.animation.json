@@ -1,0 +1,64 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.umbrella.wield_main_hand_first_person": {
+			"loop": true,
+			"bones": {
+				"shield": {
+					"rotation": [-82.36223, -28.06083, -49.91127],
+					"position": [-1.6796, 15.45568, -15.13538]
+				},
+				"item": {
+					"rotation": [4.94504, -0.08991, 0.73016],
+					"position": [-0.47799, 5.09883, 4.7787]
+				},
+				"LeftArm": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.umbrella.wield_off_hand_first_person": {
+			"loop": true,
+			"bones": {
+				"shield": {
+					"rotation": [0, 185, 80.5],
+					"position": [-25.40241, 9.27686, "14.5978+(query.get_equipped_item_name == 'bow') && (query.main_hand_item_use_duration > 0.0f) ? -25.0 : 2.0"],
+					"scale": 1
+				},
+				"item": {
+					"rotation": [356.92179, -33.68579, 175.10621],
+					"position": [16.0571, -11.91244, -5.03089]
+				},
+				"LeftArm": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.umbrella.wield_first_person_blocking": {
+			"loop": true,
+			"bones": {
+				"shield": {
+					"rotation": [0, 140, -170],
+					"position": [3, "c.item_slot != 'main_hand' ? 1.0 + q.shield_blocking_bob : 2.0", 2]
+				},
+				"item": {
+					"rotation": [0, 0, 70],
+					"scale": 1
+				}
+			}
+		},
+		"animation.umbrella.wield_third_person": {
+			"loop": true,
+			"bones": {
+				"shield": {
+					"rotation": [-90, 0, 90],
+					"position": [-1, 9, "c.item_slot == 'main_hand' ? 8.5 : -16.5"],
+					"scale": [1, "c.item_slot == 'main_hand' ? -1.0 : 1.0", "c.item_slot == 'main_hand' ? -1.0 : 1.0"]
+				}
+			}
+		},
+		"animation.umbrella.new": {
+			"loop": true
+		}
+	}
+}

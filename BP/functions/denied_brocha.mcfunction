@@ -1,0 +1,1 @@
+titleraw @p[r=6] actionbar {"rawtext": [{"translate":"dbrocha_text.name"}]}

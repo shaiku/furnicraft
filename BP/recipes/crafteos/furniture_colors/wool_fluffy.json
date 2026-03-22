@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "furnicraft:wool_fluffy"
+    },
+    "tags": [ "furnicraft", "stonecutter" ],
+    "group": "furnicraft",
+    "pattern": [
+      "WWW",
+      "WFW",
+      "WWW"
+    ],
+    "key": {
+      "F": {
+        "item": "furnicraft:clay"
+      },
+      "W": {
+        "item": "minecraft:wool"
+      }
+    },
+    "result": {
+      "item": "furnicraft:wool_fluffy",
+      "count": 8
+    },
+    "unlock": [
+      {
+        "item": "furnicraft:clay"
+      }
+    ]
+  }
+}

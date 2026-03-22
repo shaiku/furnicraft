@@ -1,0 +1,493 @@
+{
+	"format_version": "1.20.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:plates_with_food_two",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+				"furnicraft:food": ["dried_kelp", "carrot", "golden_carrot", "apple", "golden_apple", "melon_slice", "glistering_melon_slice", "cake", "bread", "cookie", "pumpkin_pie", "glow_berries", "sweet_berries", "beetroot_soup", "rabbit_stew", "mushroom_stew"]
+			},
+			"menu_category": {
+				"category": "none",
+				"is_hidden_in_commands": false
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.foods",
+				"bone_visibility": {
+					"plate": true,
+					"food": true
+				}
+			},
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 100.4
+			},
+			"minecraft:selection_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 1.5, 8 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 1.5, 8 ]
+			}
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:food') == 'dried_kelp' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fdried_kelp",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:dried_kelp_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'carrot' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcarrot",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:carrot_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'golden_carrot' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fgolden_carrot",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:golden_carrot_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'apple' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fapple",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:apple_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'golden_apple' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fgolden_apple",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:golden_apple_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'melon_slice' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fmelon_slice",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:melon_slice_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'glistering_melon_slice' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fglistering_melon_slice",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:glistering_melon_slice_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cake' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcake_item",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cake_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'bread' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fbread",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:bread_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'cookie' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fcookie",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:cookie_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'pumpkin_pie' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fpumpkin_pie",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:pumpkin_pie_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'glow_berries' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fglow_berries",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:glow_berries_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'sweet_berries' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fsweet_berries",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:sweet_berries_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'beetroot_soup' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fbeetroot_soup",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:beetroot_soup_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'rabbit_stew' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "frabbit_stew",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:rabbit_stew_deleted"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'mushroom_stew' ",
+				"components": {
+			        "minecraft:material_instances": {
+				        "*": {
+					        "texture": "block",
+					        "render_method": "alpha_test"
+				        },
+                        "block": {
+				        	"texture": "block",
+				        	"render_method": "opaque"
+				        },
+                        "food": {
+				        	"texture": "fmushroom_stew",
+				        	"render_method": "alpha_test"
+				        },
+                        "nada": {
+				        	"texture": "nada",
+				        	"render_method": "alpha_test"
+				        }
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:mushroom_stew_deleted"
+                    ]
+				}
+            },
+			
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			}
+		]
+	}
+}

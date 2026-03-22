@@ -1,0 +1,272 @@
+{
+	"format_version": "1.20.40",
+	"minecraft:block": {
+		"description": {
+			"identifier": "furnicraft:plates_with_food",
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:cardinal_direction"],
+					"y_rotation_offset": 0
+				}
+			},
+			"states": {
+				"furnicraft:food": ["one", "two", "three", "four"]
+			},
+			"menu_category": {
+				"category": "items",
+				"group": "itemGroup.name.kitchen2"
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.foods_two",
+				"bone_visibility": {
+					"one": true,
+					"two": false,
+					"three": false,
+					"four": false
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "block",
+					"render_method": "opaque"
+				},
+				"block": {
+					"texture": "block",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:destructible_by_mining":{
+				"seconds_to_destroy": 0.2
+			},
+			"minecraft:selection_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 3, 8 ]
+			},
+			"minecraft:collision_box": {
+                "origin": [ -4, 0, -4 ],
+                "size": [ 8, 3, 8 ]
+			},
+			"minecraft:custom_components": [
+			  "furnicraft:chicken",
+			  "furnicraft:porkchop",
+			  "furnicraft:beef",
+			  "furnicraft:mutton",
+			  "furnicraft:cod",
+			  "furnicraft:salmon",
+			  "furnicraft:rabbit",
+			  "furnicraft:cooked_chicken",
+			  "furnicraft:cooked_porkchop",
+			  "furnicraft:cooked_beef",
+			  "furnicraft:cooked_mutton",
+			  "furnicraft:cooked_cod",
+			  "furnicraft:cooked_salmon",
+			  "furnicraft:cooked_rabbit",
+			  "furnicraft:potato",
+			  "furnicraft:baked_potato",
+			  "furnicraft:dried_kelp",
+			  "furnicraft:carrot",
+			  "furnicraft:golden_carrot",
+			  "furnicraft:apple",
+			  "furnicraft:golden_apple",
+			  "furnicraft:melon_slice",
+			  "furnicraft:glistering_melon_slice",
+			  "furnicraft:cake",
+			  "furnicraft:bread",
+			  "furnicraft:cookie",
+			  "furnicraft:pumpkin_pie",
+			  "furnicraft:glow_berries",
+			  "furnicraft:sweet_berries",
+			  "furnicraft:beetroot_soup",
+			  "furnicraft:rabbit_stew",
+			  "furnicraft:mushroom_stew",
+			  "furnicraft:pizza",
+			  "furnicraft:hamburger"
+			]
+		},
+		"permutations": [
+            {
+				"condition": "query.block_state('furnicraft:food') == 'one' ",
+				"components": {
+			        "minecraft:geometry": {
+				        "identifier": "geometry.foods_two",
+				        "bone_visibility": {
+				        	"one": true,
+				        	"two": false,
+				        	"three": false,
+				        	"four": false
+				        }
+			        },
+			        "minecraft:destructible_by_mining":{
+			        	"seconds_to_destroy": 0.2
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -4, 0, -4 ],
+                        "size": [ 8, 1.5, 8 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -4, 0, -4 ],
+                        "size": [ 8, 1.5, 8 ]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:dish_two",
+			          "furnicraft:chicken",
+			          "furnicraft:porkchop",
+			          "furnicraft:beef",
+			          "furnicraft:mutton",
+			          "furnicraft:cod",
+			          "furnicraft:salmon",
+			          "furnicraft:rabbit",
+			          "furnicraft:cooked_chicken",
+			          "furnicraft:cooked_porkchop",
+			          "furnicraft:cooked_beef",
+			          "furnicraft:cooked_mutton",
+			          "furnicraft:cooked_cod",
+			          "furnicraft:cooked_salmon",
+			          "furnicraft:cooked_rabbit",
+			          "furnicraft:potato",
+			          "furnicraft:baked_potato",
+			          "furnicraft:dried_kelp",
+			          "furnicraft:carrot",
+			          "furnicraft:golden_carrot",
+			          "furnicraft:apple",
+			          "furnicraft:golden_apple",
+			          "furnicraft:melon_slice",
+			          "furnicraft:glistering_melon_slice",
+			          "furnicraft:cake",
+			          "furnicraft:bread",
+			          "furnicraft:cookie",
+			          "furnicraft:pumpkin_pie",
+			          "furnicraft:glow_berries",
+			          "furnicraft:sweet_berries",
+			          "furnicraft:beetroot_soup",
+			          "furnicraft:rabbit_stew",
+			          "furnicraft:mushroom_stew",
+			          "furnicraft:pizza",
+			          "furnicraft:hamburger"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'two' ",
+				"components": {
+			        "minecraft:geometry": {
+				        "identifier": "geometry.foods_two",
+				        "bone_visibility": {
+				        	"one": false,
+				        	"two": true,
+				        	"three": false,
+				        	"four": false
+				        }
+			        },
+			        "minecraft:destructible_by_mining":{
+			        	"seconds_to_destroy": 100.2
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -6, 0, -6 ],
+                        "size": [ 12, 3, 12 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -6, 0, -6 ],
+                        "size": [ 12, 3, 12 ]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:dish_three",
+			          "furnicraft:dish_remove_one"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'three' ",
+				"components": {
+			        "minecraft:geometry": {
+				        "identifier": "geometry.foods_two",
+				        "bone_visibility": {
+				        	"one": false,
+				        	"two": false,
+				        	"three": true,
+				        	"four": false
+				        }
+			        },
+			        "minecraft:destructible_by_mining":{
+			        	"seconds_to_destroy": 100.2
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -8, 0, -8 ],
+                        "size": [ 16, 3, 16 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -8, 0, -8 ],
+                        "size": [ 16, 3, 16 ]
+			        },
+                    "minecraft:custom_components": [
+                      "furnicraft:dish_four",
+			          "furnicraft:dish_remove_two"
+                    ]
+				}
+            },
+            {
+				"condition": "query.block_state('furnicraft:food') == 'four' ",
+				"components": {
+			        "minecraft:geometry": {
+				        "identifier": "geometry.foods_two",
+				        "bone_visibility": {
+				        	"one": false,
+				        	"two": false,
+				        	"three": false,
+				        	"four": true
+				        }
+			        },
+			        "minecraft:destructible_by_mining":{
+			        	"seconds_to_destroy": 100.2
+			        },
+			        "minecraft:selection_box": {
+                        "origin": [ -8, 0, -8 ],
+                        "size": [ 16, 5, 16 ]
+			        },
+			        "minecraft:collision_box": {
+                        "origin": [ -8, 0, -8 ],
+                        "size": [ 16, 5, 16 ]
+			        },
+                    "minecraft:custom_components": [
+			          "furnicraft:dish_remove_three"
+                    ]
+				}
+            },
+			
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
+				"components": {
+					"minecraft:transformation": {
+						"rotation": [0,0,0]
+					}
+				}
+			}
+		]
+	}
+}

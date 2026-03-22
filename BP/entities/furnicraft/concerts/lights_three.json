@@ -1,0 +1,208 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "furnicraft:lights_three",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "furnicraft:spawn": {
+       "minecraft:variant": {
+         "value": 0
+       },
+       "minecraft:health": {
+         "value": 1,
+         "max": 1
+       }
+     },
+      "furnicraft:despawn": {
+       "minecraft:variant": {
+         "value": 1
+       },
+       "minecraft:scale": {
+         "value": 0.0
+       },
+       "minecraft:health": {
+         "value": 0,
+         "max": 0
+       }
+     },
+      "furnicraft:blue": {
+       "minecraft:variant": {
+         "value": 2
+       }
+     },
+      "furnicraft:green": {
+       "minecraft:variant": {
+         "value": 3
+       }
+     },
+      "furnicraft:red": {
+       "minecraft:variant": {
+         "value": 4
+       }
+     },
+      "furnicraft:purple": {
+       "minecraft:variant": {
+         "value": 5
+       }
+     },
+      "furnicraft:off": {
+       "minecraft:variant": {
+         "value": 6
+       }
+     }
+   },
+    "components": {
+      "minecraft:type_family": {
+        "family": [ "armor_stand", "inanimate", "mob", "panic", "lights", "fdespawn" ]
+      },
+      "minecraft:health": {
+        "value": 1,
+        "max": 1
+      },
+	  "minecraft:navigation.walk": {
+      },
+      "minecraft:movement.basic": {
+      },
+      "minecraft:movement": {
+        "value": 0,
+        "max": 0
+      },
+	  "minecraft:damage_sensor": {
+		"triggers": [
+			{
+				"on_damage": {},
+				"deals_damage": false
+			}
+		 ]
+	  },
+      "minecraft:scale": {
+        "value": 1.0
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/nada.json"
+      },
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "minecraft:spawn"
+          ]
+        }
+      },
+      "furnicraft:despawn": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:spawn"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:despawn"
+          ]
+        }
+      },
+	  ///
+      "furnicraft:lights_blue": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:green",
+            "furnicraft:red",
+            "furnicraft:purple",
+            "furnicraft:off"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:blue"
+          ]
+        }
+      },
+      "furnicraft:lights_green": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:blue",
+            "furnicraft:red",
+            "furnicraft:purple",
+            "furnicraft:off"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:green"
+          ]
+        }
+      },
+      "furnicraft:lights_red": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:blue",
+            "furnicraft:green",
+            "furnicraft:purple",
+            "furnicraft:off"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:red"
+          ]
+        }
+      },
+      "furnicraft:lights_purple": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:blue",
+            "furnicraft:green",
+            "furnicraft:red",
+            "furnicraft:off"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:purple"
+          ]
+        }
+      },
+      "furnicraft:lights_off": {
+        "remove": {
+          "component_groups": [
+            "furnicraft:blue",
+            "furnicraft:green",
+            "furnicraft:red",
+            "furnicraft:purple"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "furnicraft:off"
+          ]
+        }
+      },
+	  "minecraft:despawnede": {
+		   "queue_command": {
+		       "command": [
+		           "execute if block ~ ~ ~ air run event entity @e[family=panic,r=1] furnicraft:despawn"
+		       ]
+		   }
+	  },
+      "minecraft:kill": {
+        "remove": {
+          "component_groups": []
+        },
+        "add": {
+          "component_groups": [
+            "minecraft:kill"
+          ]
+        }
+      }
+    }
+  }
+}

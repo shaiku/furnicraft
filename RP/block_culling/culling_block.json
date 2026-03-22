@@ -1,0 +1,16 @@
+{
+    "format_version": "1.21.80",
+    "minecraft:block_culling_rules": {
+        "description": {
+            "identifier": "furnicraft:culling_block" 
+        },
+        "rules": [
+   		 "direction": "down",
+  		  "geometry_part": {
+      		  "bone": "lamp_base", 
+     		   "cube": 0, 
+    		   "face": "down"
+		   }
+		] 
+    }
+}

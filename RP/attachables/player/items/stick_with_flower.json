@@ -1,0 +1,45 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "furnicraft:stick_with_flower",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "armor": "textures/models/armor/stick_with_leaf",
+        "default": "textures/models/armor/stick_with_leaf"
+      },
+      "geometry": {
+        "armor": "geometry.stick_with_leaf_offhand",
+        "default": "geometry.stick_with_leaf_mainhand"
+      },
+      "animations": {
+        "default_controller": "controller.animation.elytra.default",
+        "default": "animation.stick_with_flower",
+        "sneaking": "animation.stick_with_flower",
+        "gliding": "animation.stick_with_flower",
+        "sleeping": "animation.stick_with_flower",
+        "swimming": "animation.stick_with_flower",
+        "item_1st": "animation.stick_with_off",
+        "item_3rd": "animation.stick_with_3rd_off",
+        "cosplay_1st": "animation.stick_with_off",
+        "cosplay_3rd": "animation.stick_with_3rd_main"	
+      },
+      "scripts": {
+	    "animate":[
+	      {"item_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:stick_with_flower')"},
+	      {"item_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.mainhand', 'furnicraft:stick_with_flower')"},
+	      {"cosplay_3rd":"!c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:stick_with_flower')"},
+	      {"cosplay_1st":"c.is_first_person && query.is_item_name_any('slot.weapon.offhand', 'furnicraft:stick_with_flower')"},
+	      {"default_controller":"!q.is_name_any('§§')"}
+	    ]
+      },
+      "render_controllers": [
+        "controller.render.explosion",
+        "controller.render.slider_armor"
+        ]
+      }
+   }
+}

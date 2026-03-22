@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "furnicraft:backpack_cherry_black",
+      "materials": { "default": "sheep" },
+      "textures": {
+        "default": "textures/models/backpacks/black_cherry"
+      },
+      "geometry": {
+        "default": "geometry.backpack_cherry"
+      },
+      "animations": {
+        "move": "animation.backpack.normal",
+        "walk": "animation.backpack.normal",
+        "riding": "animation.backpack.equiped",
+        "look_at_target": "animation.backpack.normal"
+      },
+      "animation_controllers": [
+        { "walk": "controller.animation.ventilador.move" },
+        { "move": "controller.animation.ventilador.move" },
+        { "riding": "controller.animation.baby.riding" }
+      ],
+      "enable_attachables": true,
+      "render_controllers": [ "controller.render.explosion" ],
+      "spawn_egg": {
+        "texture": "backpack",
+        "texture_index": 0
+      }
+    }
+  }
+}

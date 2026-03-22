@@ -1,0 +1,33 @@
+{
+	"format_version": "1.21.10",
+	"minecraft:item": {
+		"description": {
+			"identifier": "furnicraft:acoustic_guitar",
+            "menu_category": {
+              "category": "equipment",
+              "is_hidden_in_commands": false
+            }
+		},
+		"components": {
+			"minecraft:max_stack_size": 1,
+            "minecraft:foil": true,
+            "minecraft:can_destroy_in_creative": false,
+			"minecraft:icon":{
+  			  "textures": {
+   			     "default": "acoustic_guitar"
+   			 }
+			},
+			"minecraft:creative_category": {
+				"parent": "itemGroup.name.cosplay"
+			},
+			"minecraft:use_modifiers": {
+    			"use_duration": 0
+			},
+			"minecraft:interact_button": "guitar_use.name",
+			"minecraft:custom_components": [
+				"furnicraft:acoustic_guitar"
+			]
+		},
+		"events": {}
+	}
+}

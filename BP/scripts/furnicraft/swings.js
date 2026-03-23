@@ -25,31 +25,6 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
     });
 });
 
-world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:swings_desactivate", {
-        onTick: e => {
-            const { player, block, dimension } = e;
-            const blockCenter = block.center();
-            const faceLocation = block.permutation.getState("minecraft:cardinal_direction");
-
-            switch(faceLocation){
-                case 'north':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",false))
-                    break;
-                case 'south':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",false))
-                    break;
-                case 'east':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",false))
-                    break;
-                case 'west':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",false))
-                    break;
-            }
-        },
-    });
-});
-
 world.beforeEvents.worldInitialize.subscribe((initEvent) => {
     initEvent.blockComponentRegistry.registerCustomComponent("furnicraft:spawn_ride_swings", {
         onPlayerInteract: e => {

@@ -26,7 +26,7 @@ world.afterEvents.itemUse.subscribe((event) => {
         try {
             if (item.typeId === "furnicraft:backpack_artic_fox_item") {
                 if (item.getDynamicProperty("id") == undefined) {
-                    player.selectedSlotIndex.setItem(index, obeliskItem);
+                    inventory.container.setItem(player.selectedSlotIndex, obeliskItem);
                     obelisk.addScore("bpID", 1);
                 }
             }

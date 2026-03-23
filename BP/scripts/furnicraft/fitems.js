@@ -112,13 +112,6 @@ onUse({ source }) {
 });
  });
  
-world.beforeEvents.worldInitialize.subscribe(initEvent => { initEvent.itemComponentRegistry.registerCustomComponent('furnicraft:npcinfo', {
-  
-onUse({ source }) {
-    source.runCommand("function sca/npcinfo")
-}
-});
- });
  
 world.beforeEvents.worldInitialize.subscribe(initEvent => { initEvent.itemComponentRegistry.registerCustomComponent('furnicraft:camera_monitor', {
   

@@ -24,59 +24,59 @@
 			"minecraft:material_instances": {
 				"*": {
 					"texture": "block",
-					"render_method": "blend",
+					"render_method": "alpha_test",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
 				"color": {
 					"texture": "concrete_blanco",
-					"render_method": "opaque",
+					"render_method": "alpha_test",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
                 "color2": {
 					"texture": "clay_cyan",
-					"render_method": "opaque",
+					"render_method": "alpha_test",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
                 "glass": {
 					"texture": "glass_blanco",
-					"render_method": "blend",
+					"render_method": "alpha_test",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
                 "gray": {
 					"texture": "clay_cyan",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "white": {
 					"texture": "concrete_blanco",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "red": {
 					"texture": "concrete_rojo",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "green_glass": {
 					"texture": "glass_verde",
-					"render_method": "blend"
+					"render_method": "alpha_test"
 				},
                 "black_glass": {
 					"texture": "glass_negro",
-					"render_method": "blend"
+					"render_method": "alpha_test"
 				},
                 "blue": {
 					"texture": "concrete_azulclaro",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "yellow": {
 					"texture": "concrete_amarillo",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "green": {
 					"texture": "concrete_verde",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "fbeef": {
 					"texture": "fcooked_beef",
@@ -96,15 +96,15 @@
 				},
                 "cake_top": {
 					"texture": "fcake",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "cake_side": {
 					"texture": "cake_side",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "cake_down": {
 					"texture": "cake_bottom",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				}
 			},
 			"minecraft:light_emission": 0,
@@ -184,87 +184,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -296,87 +296,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_silver",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_silver",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -408,87 +408,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_gris",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_gris",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -520,87 +520,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_negro",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_negro",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -632,87 +632,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_cafe",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_cafe",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -744,87 +744,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_rojo",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -856,87 +856,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_naranja",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_naranja",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -968,87 +968,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_amarillo",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1080,87 +1080,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_lima",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_lima",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1192,87 +1192,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_verde",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1304,87 +1304,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_cyan",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1416,87 +1416,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_azulclaro",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1528,87 +1528,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_azul",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_azul",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1640,87 +1640,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_morado",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_morado",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1752,87 +1752,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_magenta",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_magenta",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [
@@ -1864,87 +1864,87 @@
 			        "minecraft:material_instances": {
 				        "*": {
 					        "texture": "concrete_rosa",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
 				        "color": {
 				        	"texture": "concrete_rosa",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "color2": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                                     "ambient_occlusion": false 
 				        },
                         "glass": {
 				        	"texture": "glass_blanco",
-				        	"render_method": "blend",
+				        	"render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": false 
 				        },
                         "gray": {
 				        	"texture": "clay_cyan",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "white": {
 				        	"texture": "concrete_blanco",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "red": {
 				        	"texture": "concrete_rojo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green_glass": {
 				        	"texture": "glass_verde",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "black_glass": {
 				        	"texture": "glass_negro",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "blue": {
 				        	"texture": "concrete_azulclaro",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "yellow": {
 				        	"texture": "concrete_amarillo",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "green": {
 				        	"texture": "concrete_verde",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "fbeef": {
 				        	"texture": "fcooked_beef",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "fpotato": {
 				        	"texture": "fpotato",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fpizza": {
 			        		"texture": "fpizza",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 			        	},
                         "fhamburger": {
 				        	"texture": "fhamburger",
-				        	"render_method": "blend"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_top": {
 				        	"texture": "fcake",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_side": {
 				        	"texture": "cake_side",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        },
                         "cake_down": {
 				        	"texture": "cake_bottom",
-				        	"render_method": "opaque"
+				        	"render_method": "alpha_test"
 				        }
 			        },
                     "minecraft:custom_components": [

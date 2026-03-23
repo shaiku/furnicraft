@@ -23,11 +23,11 @@
 				},
                 "gray": {
 				    "texture": "concrete_gris",
-				    "render_method": "opaque"
+				    "render_method": "alpha_test"
 				},
                 "silver": {
 				    "texture": "concrete_silver",
-				    "render_method": "opaque"
+				    "render_method": "alpha_test"
 				},
                 "sing": {
 				    "texture": "city_sing",
@@ -53,7 +53,7 @@
 				"looping": true
 			},
 			"minecraft:custom_components": [
-			  "furnicraft:city"
+			  
 			]
 		},
 		"permutations": [

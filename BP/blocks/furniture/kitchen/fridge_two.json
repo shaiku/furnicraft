@@ -34,13 +34,13 @@
 				},
 				"color": {
 					"texture": "concrete_blanco",
-					"render_method": "opaque",
+					"render_method": "blend",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
                 "color2": {
 					"texture": "clay_cyan",
-					"render_method": "opaque",
+					"render_method": "blend",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
@@ -52,15 +52,15 @@
 				},
                 "gray": {
 					"texture": "clay_cyan",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "white": {
 					"texture": "concrete_blanco",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "red": {
 					"texture": "concrete_rojo",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "green_glass": {
 					"texture": "glass_verde",
@@ -72,15 +72,15 @@
 				},
                 "blue": {
 					"texture": "concrete_azulclaro",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "yellow": {
 					"texture": "concrete_amarillo",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "green": {
 					"texture": "concrete_verde",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "fbeef": {
 					"texture": "fcooked_beef",
@@ -100,15 +100,15 @@
 				},
                 "cake_top": {
 					"texture": "fcake",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "cake_side": {
 					"texture": "cake_side",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
                 "cake_down": {
 					"texture": "cake_bottom",
-					"render_method": "opaque"
+					"render_method": "blend"
 				}
 			},
 			"minecraft:light_emission": 0,

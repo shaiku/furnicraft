@@ -23,11 +23,11 @@
 				},
 				"slab": {
 					"texture": "stone_slab_top",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "steve": {
 					"texture": "steve",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "skeleton": {
 					"texture": "skeleton",
@@ -35,7 +35,7 @@
 				},
                 "blood": {
 					"texture": "nether_wart_block",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				}
 			},
 			"minecraft:light_emission": 0,
@@ -57,7 +57,7 @@
 				"looping": false
 			},
 			"minecraft:custom_components": [
-			  "furnicraft:nada"
+			  
 			]
 		},
 		"permutations": [

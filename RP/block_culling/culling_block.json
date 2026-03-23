@@ -5,12 +5,14 @@
             "identifier": "furnicraft:culling_block" 
         },
         "rules": [
-   		 "direction": "down",
-  		  "geometry_part": {
-      		  "bone": "lamp_base", 
-     		   "cube": 0, 
-    		   "face": "down"
-		   }
+            {
+                "direction": "down",
+                "geometry_part": {
+                    "bone": "lamp_base",
+                    "cube": 0,
+                    "face": "down"
+                }
+            }
 		] 
     }
 }

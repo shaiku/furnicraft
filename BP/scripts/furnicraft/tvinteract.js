@@ -1,44 +1,6 @@
 import { EquipmentSlot, ItemStack, world, GameMode, BlockPermutation } from "@minecraft/server";
 
 world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:opentv", {
-        onPlayerInteract(event){
-            const {block, player} = event
-            const itemStack = player.getComponent("equippable").getEquipment(EquipmentSlot.Mainhand)
-            if(itemStack){
-                if(itemStack.typeId == "furnicraft:tv_remote" && block.permutation.getState("minecraft:cardinal_direction")){
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",true))
-                    if(itemStack.amount != 0){
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))
-                    }else{
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, undefined)
-                    }
-                }
-            }
-        }
-    });
-})
-
-world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:closetv", {
-        onPlayerInteract(event){
-            const {block, player} = event
-            const itemStack = player.getComponent("equippable").getEquipment(EquipmentSlot.Mainhand)
-            if(itemStack){
-                if(itemStack.typeId == "furnicraft:tv_remote" && block.permutation.getState("minecraft:cardinal_direction")){
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",false))
-                    if(itemStack.amount != 0){
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))
-                    }else{
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, undefined)
-                    }
-                }
-            }
-        }
-    });
-})
-
-world.beforeEvents.worldInitialize.subscribe(eventData => {
     eventData.blockComponentRegistry.registerCustomComponent("furnicraft:channel_off", {
         onPlayerInteract(event){
             const {block, player, dimension} = event
@@ -301,69 +263,6 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             if(itemStack){
                 if(itemStack.typeId == "furnicraft:tv_remote" && block.permutation.getState("minecraft:cardinal_direction")){
                     block.setPermutation(block.permutation.withState("furnicraft:channels",'twelve'))
-					block.dimension.playSound("fall.amethyst_block",{ x: blockCenter.x - 0.1, y: blockCenter.y - 0.0, z: blockCenter.z - 0.1 });
-                    if(itemStack.amount != 0){
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))
-                    }else{
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, undefined)
-                    }
-                }
-            }
-        }
-    });
-})
-
-world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:channel_thirteen", {
-        onPlayerInteract(event){
-            const {block, player, dimension} = event
-            const blockCenter = block.center();
-            const itemStack = player.getComponent("equippable").getEquipment(EquipmentSlot.Mainhand)
-            if(itemStack){
-                if(itemStack.typeId == "furnicraft:tv_remote" && block.permutation.getState("minecraft:cardinal_direction")){
-                    block.setPermutation(block.permutation.withState("furnicraft:channels",'thirteen'))
-					block.dimension.playSound("fall.amethyst_block",{ x: blockCenter.x - 0.1, y: blockCenter.y - 0.0, z: blockCenter.z - 0.1 });
-                    if(itemStack.amount != 0){
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))
-                    }else{
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, undefined)
-                    }
-                }
-            }
-        }
-    });
-})
-
-world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:channel_fourteen", {
-        onPlayerInteract(event){
-            const {block, player, dimension} = event
-            const blockCenter = block.center();
-            const itemStack = player.getComponent("equippable").getEquipment(EquipmentSlot.Mainhand)
-            if(itemStack){
-                if(itemStack.typeId == "furnicraft:tv_remote" && block.permutation.getState("minecraft:cardinal_direction")){
-                    block.setPermutation(block.permutation.withState("furnicraft:channels",'fourteen'))
-					block.dimension.playSound("fall.amethyst_block",{ x: blockCenter.x - 0.1, y: blockCenter.y - 0.0, z: blockCenter.z - 0.1 });
-                    if(itemStack.amount != 0){
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))
-                    }else{
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, undefined)
-                    }
-                }
-            }
-        }
-    });
-})
-
-world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:channel_fifteen", {
-        onPlayerInteract(event){
-            const {block, player, dimension} = event
-            const blockCenter = block.center();
-            const itemStack = player.getComponent("equippable").getEquipment(EquipmentSlot.Mainhand)
-            if(itemStack){
-                if(itemStack.typeId == "furnicraft:tv_remote" && block.permutation.getState("minecraft:cardinal_direction")){
-                    block.setPermutation(block.permutation.withState("furnicraft:channels",'fifteen'))
 					block.dimension.playSound("fall.amethyst_block",{ x: blockCenter.x - 0.1, y: blockCenter.y - 0.0, z: blockCenter.z - 0.1 });
                     if(itemStack.amount != 0){
                         player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))

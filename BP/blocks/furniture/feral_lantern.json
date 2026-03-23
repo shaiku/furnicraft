@@ -57,8 +57,7 @@
                     "minecraft:custom_components": [
                       "furnicraft:open",
                       "furnicraft:feral_lantern_on",
-                      "furnicraft:feral_lantern_on_place",
-                      "furnicraft:feral_lantern_off_place"
+                      "furnicraft:feral_lantern_on_place"
                     ],
 			        "minecraft:light_emission": 0,
 			        "minecraft:light_dampening": 0,
@@ -71,7 +70,7 @@
 					        "texture": "hopper_inside"
 				        },
 				        "inside": {
-					        "render_method": "opaque",
+					        "render_method": "alpha_test",
 					        "texture": "hopper_inside"
 				        },
 				        "top": {
@@ -79,7 +78,7 @@
 					        "texture": "hopper_top"
 				        },
 				        "lamp": {
-					        "render_method": "opaque",
+					        "render_method": "alpha_test",
 					        "texture": "redstone_lamp_off"
 				        }
 			        }
@@ -91,8 +90,7 @@
                     "minecraft:custom_components": [
                       "furnicraft:close",
                       "furnicraft:feral_lantern_off",
-                      "furnicraft:feral_lantern_on_place",
-                      "furnicraft:feral_lantern_off_place"
+                      "furnicraft:feral_lantern_on_place"
                     ],
                     "minecraft:tick": {
                         "interval_range": [101,101],
@@ -109,7 +107,7 @@
 					        "texture": "hopper_inside"
 				        },
 				        "inside": {
-					        "render_method": "opaque",
+					        "render_method": "alpha_test",
 					        "texture": "hopper_inside"
 				        },
 				        "top": {
@@ -117,7 +115,7 @@
 					        "texture": "hopper_top"
 				        },
 				        "lamp": {
-					        "render_method": "opaque",
+					        "render_method": "alpha_test",
 					        "texture": "redstone_lamp_on"
 				        }
 			        }

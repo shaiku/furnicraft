@@ -16,7 +16,7 @@
             },
 			"menu_category": {
 				"category": "items",
-				"group": "itemGroup.name.barrels"
+				"group": "itemGroup.name.medieval"
 			}
 		},
 		"components": {
@@ -34,15 +34,15 @@
 					"texture": "nada"
 				},
 				"side": {
-					"render_method": "opaque",
+					"render_method": "alpha_test",
 					"texture": "barrel_side"
 				},
 				"top": {
-					"render_method": "opaque",
+					"render_method": "alpha_test",
 					"texture": "barrel_top"
 				},
 				"down": {
-					"render_method": "opaque",
+					"render_method": "alpha_test",
 					"texture": "barrel_bottom"
 				}
 			},
@@ -54,7 +54,7 @@
 			"tag:barrels": {},
 			"minecraft:selection_box": {
 				"origin": [-8,0,-8],
-				"size": [16,161,16]
+				"size": [16,16,16]
 			},
 			"minecraft:collision_box": {
 				"origin": [-8,0,-8],

@@ -1639,28 +1639,6 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
 })
 
 world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent("furnicraft:material_chiseled_quartz_block", {
-        onPlayerInteract(event){
-            const {block, player, dimension} = event
-            const blockCenter = block.center();
-            const itemStack = player.getComponent("equippable").getEquipment(EquipmentSlot.Mainhand)
-            if(itemStack){
-                if(itemStack.typeId == "minecraft:chiseled_quartz_block" && block.permutation.getState("minecraft:cardinal_direction")){
-                    block.setPermutation(block.permutation.withState("furnicraft:materials",'chiseled_quartz_block'))
-					block.dimension.spawnParticle("furnicraft:place_particle",{ x: blockCenter.x - 0.1, y: blockCenter.y + 1.0, z: blockCenter.z - 0.1 });
-					block.dimension.playSound("fall.amethyst_block",{ x: blockCenter.x - 0.1, y: blockCenter.y - 0.0, z: blockCenter.z - 0.1 });
-                    if(itemStack.amount != 0){
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, new ItemStack(itemStack.typeId, itemStack.amount-0))
-                    }else{
-                        player.getComponent("equippable").setEquipment(EquipmentSlot.Mainhand, undefined)
-                    }
-                }
-            }
-        }
-    });
-})
-
-world.beforeEvents.worldInitialize.subscribe(eventData => {
     eventData.blockComponentRegistry.registerCustomComponent("furnicraft:material_resin_block", {
         onPlayerInteract(event){
             const {block, player, dimension} = event

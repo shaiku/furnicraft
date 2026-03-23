@@ -58,31 +58,6 @@ world.beforeEvents.worldInitialize.subscribe((initEvent) => {
     });
 });
 
-world.beforeEvents.worldInitialize.subscribe(initEvent => {
-    initEvent.blockComponentRegistry.registerCustomComponent("furnicraft:fan_on_on", {
-        onPlayerInteract: e => {
-            const { player, block, dimension } = e;
-            const blockCenter = block.center();
-            const faceLocation = block.permutation.getState("minecraft:cardinal_direction");
-
-            switch(faceLocation){
-                case 'north':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",true))
-                    break;
-                case 'south':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",true))
-                    break;
-                case 'east':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",true))
-                    break;
-                case 'west':
-                    block.setPermutation(block.permutation.withState("furnicraft:interact",true))
-                    break;
-            }
-        },
-    });
-});
-
 world.beforeEvents.worldInitialize.subscribe(eventData => {
     eventData.blockComponentRegistry.registerCustomComponent("furnicraft:fan_off", {
         onPlayerInteract: e => {
@@ -681,34 +656,6 @@ world.beforeEvents.worldInitialize.subscribe((initEvent) => {
                     break;
                 case 'west':
                     chairEntity.runCommand(`function lights/lights_activate`)
-                    break;
-            }
-
-        },
-    });
-});
-world.beforeEvents.worldInitialize.subscribe((initEvent) => {
-    initEvent.blockComponentRegistry.registerCustomComponent("furnicraft:feral_lantern_off_place", {
-        onPlayerBreak: e => {
-            const { player, block, dimension } = e;
-            const blockCenter = block.center();
-
-            const chairEntity = dimension.spawnEntity("furnicraft:ejecutes",{ x: blockCenter.x, y: blockCenter.y + 2.0, z: blockCenter.z })
-
-            const faceLocation = block.permutation.getState("minecraft:cardinal_direction");
-
-            switch(faceLocation){
-                case 'north':
-                    chairEntity.runCommand(`function lights/lights_desactivate`)
-                    break;
-                case 'south':
-                    chairEntity.runCommand(`function lights/lights_desactivate`)
-                    break;
-                case 'east':
-                    chairEntity.runCommand(`function lights/lights_desactivate`)
-                    break;
-                case 'west':
-                    chairEntity.runCommand(`function lights/lights_desactivate`)
                     break;
             }
 

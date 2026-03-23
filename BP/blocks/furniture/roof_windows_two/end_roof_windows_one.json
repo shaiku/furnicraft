@@ -19,7 +19,7 @@
 			}
 		},
 		"components": {
-			"minecraft:geometry": "geometry.windows_roof",
+			"minecraft:geometry": "geometry.windows_roof_two",
 			"minecraft:light_dampening": 0,
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 0.4
@@ -86,7 +86,7 @@
 				        },
 				        "materials": {
 					        "texture": "end_stone",
-					        "render_method": "opaque"
+					        "render_method": "blend"
 				        },
 				        "glass": {
 					        "texture": "glass",
@@ -115,7 +115,7 @@
 				        },
 				        "materials": {
 					        "texture": "end_bricks",
-					        "render_method": "opaque"
+					        "render_method": "blend"
 				        },
 				        "glass": {
 					        "texture": "glass",
@@ -144,7 +144,7 @@
 				        },
 				        "materials": {
 					        "texture": "purpur_block",
-					        "render_method": "opaque"
+					        "render_method": "blend"
 				        },
 				        "glass": {
 					        "texture": "glass",
@@ -173,7 +173,7 @@
 				        },
 				        "materials": {
 					        "texture": "purpur_pillar",
-					        "render_method": "opaque"
+					        "render_method": "blend"
 				        },
 				        "glass": {
 					        "texture": "glass",
@@ -202,7 +202,7 @@
 				        },
 				        "materials": {
 					        "texture": "ender_chest",
-					        "render_method": "opaque"
+					        "render_method": "blend"
 				        },
 				        "glass": {
 					        "texture": "glass",

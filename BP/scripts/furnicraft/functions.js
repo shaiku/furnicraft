@@ -33,6 +33,7 @@ export function hasEquipmentSlot(player, itemID, slot) {
     if (getEquipment?.typeId == itemID) {
         return true;
     }
+    return false;
 }
 
 export function hasItem(player, itemId) {

@@ -30,15 +30,15 @@
 				},
 				"gray": {
 					"texture": "concrete_gris",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
 				"black": {
 					"texture": "concrete_negro",
-					"render_method": "opaque"
+					"render_method": "blend"
 				},
 				"white": {
 					"texture": "concrete_blanco",
-					"render_method": "opaque",
+					"render_method": "blend",
                     "face_dimming": true,
                     "ambient_occlusion": false 
 				},
@@ -67,7 +67,7 @@
                 "size": [ 12, 11, 12 ]
 			},
             "minecraft:custom_components": [
-              "furnicraft:nada"
+              
             ]
 		},
 		"permutations": [

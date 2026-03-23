@@ -31,11 +31,11 @@
 				},
 				"clayrojo": {
 					"texture": "concrete_rojo",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "claygris": {
 					"texture": "concrete_gris",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "switch": {
 					"texture": "switch",
@@ -43,7 +43,7 @@
 				},
                 "display": {
 					"texture": "display_switch",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "nada": {
 					"texture": "nada",
@@ -51,15 +51,15 @@
 				},
                 "clayblanco": {
 					"texture": "concrete_blanco",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "claynegro": {
 					"texture": "concrete_negro",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				},
                 "clayazulclaro": {
 					"texture": "concrete_azulclaro",
-					"render_method": "opaque"
+					"render_method": "alpha_test"
 				}
 			},
 			"minecraft:light_dampening": 0,
@@ -76,7 +76,7 @@
                 "size": [ 14, 7, 14 ]
 			},
             "minecraft:custom_components": [
-              "furnicraft:nada"
+              
             ]
 		},
 		"permutations": [

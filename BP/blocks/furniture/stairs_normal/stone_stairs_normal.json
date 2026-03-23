@@ -19,7 +19,7 @@
 			}
 		},
 		"components": {
-			"minecraft:geometry": "geometry.stairs_normal_three",
+			"minecraft:geometry": "geometry.stairs_normal_one",
 			"minecraft:light_dampening": 0,
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 0.4
@@ -30,7 +30,7 @@
 			},
 			"minecraft:collision_box": {
 				"origin": [-8,0,-2],
-				"size": [16,8,16]
+				"size": [16,8,10]
 			},
 			"minecraft:tick": {
 				"interval_range": [70,70],
@@ -441,7 +441,7 @@
 			        },
                     "minecraft:custom_components": [
                       "furnicraft:stairs_model_two",
-			          "furnicraft:stairs_on_two",
+			          
 			          "furnicraft:stairs_normal",
 			          "furnicraft:material_stone",
 			          "furnicraft:material_cobblestone",
@@ -470,7 +470,7 @@
 			        },
                     "minecraft:custom_components": [
                       "furnicraft:stairs_model_three",
-			          "furnicraft:stairs_on_two",
+			          
 			          "furnicraft:stairs_normal",
 			          "furnicraft:material_stone",
 			          "furnicraft:material_cobblestone",
@@ -499,7 +499,7 @@
 			        },
                     "minecraft:custom_components": [
                       "furnicraft:stairs_model_four",
-			          "furnicraft:stairs_on_two",
+			          
 			          "furnicraft:stairs_normal",
 			          "furnicraft:material_stone",
 			          "furnicraft:material_cobblestone",
@@ -528,7 +528,7 @@
 			        },
                     "minecraft:custom_components": [
                       "furnicraft:stairs_model_one",
-			          "furnicraft:stairs_on_two",
+			          
 			          "furnicraft:stairs_normal",
 			          "furnicraft:material_stone",
 			          "furnicraft:material_cobblestone",

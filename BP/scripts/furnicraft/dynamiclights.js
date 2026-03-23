@@ -10,7 +10,7 @@ system.runInterval( () =>{
           const item = inv.getItem(slot);
           if (!item) continue;
           const id = item.typeId;
-          const lore = item.getlore?.() ?? [];
+          const lore = item.getLore?.() ?? [];
           if (lore.length === 0) {
             if (id === "furnicraft:creative_sword") {
               item.setLore(["§r§c§lUse Only Creative"]);

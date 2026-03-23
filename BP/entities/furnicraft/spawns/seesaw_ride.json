@@ -81,7 +81,7 @@
         "randomize": [
           {
             "weight": 6,
-            "run_command": {
+            "queue_command": {
                "command": [
                   "execute if block ~ ~ ~ air run kill @e[family=panic,r=1]","tp @s ~ ~1 ~"
                ]
@@ -93,7 +93,7 @@
         "randomize": [
           {
             "weight": 6,
-            "run_command": {
+            "queue_command": {
                "command": [
                   "execute if block ~ ~ ~ air run kill @e[family=panic,r=1]"
                ]
